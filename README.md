@@ -29,10 +29,12 @@ Zwei simulierte Depots (Aktien und ETFs) mit je 100.000 € Startkapital, mit Ge
   "transaktionen": [{"datum": "", "depot": "Aktien|ETF", "typ": "Kauf|Verkauf|Dividende|Einzahlung", "name": "", "isin": "",
                      "handelsplatz": "", "stueck": 0, "kurs": 0, "kurswert": 0, "ordergebuehr": 0, "fremdspesen": 0,
                      "kest": 0, "cash": 0, "realisiert": 0, "begruendung": ""}],
-  "verlauf": [{"datum": "", "aktien": 100000, "etf": 100000, "gesamt": 200000}],
+  "verlauf": [{"datum": "", "aktien": 100000, "etf": 100000, "gesamt": 200000, "benchmark": 127.635}],
   "journal": [{"datum": "", "depot": "", "entscheidung": "", "text": ""}],
   "watchlist": [{"datum": "", "depot": "", "name": "", "isin": "", "these": "", "einstieg": "", "status": ""}]
 }
 ```
 
 Prozentwerte (`perf_pct`, `invest_quote`, `gv_pct`, `gewicht`) als Dezimalzahl (0,05 = 5 %).
+
+`benchmark` im Verlauf ist der Kurs des iShares Core MSCI World (EUNL, IE00B4L5Y983) in EUR an diesem Tag (Sheet „Verlauf“, Spalte H). Die Seite nutzt ihn als Vergleichslinie; fehlt er, wird der Vergleich ausgeblendet.
