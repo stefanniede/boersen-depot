@@ -1,1 +1,57 @@
-
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Börsen-Depot Simulation – Stand 2026-12-09</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1b1f24;--mut:#6b7280;--line:#e5e7eb;--pos:#0f7b3f;--neg:#b42318;--acc:#2563eb;--acc2:#d97706}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#171a21;--fg:#e6e8eb;--mut:#9aa3af;--line:#2a2f3a;--pos:#4ade80;--neg:#f87171;--acc:#60a5fa;--acc2:#fbbf24}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:28px 20px 8px;max-width:1280px;margin:auto}h1{margin:0;font-size:26px}
+.sub{color:var(--mut);margin-top:4px}.warn{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;background:rgba(217,119,6,.12);color:var(--acc2);font-size:13px}
+main{max-width:1280px;margin:auto;padding:8px 20px 40px;display:grid;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+h2{margin:0 0 14px;font-size:18px}.grid3{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(360px,1fr))}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.lbl{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.val{font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.muted{color:var(--mut)}.small{font-size:12px}.nw{white-space:nowrap}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.r{text-align:right;white-space:nowrap}.these{min-width:240px;max-width:460px}
+.split{display:flex;gap:20px;flex-wrap:wrap}.donut{width:240px;max-width:100%}.grow{flex:1;min-width:300px}
+.chartbox{position:relative;height:320px}
+.tag{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--line)}.t-kauf{background:rgba(37,99,235,.15);color:var(--acc)}.t-verkauf{background:rgba(217,119,6,.15);color:var(--acc2)}
+.journal{list-style:none;margin:0;padding:0}.journal li{padding:10px 0;border-bottom:1px solid var(--line)}.jh{color:var(--mut);font-size:13px}
+footer{color:var(--mut);font-size:12px;text-align:center;padding:0 20px 30px}
+</style></head><body>
+<header><h1>Börsen-Depot Simulation</h1>
+<div class="sub">2 Depots à 100.000 € Startkapital · Gebühren und KESt nach flatex Österreich · Stand: <strong>2026-12-09</strong></div>
+<div class="warn">Simulation – keine echten Orders, keine Anlageberatung</div></header>
+<main>
+<section class="card"><h2>Gesamt (beide Depots)</h2><div class="tiles"><div class="tile"><div class="lbl">Depotwert</div><div class="val ">200.000,00 €</div></div><div class="tile"><div class="lbl">Performance</div><div class="val ">0,00 € · +0,00 %</div></div><div class="tile"><div class="lbl">Cash</div><div class="val ">200.000,00 €</div></div><div class="tile"><div class="lbl">Investiert</div><div class="val ">0,00 %</div></div><div class="tile"><div class="lbl">Gebühren</div><div class="val ">0,00 €</div></div><div class="tile"><div class="lbl">KESt</div><div class="val ">0,00 €</div></div><div class="tile"><div class="lbl">Realisiert</div><div class="val ">0,00 €</div></div><div class="tile"><div class="lbl">Orders / Positionen</div><div class="val ">0 / 0</div></div></div></section>
+<div class="grid3"><section class="card"><h2>Aktien-Depot</h2><div class="tiles"><div class="tile"><div class="lbl">Depotwert</div><div class="val ">100.000,00 €</div></div><div class="tile"><div class="lbl">Performance</div><div class="val ">0,00 € · +0,00 %</div></div><div class="tile"><div class="lbl">Cash</div><div class="val ">100.000,00 €</div></div><div class="tile"><div class="lbl">Investiert</div><div class="val ">0,00 %</div></div><div class="tile"><div class="lbl">Gebühren</div><div class="val ">0,00 €</div></div><div class="tile"><div class="lbl">KESt</div><div class="val ">0,00 €</div></div><div class="tile"><div class="lbl">Realisiert</div><div class="val ">0,00 €</div></div><div class="tile"><div class="lbl">Orders / Positionen</div><div class="val ">0 / 0</div></div></div></section><section class="card"><h2>ETF-Depot</h2><div class="tiles"><div class="tile"><div class="lbl">Depotwert</div><div class="val ">100.000,00 €</div></div><div class="tile"><div class="lbl">Performance</div><div class="val ">0,00 € · +0,00 %</div></div><div class="tile"><div class="lbl">Cash</div><div class="val ">100.000,00 €</div></div><div class="tile"><div class="lbl">Investiert</div><div class="val ">0,00 %</div></div><div class="tile"><div class="lbl">Gebühren</div><div class="val ">0,00 €</div></div><div class="tile"><div class="lbl">KESt</div><div class="val ">0,00 €</div></div><div class="tile"><div class="lbl">Realisiert</div><div class="val ">0,00 €</div></div><div class="tile"><div class="lbl">Orders / Positionen</div><div class="val ">0 / 0</div></div></div></section></div>
+<section class="card"><h2>Wertverlauf</h2><div class="chartbox"><canvas id="verlauf"></canvas></div>
+<script type="application/json" id="data-verlauf">{"labels": ["2026-12-09"], "aktien": [100000.0], "etf": [100000.0]}</script></section>
+<section class="card"><h2>Aktien-Depot: Positionen</h2><div class="split"><div class="donut"><canvas id="donut-aktien"></canvas></div><div class="grow"><p class="muted">Noch keine Positionen – Kapital liegt als Cash bereit.</p></div></div><script type="application/json" id="data-aktien">{"labels": ["Cash"], "values": [100000.0]}</script></section>
+<section class="card"><h2>ETF-Depot: Positionen</h2><div class="split"><div class="donut"><canvas id="donut-etf"></canvas></div><div class="grow"><p class="muted">Noch keine Positionen – Kapital liegt als Cash bereit.</p></div></div><script type="application/json" id="data-etf">{"labels": ["Cash"], "values": [100000.0]}</script></section>
+<section class="card"><h2>Transaktionen</h2><div class='tw'><table><tr><th>Datum</th><th>Depot</th><th>Typ</th><th>Name</th><th class='r'>Stück</th><th class='r'>Kurs</th><th class='r'>Kurswert</th><th class='r'>Gebühren</th><th class='r'>KESt</th><th class='r'>Cash-Wirkung</th><th>Begründung</th></tr><tr><td class='nw'>2026-12-09</td><td>Aktien</td><td><span class='tag t-einzahlung'>Einzahlung</span></td><td>Startkapital<div class='muted small'> </div></td><td class='r'>–</td><td class='r'>–</td><td class='r'>100.000,00 €</td><td class='r'>0,00 €</td><td class='r'>0,00 €</td><td class='r pos'>100.000,00 €</td><td class='these'>Eröffnung Aktien-Depot</td></tr><tr><td class='nw'>2026-12-09</td><td>ETF</td><td><span class='tag t-einzahlung'>Einzahlung</span></td><td>Startkapital<div class='muted small'> </div></td><td class='r'>–</td><td class='r'>–</td><td class='r'>100.000,00 €</td><td class='r'>0,00 €</td><td class='r'>0,00 €</td><td class='r pos'>100.000,00 €</td><td class='these'>Eröffnung ETF-Depot</td></tr></table></div></section>
+<div class="grid3"><section class="card"><h2>Journal</h2><ul class='journal'><li><div class='jh'><span class='nw'>2026-12-09</span> · Beide · <strong>Setup</strong></div><div>Depots eröffnet mit je 100.000 € Cash. Der Agent läuft Mo–Fr um 20:17 (Wien) und baut die Depots schrittweise nach den Regeln auf.</div></li></ul></section>
+<section class="card"><h2>Watchlist</h2><p class="muted">Watchlist ist leer.</p></section></div>
+</main>
+<footer>Automatisch erzeugt vom Börsen-Depot-Agent · Kurse aus öffentlichen Quellen zum Zeitpunkt des Laufs</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script>
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fmt=v=>v.toLocaleString('de-AT',{style:'currency',currency:'EUR'});
+const pal=['#2563eb','#d97706','#0f766e','#9333ea','#dc2626','#0891b2','#65a30d','#db2777','#4f46e5','#ca8a04','#059669','#7c3aed','#ea580c','#0284c7','#16a34a','#be123c','#6d28d9','#b45309','#0e7490','#4d7c0f'];
+Chart.defaults.color=css('--mut');Chart.defaults.borderColor=css('--line');
+const v=JSON.parse(document.getElementById('data-verlauf').textContent);
+new Chart(document.getElementById('verlauf'),{type:'line',data:{labels:v.labels,datasets:[
+ {label:'Aktien-Depot',data:v.aktien,borderColor:css('--acc'),backgroundColor:css('--acc'),tension:.2,pointRadius:v.labels.length>40?0:3},
+ {label:'ETF-Depot',data:v.etf,borderColor:css('--acc2'),backgroundColor:css('--acc2'),tension:.2,pointRadius:v.labels.length>40?0:3}]},
+ options:{maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{tooltip:{callbacks:{label:c=>c.dataset.label+': '+fmt(c.parsed.y)}}},scales:{y:{ticks:{callback:x=>fmt(x)}}}}});
+for(const k of ['aktien','etf']){const d=JSON.parse(document.getElementById('data-'+k).textContent);
+ const colors=d.labels.map((l,i)=>l==='Cash'?css('--line'):pal[i%pal.length]);
+ new Chart(document.getElementById('donut-'+k),{type:'doughnut',data:{labels:d.labels,datasets:[{data:d.values,backgroundColor:colors,borderWidth:0}]},
+ options:{cutout:'62%',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.label+': '+fmt(c.parsed)}}}}});}
+</script>
+</body></html>
