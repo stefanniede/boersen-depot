@@ -1,18 +1,32 @@
 # Börsen-Agenten (Simulation)
 
-Zwei KI-Agenten verwalten simulierte Depots mit echten Kursen, Gebühren und KESt. Beide laufen als geplante Claude-Tasks, pflegen je ein Claude Sheet und veröffentlichen ihre Daten hier.
+Zwei KI-Agenten verwalten simulierte Depots mit echten Kursen, Gebühren und KESt. Beide laufen als geplante Claude-Code-Aufgaben in der Cloud (voller Internetzugang für Live-Kurse), führen ihre Buchhaltung in diesem Repository und veröffentlichen sie hier.
 
 **Simulation – keine echten Orders, keine Anlageberatung.**
 
-| Seite | Agent | Daten | Sheet |
-|---|---|---|---|
-| `/` Übersicht | – | beide | – |
-| `/depot/` Langfrist-Depot (Aktien + ETF, flatex AT) | Börsen-Depot-Agent, Mo–Fr 20:17 | `data/depot.json` | „Börsen-Depot Simulation (flatex AT)“ |
-| `/trading/` Trading-Depot (aggressiv, Trade Republic AT) | Trading-Agent, Mo–Fr 9:43, 15:43, 21:43 | `data/trading.json` | „Trading-Depot Simulation (Trade Republic AT)“ |
+| Seite | Agent | Datenquelle (Buchhaltung) | Regeln | Export für die Website |
+|---|---|---|---|---|
+| `/` Übersicht | – | – | – | beide |
+| `/depot/` Langfrist-Depot (Aktien + ETF, flatex AT) | Börsen-Depot-Agent, Mo–Fr 20:17 | `state/langfrist.json` | `state/regeln-langfrist.md` | `data/depot.json` |
+| `/trading/` Trading-Depot (aggressiv, Trade Republic AT) | Trading-Agent, Mo–Fr 9:43, 15:43, 21:43 | `state/trading.json` | `state/regeln-trading.md` | `data/trading.json` |
+
+## Buchhaltung: `scripts/ledger.py`
+
+Die Dateien unter `state/` sind die einzige Datenquelle (früher: Claude Sheets). Sie enthalten nur Eingabewerte; was früher Sheet-Formeln waren – Kurswert, Ordergebühr, KESt mit Verlustausgleich, Cash, realisierter G/V, Stück und Ø Kaufkurs je Position, alle Kennzahlen – rechnet `scripts/ledger.py`:
+
+```bash
+python3 scripts/ledger.py langfrist status          # Kennzahlen, Positionen, Prüfungen
+python3 scripts/ledger.py langfrist add transaktionen depot=Aktien typ=Kauf name="…" isin=… handelsplatz=Tradegate stueck=10 kurs=123.45 fremdspesen=0.85 begruendung="…"
+python3 scripts/ledger.py langfrist pos ISIN kurs=124.1 kursdatum=2026-12-10   # Kurs/Stammdaten einer Position
+python3 scripts/ledger.py langfrist add journal depot=Aktien entscheidung=Halten text="…"
+python3 scripts/ledger.py langfrist snapshot benchmark=127.9 notiz="…"          # Verlauf-Zeile
+python3 scripts/ledger.py langfrist export                                       # → data/depot.json
+python3 scripts/ledger.py trading …                                              # dasselbe für das Trading-Depot
+```
 
 - Website: https://claudeboerse.2ix.at/ – bei jedem Push auf `main` baut die GitHub Action (`.github/workflows/deploy.yml`) die Seiten neu und lädt `index.html`, `depot/` und `trading/` per FTP zu lima-city hoch.
 - Erzeugung lokal: `python3 scripts/build_site.py` (baut alle drei Seiten aus `data/*.json`).
-- Jeder Agent schreibt nur seine eigene JSON-Datei. Wird ein Push abgelehnt, weil der andere Agent inzwischen gepusht hat: eigene JSON sichern, `git fetch --depth=20 origin main && git reset --hard origin/main`, JSON zurückkopieren, neu bauen, committen, pushen.
+- Jeder Agent schreibt nur seine eigenen Dateien (Langfrist: `state/langfrist.json`, `data/depot.json`; Trading: `state/trading.json`, `data/trading.json`). Wird ein Push abgelehnt, weil der andere Agent inzwischen gepusht hat: eigene Dateien sichern, `git fetch origin main && git reset --hard origin/main`, Dateien zurückkopieren, neu bauen, committen, pushen.
 
 Prozentwerte (`perf_pct`, `invest_quote`, `gv_pct`, `gewicht`, `exposure_quote`, `drawdown`, `trefferquote`) immer als Dezimalzahl (0,05 = 5 %). Datumswerte als `JJJJ-MM-TT`, Uhrzeiten als `HH:MM` (Europe/Vienna).
 

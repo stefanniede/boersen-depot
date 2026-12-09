@@ -1,0 +1,35 @@
+{
+ "beschreibung": "Trading-Agent: simuliertes Trading-Depot (Trade Republic AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-trading.md",
+ "stand": "2026-12-09",
+ "transaktionen": [
+  {
+   "datum": "2026-12-09",
+   "zeit": "17:00",
+   "typ": "Einzahlung",
+   "name": "Startkapital",
+   "kurswert": 100000,
+   "begruendung": "Eröffnung Trading-Depot"
+  }
+ ],
+ "positionen": [],
+ "verlauf": [
+  {
+   "datum": "2026-12-09",
+   "zeit": "17:00",
+   "trading": 100000,
+   "cash": 100000,
+   "exposure_quote": 0.0,
+   "notiz": "Start: 100.000 € Cash",
+   "benchmark": 127.635
+  }
+ ],
+ "journal": [
+  {
+   "datum": "2026-12-09",
+   "zeit": "17:00",
+   "entscheidung": "Setup",
+   "text": "Trading-Depot eröffnet mit 100.000 € Cash bei Trade Republic (Simulation). Der Agent läuft Mo–Fr um 9:43, 15:43 und 21:43 (Wien) und handelt aggressiv nach den Regeln."
+  }
+ ],
+ "watchlist": []
+}
