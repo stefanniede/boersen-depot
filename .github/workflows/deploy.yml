@@ -5,6 +5,11 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Beide Agenten pushen auf main: Deploys nacheinander ausführen, nie parallel.
+concurrency:
+  group: deploy-lima-city
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -12,12 +17,18 @@ jobs:
       - name: Code holen
         uses: actions/checkout@v4
 
-      # Nur was die Webseite braucht: index.html (Chart.js kommt vom CDN).
+      # Seiten aus data/*.json neu bauen, damit die Übersicht immer beide Depots aktuell zeigt.
+      - name: Seiten bauen
+        run: python3 scripts/build_site.py
+
+      # Nur was die Website braucht: Übersicht und die Unterseiten (Chart.js kommt vom CDN).
       # Skripte, Rohdaten, README usw. bleiben im Repository.
       - name: Webseite zusammenstellen
         run: |
-          mkdir -p _site
+          mkdir -p _site/depot _site/trading
           cp index.html _site/
+          cp depot/index.html _site/depot/
+          cp trading/index.html _site/trading/
 
       - name: Per FTP hochladen
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5

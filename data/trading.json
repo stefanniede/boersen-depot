@@ -1,0 +1,66 @@
+{
+  "stand": "2026-12-09",
+  "stand_zeit": "17:00",
+  "uebersicht": {
+    "trading": {
+      "startkapital": 100000,
+      "cash": 100000,
+      "marktwert": 0,
+      "depotwert": 100000,
+      "perf_eur": 0,
+      "perf_pct": 0.0,
+      "invest_quote": 0.0,
+      "exposure": 0,
+      "exposure_quote": 0.0,
+      "drawdown": 0.0,
+      "gebuehren": 0,
+      "kest": 0,
+      "realisiert": 0,
+      "zinsen": 0,
+      "trefferquote": null,
+      "orders": 0,
+      "positionen": 0
+    }
+  },
+  "positionen": {
+    "trading": []
+  },
+  "transaktionen": [
+    {
+      "datum": "2026-12-09",
+      "zeit": "17:00",
+      "depot": "Trading",
+      "typ": "Einzahlung",
+      "name": "Startkapital",
+      "isin": "",
+      "produkt": "",
+      "stueck": 0,
+      "kurs": 0,
+      "kurswert": 100000,
+      "ordergebuehr": 0,
+      "fremdspesen": 0,
+      "kest": 0,
+      "cash": 100000,
+      "realisiert": 0,
+      "begruendung": "Eröffnung Trading-Depot"
+    }
+  ],
+  "verlauf": [
+    {
+      "datum": "2026-12-09",
+      "zeit": "17:00",
+      "trading": 100000,
+      "benchmark": 127.635
+    }
+  ],
+  "journal": [
+    {
+      "datum": "2026-12-09",
+      "zeit": "17:00",
+      "depot": "Trading",
+      "entscheidung": "Setup",
+      "text": "Trading-Depot eröffnet mit 100.000 € Cash bei Trade Republic (Simulation). Der Agent läuft Mo–Fr um 9:43, 15:43 und 21:43 (Wien) und handelt aggressiv nach den Regeln."
+    }
+  ],
+  "watchlist": []
+}
