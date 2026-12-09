@@ -3,50 +3,142 @@
   "uebersicht": {
     "aktien": {
       "startkapital": 100000,
-      "cash": 100000,
-      "marktwert": 0,
-      "depotwert": 100000,
-      "perf_eur": 0,
-      "perf_pct": 0.0,
-      "invest_quote": 0.0,
-      "gebuehren": 0,
+      "cash": 70966.35,
+      "marktwert": 29001.4,
+      "depotwert": 99967.75,
+      "perf_eur": -32.25,
+      "perf_pct": -0.0003225,
+      "invest_quote": 0.29010755968799934,
+      "gebuehren": 32.25,
       "kest": 0,
       "realisiert": 0,
-      "orders": 0,
-      "positionen": 0
+      "orders": 3,
+      "positionen": 3
     },
     "etf": {
       "startkapital": 100000,
-      "cash": 100000,
-      "marktwert": 0,
-      "depotwert": 100000,
-      "perf_eur": 0,
-      "perf_pct": 0.0,
-      "invest_quote": 0.0,
-      "gebuehren": 0,
+      "cash": 33079.18,
+      "marktwert": 66889.32,
+      "depotwert": 99968.5,
+      "perf_eur": -31.5,
+      "perf_pct": -0.000315,
+      "invest_quote": 0.6691039377403883,
+      "gebuehren": 31.5,
       "kest": 0,
       "realisiert": 0,
-      "orders": 0,
-      "positionen": 0
+      "orders": 2,
+      "positionen": 2
     },
     "gesamt": {
       "startkapital": 200000,
-      "cash": 200000,
-      "marktwert": 0,
-      "depotwert": 200000,
-      "perf_eur": 0,
-      "perf_pct": 0.0,
-      "invest_quote": 0.0,
-      "gebuehren": 0,
+      "cash": 104045.53,
+      "marktwert": 95890.72,
+      "depotwert": 199936.25,
+      "perf_eur": -63.75,
+      "perf_pct": -0.00031875,
+      "invest_quote": 0.47960645955898445,
+      "gebuehren": 63.75,
       "kest": 0,
       "realisiert": 0,
-      "orders": 0,
-      "positionen": 0
+      "orders": 5,
+      "positionen": 5
     }
   },
   "positionen": {
-    "aktien": [],
-    "etf": []
+    "aktien": [
+      {
+        "name": "Alphabet Inc. Class A",
+        "isin": "US02079K3059",
+        "ticker": "GOOGL",
+        "handelsplatz": "Tradegate",
+        "stueck": 38,
+        "kaufkurs": 260.3,
+        "kurs": 260.3,
+        "kursdatum": "2026-12-09",
+        "marktwert": 9891.4,
+        "gv_eur": 0,
+        "gv_pct": 0.0,
+        "gewicht": 0.09894591005599306,
+        "kategorie": "Kommunikation/Tech",
+        "region": "USA",
+        "kaufdatum": "2026-12-09",
+        "these": "Profitabler KI-Gewinner: Cloud wächst >100 %, Suche + Gemini, Anthropic-Beteiligung; nach Korrektur moderat bewertet (Forward-KGV ~21). Bruch: Cloud-Wachstum < 30 % oder Kartell-Zerschlagung."
+      },
+      {
+        "name": "Eli Lilly & Co.",
+        "isin": "US5324571083",
+        "ticker": "LLY",
+        "handelsplatz": "Tradegate",
+        "stueck": 7,
+        "kaufkurs": 1315.6,
+        "kurs": 1315.6,
+        "kursdatum": "2026-12-09",
+        "marktwert": 9209.2,
+        "gv_eur": 0,
+        "gv_pct": 0.0,
+        "gewicht": 0.09212170925123352,
+        "kategorie": "Gesundheit",
+        "region": "USA",
+        "kaufdatum": "2026-12-09",
+        "these": "GLP-1-Marktführer (Mounjaro/Zepbound, Orforglipron oral); Umsatz 2026 ~91–92 Mrd. $, defensives Wachstum in Zinserhöhungsphase. Bruch: deutlicher Preisdruck/Prognosesenkung oder Studienrückschlag."
+      },
+      {
+        "name": "Erste Group Bank AG",
+        "isin": "AT0000652011",
+        "ticker": "EBS",
+        "handelsplatz": "Tradegate",
+        "stueck": 91,
+        "kaufkurs": 108.8,
+        "kurs": 108.8,
+        "kursdatum": "2026-12-09",
+        "marktwert": 9900.8,
+        "gv_eur": 0,
+        "gv_pct": 0.0,
+        "gewicht": 0.0990399403807728,
+        "kategorie": "Finanzen",
+        "region": "Europa (AT/CEE)",
+        "kaufdatum": "2026-12-09",
+        "these": "CEE-Bank mit Zinsrückenwind und Wachstum durch Mehrheit an Erste Bank Polska; Kursziel DB 134 €. Bruch: starke Kreditausfälle/CEE-Rezession oder Zinswende nach unten mit Margeneinbruch."
+      }
+    ],
+    "etf": [
+      {
+        "name": "iShares Core MSCI World UCITS ETF (Acc)",
+        "isin": "IE00B4L5Y983",
+        "ticker": "EUNL",
+        "handelsplatz": "Tradegate",
+        "stueck": 430,
+        "kaufkurs": 127.635,
+        "kurs": 127.635,
+        "kursdatum": "2026-12-09",
+        "marktwert": 54883.05,
+        "gv_eur": 0,
+        "gv_pct": 0.0,
+        "gewicht": 0.549003436082366,
+        "kategorie": "Kern",
+        "region": "MSCI World",
+        "kaufdatum": "2026-12-09",
+        "these": "Kern: Industrieländer weltweit, günstig (TER 0,20 %), sehr hohes Volumen, AT-Meldefonds."
+      },
+      {
+        "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
+        "isin": "IE00BKM4GZ66",
+        "ticker": "IS3N",
+        "handelsplatz": "Tradegate",
+        "stueck": 273,
+        "kaufkurs": 43.979,
+        "kurs": 43.979,
+        "kursdatum": "2026-12-09",
+        "marktwert": 12006.27,
+        "gv_eur": 0,
+        "gv_pct": 0.0,
+        "gewicht": 0.12010050165802227,
+        "kategorie": "Kern",
+        "region": "MSCI EM IMI",
+        "kaufdatum": "2026-12-09",
+        "these": "Kern: Schwellenländer inkl. Small Caps (TER 0,18 %), Ergänzung zu MSCI World, AT-Meldefonds."
+      }
+    ]
   },
   "transaktionen": [
     {
@@ -74,14 +166,99 @@
       "cash": 100000,
       "realisiert": 0,
       "begruendung": "Eröffnung ETF-Depot"
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "Aktien",
+      "typ": "Kauf",
+      "name": "Alphabet Inc. Class A",
+      "isin": "US02079K3059",
+      "handelsplatz": "Tradegate",
+      "stueck": 38,
+      "kurs": 260.3,
+      "kurswert": 9891.4,
+      "ordergebuehr": 9.9,
+      "fremdspesen": 0.85,
+      "kest": 0,
+      "cash": -9902.15,
+      "realisiert": 0,
+      "begruendung": "Aufbau Lauf 1: profitabler KI-Gewinner. Google Cloud Q3 +103 %, Auftragsbestand 561 Mrd. $, Anthropic-Beteiligung; Kurs ~29 % unter Hoch, Konsensziel ~394 $. Kurs: Tradegate Brief 260,30 € um 13:03 (Wien)."
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "Aktien",
+      "typ": "Kauf",
+      "name": "Eli Lilly & Co.",
+      "isin": "US5324571083",
+      "handelsplatz": "Tradegate",
+      "stueck": 7,
+      "kurs": 1315.6,
+      "kurswert": 9209.2,
+      "ordergebuehr": 9.9,
+      "fremdspesen": 0.85,
+      "kest": 0,
+      "cash": -9219.95,
+      "realisiert": 0,
+      "begruendung": "Aufbau Lauf 1: defensives Wachstum (Gesundheit). Umsatzprognose 2026 auf 91–92 Mrd. $ angehoben, Orforglipron-Start (u. a. China), 30 Mrd. $ Rückkauf; intakter Aufwärtstrend. Kurs: Tradegate Brief 1.315,60 € um 13:03 (Wien)."
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "Aktien",
+      "typ": "Kauf",
+      "name": "Erste Group Bank AG",
+      "isin": "AT0000652011",
+      "handelsplatz": "Tradegate",
+      "stueck": 91,
+      "kurs": 108.8,
+      "kurswert": 9900.8,
+      "ordergebuehr": 9.9,
+      "fremdspesen": 0.85,
+      "kest": 0,
+      "cash": -9911.55,
+      "realisiert": 0,
+      "begruendung": "Aufbau Lauf 1: Finanzwert/Österreich als Zins-Profiteur; Mehrheit (~52,5 %) an Erste Bank Polska erreicht, Deutsche Bank Kursziel 134 €. Kurs: Tradegate Brief 108,80 € um 13:03 (Wien)."
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "ETF",
+      "typ": "Kauf",
+      "name": "iShares Core MSCI World UCITS ETF (Acc)",
+      "isin": "IE00B4L5Y983",
+      "handelsplatz": "Tradegate",
+      "stueck": 430,
+      "kurs": 127.635,
+      "kurswert": 54883.05,
+      "ordergebuehr": 19.9,
+      "fremdspesen": 0.85,
+      "kest": 0,
+      "cash": -54903.8,
+      "realisiert": 0,
+      "begruendung": "Kern 1 (Ziel 55 %): breite Industrieländer-Basis, TER 0,20 %, thesaurierend, physisch, AT-Meldefonds. Kurs: Tradegate Brief 127,635 € um 13:03 (Wien)."
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "ETF",
+      "typ": "Kauf",
+      "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
+      "isin": "IE00BKM4GZ66",
+      "handelsplatz": "Tradegate",
+      "stueck": 273,
+      "kurs": 43.979,
+      "kurswert": 12006.27,
+      "ordergebuehr": 9.9,
+      "fremdspesen": 0.85,
+      "kest": 0,
+      "cash": -12017.02,
+      "realisiert": 0,
+      "begruendung": "Kern 2 (Ziel 12 %): Schwellenländer inkl. Small Caps (Korea/Taiwan-Speicherchips als Wachstumstreiber laut Goldman/Bergos), TER 0,18 %, thesaurierend, AT-Meldefonds. Kurs: Tradegate Brief 43,979 € um 13:03 (Wien)."
     }
   ],
   "verlauf": [
     {
       "datum": "2026-12-09",
-      "aktien": 100000,
-      "etf": 100000,
-      "gesamt": 200000
+      "aktien": 99967.75,
+      "etf": 99968.5,
+      "gesamt": 199936.25
     }
   ],
   "journal": [
@@ -90,7 +267,56 @@
       "depot": "Beide",
       "entscheidung": "Setup",
       "text": "Depots eröffnet mit je 100.000 € Cash. Der Agent läuft Mo–Fr um 20:17 (Wien) und baut die Depots schrittweise nach den Regeln auf."
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "Aktien",
+      "entscheidung": "Kauf",
+      "text": "Aufbau Lauf 1: 3 Käufe (Alphabet 38 Stk, Eli Lilly 7 Stk, Erste Group 91 Stk) à ~9–10 % = ~29 % investiert. Die Aufbauregel nennt 40–50 % in Lauf 1, wird aber durch max. 3 Orders/Lauf und max. 10 % je neue Position auf ~30 % begrenzt – strengere Regel hat Vorrang. Lage: Fed erhöht heute voraussichtlich auf 4,00–4,25 % (FedWatch ~95 %), US-CPI morgen (erw. 3,7 %), 10J-US-Rendite ~5 %, Brent ~91 $ (Iran-Konflikt); KI-Ausverkauf seit 4.12. (OpenAI-Umsatz unter Ziel, Nvidia-10-Q verspätet). Daher Fokus auf profitable Qualität über drei Sektoren statt Nvidia. Quellen: dpa-AFX/ariva, aktiencheck.de, Goldman 2027 (aktienmagazin.de), Bergos, Trefis, Tradegate."
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "ETF",
+      "entscheidung": "Kauf",
+      "text": "Kern aufgebaut: iShares Core MSCI World 430 Stk (~55 %) und Core MSCI EM IMI 273 Stk (~12 %) = ~67 % investiert. Satelliten (~33 %) in den nächsten 2–4 Wochen nach Fed/EZB (17.12.), Kandidaten Japan (Goldman/Bergos übergewichten) und US-Gesundheit (Defensive). Quellen: Goldman/Bergos-Ausblick 2027, dpa-AFX, Tradegate-Kurse 13:03."
     }
   ],
-  "watchlist": []
+  "watchlist": [
+    {
+      "datum": "2026-12-09",
+      "depot": "Aktien",
+      "name": "Microsoft Corp.",
+      "isin": "US5949181045",
+      "these": "Azure +48 %, Auftragsbestand ~677 Mrd. $, ~19 % unter Rekord, Forward-KGV ~22, 44 von 48 Analysten Kaufen.",
+      "einstieg": "Kauf in einem der nächsten Läufe, wenn Reaktion auf Fed-Entscheid (9.12.) und US-CPI (10.12.) verdaut ist; Kurs ≤ 450 € auf Tradegate.",
+      "status": "Kandidat (Aufbau Lauf 2)"
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "Aktien",
+      "name": "NVIDIA Corp.",
+      "isin": "US67066G1040",
+      "these": "Bewertung nach Absturz < 10× Gewinn, aber verspäteter 10-Q, eingeräumte Schwächen in internen Kontrollen, Unsicherheit um CEO-Freigabe.",
+      "einstieg": "Erst nach fristgerechter/ordentlicher Einreichung des 10-Q und Klarheit zu den Kontrollen erneut prüfen.",
+      "status": "Beobachten – kein Kauf"
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "ETF",
+      "name": "iShares Core MSCI Japan IMI UCITS ETF",
+      "isin": "IE00B4L5YX21",
+      "these": "Satellit Japan: Goldman und Bergos übergewichten Japan (Reformen, Ende der Niedriginflation).",
+      "einstieg": "Satellit ~8–10 % in Lauf 2–4; Meldefonds-Status und Kurs vor Kauf prüfen; Yen-Interventionsrisiko (USD/JPY ~161) beachten.",
+      "status": "Kandidat Satellit"
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "ETF",
+      "name": "iShares S&P 500 Health Care Sector UCITS ETF",
+      "isin": "IE00B43HR379",
+      "these": "Satellit defensives Wachstum: Goldman sieht US-Gesundheit als selektiven Defensivwert in Zinserhöhungsphase.",
+      "einstieg": "Satellit ~8 % in Lauf 2–4; Meldefonds-Status, TER und Volumen vor Kauf prüfen.",
+      "status": "Kandidat Satellit"
+    }
+  ]
 }
