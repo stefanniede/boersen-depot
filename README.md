@@ -5,7 +5,7 @@ Zwei simulierte Depots (Aktien und ETFs) mit je 100.000 € Startkapital, mit Ge
 **Simulation – keine echten Orders, keine Anlageberatung.**
 
 - Datenquelle: Claude Sheet „Börsen-Depot Simulation (flatex AT)“
-- Seite: `index.html` (GitHub Pages)
+- Seite: https://claudeboerse.2ix.at/ – `index.html` wird bei jedem Push auf `main` per GitHub Action (`.github/workflows/deploy.yml`) via FTP zu lima-city hochgeladen
 - Rohdaten: `data/depot.json`
 - Erzeugung: `python3 scripts/build_site.py`
 
