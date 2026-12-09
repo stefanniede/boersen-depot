@@ -1,6 +1,6 @@
 {
   "stand": "2026-12-09",
-  "stand_zeit": "17:00",
+  "stand_zeit": "17:47",
   "uebersicht": {
     "trading": {
       "startkapital": 100000.0,
@@ -51,6 +51,12 @@
       "zeit": "17:00",
       "trading": 100000,
       "benchmark": 127.635
+    },
+    {
+      "datum": "2026-12-09",
+      "zeit": "17:48",
+      "trading": 100000.0,
+      "benchmark": 128.28
     }
   ],
   "journal": [
@@ -60,7 +66,60 @@
       "depot": "Trading",
       "entscheidung": "Setup",
       "text": "Trading-Depot eröffnet mit 100.000 € Cash bei Trade Republic (Simulation). Der Agent läuft Mo–Fr um 9:43, 15:43 und 21:43 (Wien) und handelt aggressiv nach den Regeln."
+    },
+    {
+      "datum": "2026-12-09",
+      "zeit": "17:48",
+      "depot": "Trading",
+      "entscheidung": "Kein Trade",
+      "text": "Erster Lauf (manuell gestartet 17:47 Wien). Fed-Entscheid heute 20:00 Wien (Zinserhöhung voll eingepreist, Fokus auf Warsh-Ton) – kein Setup mit klarem Chance/Risiko ≥ 2:1 vor dem Termin; Reaktion im 21:43-Lauf handeln. Lage: US-Indizes leicht im Plus, Chips stark (NVIDIA +2,4 % trotz 10-Q-Frist), Tesla schwach nach geplatzten SpaceX-Gesprächen, DAX knapp unter 26.000, Bitcoin +9 % auf ~50.700 $ unter Widerstand, Douglas −8 % nach schwacher Prognose. Watchlist mit 5 Kandidaten angelegt. Quellen: Reuters/Yahoo Finance, Investing.com, Invezz, aktiencheck, XTB, CoinDesk, Tradegate."
     }
   ],
-  "watchlist": []
+  "watchlist": [
+    {
+      "datum": "2026-12-09",
+      "depot": "Trading",
+      "name": "Bitcoin",
+      "isin": "XF000BTC0017",
+      "these": "Erholung +9 % auf ~50.700 $ nach Absturz, Widerstand ~51.100 $; Katalysator Fed-Entscheid 20:00 Wien",
+      "einstieg": "Long bei Tagesschluss > 51.100 $ nach Fed, Stop < 46.000 $",
+      "status": "Kandidat"
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "Trading",
+      "name": "NVIDIA",
+      "isin": "US67066G1040",
+      "these": "10-Q nach Material Weakness (Huang-Untersuchung) verspätet; Einreichung ohne Restatement = Erleichterungsrallye, sonst Abverkauf. Tradegate 122,32/122,38 € (+2,4 %)",
+      "einstieg": "Long-KO/Call nach fristgerechter Einreichung; Put bei Fristversäumnis",
+      "status": "Kandidat"
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "Trading",
+      "name": "Douglas",
+      "isin": "DE000BEAU1Y4",
+      "these": "Prognose 2026/27 unter Konsens (EBIT-Marge 3,5–6 % vs. 6,2 %); Aktie −8 % (Tradegate 6,08/6,17 €, Tief 5,74)",
+      "einstieg": "Short nur bei Bruch 5,74 € und verfügbarem Put/Short-Produkt",
+      "status": "Beobachten"
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "Trading",
+      "name": "DAX",
+      "isin": "DE0008469008",
+      "these": "Fed-Zinserhöhung eingepreist; milder Warsh-Ton → 26.000, mehr Erhöhungen signalisiert → 25.000",
+      "einstieg": "KO Long über 26.000 bzw. KO Short unter 25.700 nach Fed",
+      "status": "Kandidat"
+    },
+    {
+      "datum": "2026-12-09",
+      "depot": "Trading",
+      "name": "Tesla",
+      "isin": "US88160R1014",
+      "these": "SpaceX-Fusionsgespräche geplatzt, ~200 Mrd. $ Börsenwert weg; Abwärtsmomentum",
+      "einstieg": "Short-KO bei neuem Tief nach Fed, oder Rebound-Long nach Kapitulation",
+      "status": "Beobachten"
+    }
+  ]
 }
