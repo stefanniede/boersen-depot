@@ -86,7 +86,7 @@
    "name": "Alphabet Inc. Class A",
    "ticker": "GOOGL",
    "handelsplatz": "Tradegate",
-   "kurs": 260.3,
+   "kurs": 258.5,
    "kursdatum": "2026-12-09",
    "kategorie": "Kommunikation/Tech",
    "region": "USA",
@@ -99,7 +99,7 @@
    "name": "Eli Lilly & Co.",
    "ticker": "LLY",
    "handelsplatz": "Tradegate",
-   "kurs": 1315.6,
+   "kurs": 1301.6,
    "kursdatum": "2026-12-09",
    "kategorie": "Gesundheit",
    "region": "USA",
@@ -112,7 +112,7 @@
    "name": "Erste Group Bank AG",
    "ticker": "EBS",
    "handelsplatz": "Tradegate",
-   "kurs": 108.8,
+   "kurs": 109.0,
    "kursdatum": "2026-12-09",
    "kategorie": "Finanzen",
    "region": "Europa (AT/CEE)",
@@ -125,7 +125,7 @@
    "name": "iShares Core MSCI World UCITS ETF (Acc)",
    "ticker": "EUNL",
    "handelsplatz": "Tradegate",
-   "kurs": 127.635,
+   "kurs": 127.88,
    "kursdatum": "2026-12-09",
    "kategorie": "Kern",
    "region": "MSCI World",
@@ -139,7 +139,7 @@
    "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
    "ticker": "IS3N",
    "handelsplatz": "Tradegate",
-   "kurs": 43.979,
+   "kurs": 44.319,
    "kursdatum": "2026-12-09",
    "kategorie": "Kern",
    "region": "MSCI EM IMI",
@@ -151,11 +151,11 @@
  "verlauf": [
   {
    "datum": "2026-12-09",
-   "aktien": 99967.75,
-   "etf": 99968.5,
-   "gesamt": 199936.25,
-   "notiz": "Lauf 1: Aktien 3 Käufe (~29 % investiert), ETF 2 Kernkäufe (~67 % investiert); Wert = Start minus Gebühren",
-   "benchmark": 127.635
+   "aktien": 99819.55,
+   "etf": 100166.67,
+   "gesamt": 199986.22,
+   "notiz": "Termin-Tag (Fed-Entscheid, CPI am 10.12.): keine Orders, Neubewertung zu Tradegate-Abendkursen",
+   "benchmark": 127.88
   }
  ],
  "journal": [
@@ -176,6 +176,18 @@
    "depot": "ETF",
    "entscheidung": "Kauf",
    "text": "Kern aufgebaut: iShares Core MSCI World 430 Stk (~55 %) und Core MSCI EM IMI 273 Stk (~12 %) = ~67 % investiert. Satelliten (~33 %) in den nächsten 2–4 Wochen nach Fed/EZB (17.12.), Kandidaten Japan (Goldman/Bergos übergewichten) und US-Gesundheit (Defensive). Quellen: Goldman/Bergos-Ausblick 2027, dpa-AFX, Tradegate-Kurse 13:03."
+  },
+  {
+   "datum": "2026-12-09",
+   "depot": "Aktien",
+   "entscheidung": "Halten – Termin-Tag",
+   "text": "Abendlauf 20:17: Fed-Zinsentscheid heute 20:00 MEZ (Markt erwartet +25 Bp auf 4,00–4,25 %, Ergebnis noch nicht in den Quellen), US-CPI morgen (10.12.) → Termin-Tag, keine Käufe; Aufbau-Lauf 2 (Kandidat Microsoft) verschoben. Bewertung mit Tradegate-Letztkursen: Alphabet 258,50 (−1,2 %), Eli Lilly 1.301,60 (−0,6 %), Erste Group 109,00 (+1,6 %). Kein Review-Kurs berührt, keine Dividenden. Quellen: cash-online.de, aktiencheck.de (Fed-Vorschau), Tradegate."
+  },
+  {
+   "datum": "2026-12-09",
+   "depot": "ETF",
+   "entscheidung": "Halten – Termin-Tag",
+   "text": "Fed-Entscheid heute Abend, CPI morgen → keine Satelliten-Käufe; Japan- und US-Gesundheits-ETF bleiben Kandidaten. MSCI World 127,88 (−0,4 %), MSCI EM IMI 44,32 (+0,2 %); Gewichte im Zielkorridor. Quellen: cash-online.de, Tradegate."
   }
  ],
  "watchlist": [
