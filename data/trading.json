@@ -1,6 +1,6 @@
 {
   "stand": "2026-12-09",
-  "stand_zeit": "17:47",
+  "stand_zeit": "21:43",
   "uebersicht": {
     "trading": {
       "startkapital": 100000.0,
@@ -57,6 +57,12 @@
       "zeit": "17:48",
       "trading": 100000.0,
       "benchmark": 128.28
+    },
+    {
+      "datum": "2026-12-09",
+      "zeit": "21:44",
+      "trading": 100000.0,
+      "benchmark": 127.695
     }
   ],
   "journal": [
@@ -73,6 +79,13 @@
       "depot": "Trading",
       "entscheidung": "Kein Trade",
       "text": "Erster Lauf (manuell gestartet 17:47 Wien). Fed-Entscheid heute 20:00 Wien (Zinserhöhung voll eingepreist, Fokus auf Warsh-Ton) – kein Setup mit klarem Chance/Risiko ≥ 2:1 vor dem Termin; Reaktion im 21:43-Lauf handeln. Lage: US-Indizes leicht im Plus, Chips stark (NVIDIA +2,4 % trotz 10-Q-Frist), Tesla schwach nach geplatzten SpaceX-Gesprächen, DAX knapp unter 26.000, Bitcoin +9 % auf ~50.700 $ unter Widerstand, Douglas −8 % nach schwacher Prognose. Watchlist mit 5 Kandidaten angelegt. Quellen: Reuters/Yahoo Finance, Investing.com, Invezz, aktiencheck, XTB, CoinDesk, Tradegate."
+    },
+    {
+      "datum": "2026-12-09",
+      "zeit": "21:44",
+      "depot": "Trading",
+      "entscheidung": "Kein Trade",
+      "text": "Lauf 21:43 Wien. Fed hob wie erwartet einstimmig um 25 Bp auf 4,00–4,25 % an, Projektion ≥ 2 weitere Erhöhungen 2027; Warsh: Inflation erhöht, aber nicht steigend – S&P 500/Nasdaq nach Pressekonferenz ca. −0,5 % (CNBC, Yahoo Finance, ABC). Bitcoin am Widerstand 51.078 $ abgewiesen, Rückfall auf ~50.000 $ (Kraken 50.028/50.047 $) – Long-Trigger (Schluss > 51.100 $) nicht erfüllt, auf Beobachten. NVIDIA: 10-Q laut SEC EDGAR bis 21:43 noch nicht eingereicht, Frist (12b-25) läuft heute ab – binäres Ereignis über Nacht ohne Richtungsvorteil, kein Einstieg; Tradegate 119,82/119,88 € (Spanne 117,52–123,44). Tesla Tradegate 322,00/322,05 € (−4 %), dritter Verlusttag nach geplatzten SpaceX-Gesprächen – Short nach ~15 % Rückgang wäre Hinterherlaufen, Chance/Risiko < 2:1. Douglas 6,03 € über Tief 5,74 – kein Short-Trigger. DAX-Handel geschlossen. Cash bleibt Position; Prüfung NVIDIA-Einreichung und Reaktion im 9:43-Lauf."
     }
   ],
   "watchlist": [
@@ -83,7 +96,7 @@
       "isin": "XF000BTC0017",
       "these": "Erholung +9 % auf ~50.700 $ nach Absturz, Widerstand ~51.100 $; Katalysator Fed-Entscheid 20:00 Wien",
       "einstieg": "Long bei Tagesschluss > 51.100 $ nach Fed, Stop < 46.000 $",
-      "status": "Kandidat"
+      "status": "Beobachten"
     },
     {
       "datum": "2026-12-09",
