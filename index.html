@@ -7,21 +7,36 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header{padding:28px 20px 8px;max-width:1280px;margin:auto}h1{margin:0;font-size:26px}
 .sub{color:var(--mut);margin-top:4px}.warn{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;background:rgba(217,119,6,.12);color:var(--acc2);font-size:13px}
-main{max-width:1280px;margin:auto;padding:8px 20px 40px;display:grid;gap:18px}
+main{max-width:1280px;margin:auto;padding:8px 20px 40px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-h2{margin:0 0 14px;font-size:18px}.grid3{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(360px,1fr))}
+h2{margin:0 0 14px;font-size:18px}.grid3{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr))}.grid3>*{min-width:0}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .tile{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.lbl{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
 .val{font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
 .pos{color:var(--pos)}.neg{color:var(--neg)}.muted{color:var(--mut)}.small{font-size:12px}.nw{white-space:nowrap}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
-.r{text-align:right;white-space:nowrap}.these{min-width:240px;max-width:460px}
-.split{display:flex;gap:20px;flex-wrap:wrap}.donut{width:240px;max-width:100%}.grow{flex:1;min-width:300px}
-.chartbox{position:relative;height:320px}
+.r{text-align:right;white-space:nowrap}.these{min-width:170px;max-width:420px}
+.split{display:flex;gap:20px;flex-wrap:wrap}.donut{width:200px;max-width:100%}.grow{flex:1 1 300px;min-width:0}
+.chartbox{position:relative;height:320px}canvas{max-width:100%}
 .tag{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--line)}.t-kauf{background:rgba(37,99,235,.15);color:var(--acc)}.t-verkauf{background:rgba(217,119,6,.15);color:var(--acc2)}
 .journal{list-style:none;margin:0;padding:0}.journal li{padding:10px 0;border-bottom:1px solid var(--line)}.jh{color:var(--mut);font-size:13px}
 footer{color:var(--mut);font-size:12px;text-align:center;padding:0 20px 30px}
+@media (max-width:860px){
+ body{font-size:14px}header{padding:18px 14px 4px}h1{font-size:21px}main{padding:6px 10px 28px;gap:12px}
+ .card{padding:14px 12px;border-radius:12px}h2{font-size:16px;margin-bottom:10px}
+ .tiles{grid-template-columns:1fr 1fr;gap:8px}.tile{padding:8px 10px}.val{font-size:15px}
+ .split{flex-direction:column;gap:12px}.donut{width:190px;margin:0 auto}
+ .chartbox{height:240px}
+ .tw{overflow:visible}.tw table,.tw tbody,.tw tr,.tw td{display:block;width:100%}.tw thead{display:none}
+ .tw tr{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;padding:6px 12px;margin-bottom:10px}
+ .tw td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:5px 0;border:0;text-align:right;white-space:normal}
+ .tw td::before{content:attr(data-label);color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.04em;text-align:left;flex-shrink:0}
+ .tw td.title{display:block;text-align:left;font-size:15px;padding:6px 0 8px;margin-bottom:2px;border-bottom:1px solid var(--line)}
+ .tw td.title{order:-1}.tw td.title::before{content:none}
+ .tw td.these{display:block;text-align:left;min-width:0;max-width:none}.tw td.these::before{display:block;margin-bottom:2px}
+ .tw td:has(> .cv:empty){display:none}
+}
 </style></head><body>
 <header><h1>Börsen-Depot Simulation</h1>
 <div class="sub">2 Depots à 100.000 € Startkapital · Gebühren und KESt nach flatex Österreich · Stand: <strong>2026-12-09</strong></div>
@@ -33,7 +48,7 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:0 20px 30px}
 <script type="application/json" id="data-verlauf">{"labels": ["2026-12-09"], "aktien": [100000.0], "etf": [100000.0]}</script></section>
 <section class="card"><h2>Aktien-Depot: Positionen</h2><div class="split"><div class="donut"><canvas id="donut-aktien"></canvas></div><div class="grow"><p class="muted">Noch keine Positionen – Kapital liegt als Cash bereit.</p></div></div><script type="application/json" id="data-aktien">{"labels": ["Cash"], "values": [100000.0]}</script></section>
 <section class="card"><h2>ETF-Depot: Positionen</h2><div class="split"><div class="donut"><canvas id="donut-etf"></canvas></div><div class="grow"><p class="muted">Noch keine Positionen – Kapital liegt als Cash bereit.</p></div></div><script type="application/json" id="data-etf">{"labels": ["Cash"], "values": [100000.0]}</script></section>
-<section class="card"><h2>Transaktionen</h2><div class='tw'><table><tr><th>Datum</th><th>Depot</th><th>Typ</th><th>Name</th><th class='r'>Stück</th><th class='r'>Kurs</th><th class='r'>Kurswert</th><th class='r'>Gebühren</th><th class='r'>KESt</th><th class='r'>Cash-Wirkung</th><th>Begründung</th></tr><tr><td class='nw'>2026-12-09</td><td>Aktien</td><td><span class='tag t-einzahlung'>Einzahlung</span></td><td>Startkapital<div class='muted small'> </div></td><td class='r'>–</td><td class='r'>–</td><td class='r'>100.000,00 €</td><td class='r'>0,00 €</td><td class='r'>0,00 €</td><td class='r pos'>100.000,00 €</td><td class='these'>Eröffnung Aktien-Depot</td></tr><tr><td class='nw'>2026-12-09</td><td>ETF</td><td><span class='tag t-einzahlung'>Einzahlung</span></td><td>Startkapital<div class='muted small'> </div></td><td class='r'>–</td><td class='r'>–</td><td class='r'>100.000,00 €</td><td class='r'>0,00 €</td><td class='r'>0,00 €</td><td class='r pos'>100.000,00 €</td><td class='these'>Eröffnung ETF-Depot</td></tr></table></div></section>
+<section class="card"><h2>Transaktionen</h2><div class='tw'><table><thead><tr><th class=''>Datum</th><th class=''>Depot</th><th class=''>Typ</th><th class=''>Name</th><th class='r'>Stück</th><th class='r'>Kurs</th><th class='r'>Kurswert</th><th class='r'>Gebühren</th><th class='r'>KESt</th><th class='r'>Cash-Wirkung</th><th class=''>Begründung</th></tr></thead><tbody><tr><td class='nw' data-label='Datum'><div class='cv'>2026-12-09</div></td><td class='' data-label='Depot'><div class='cv'>Aktien</div></td><td class='' data-label='Typ'><div class='cv'><span class='tag t-einzahlung'>Einzahlung</span></div></td><td class='title' data-label='Name'><div class='cv'>Startkapital<div class='muted small'> </div></div></td><td class='r' data-label='Stück'><div class='cv'>–</div></td><td class='r' data-label='Kurs'><div class='cv'>–</div></td><td class='r' data-label='Kurswert'><div class='cv'>100.000,00 €</div></td><td class='r' data-label='Gebühren'><div class='cv'>0,00 €</div></td><td class='r' data-label='KESt'><div class='cv'>0,00 €</div></td><td class='r pos' data-label='Cash-Wirkung'><div class='cv'>100.000,00 €</div></td><td class='these' data-label='Begründung'><div class='cv'>Eröffnung Aktien-Depot</div></td></tr><tr><td class='nw' data-label='Datum'><div class='cv'>2026-12-09</div></td><td class='' data-label='Depot'><div class='cv'>ETF</div></td><td class='' data-label='Typ'><div class='cv'><span class='tag t-einzahlung'>Einzahlung</span></div></td><td class='title' data-label='Name'><div class='cv'>Startkapital<div class='muted small'> </div></div></td><td class='r' data-label='Stück'><div class='cv'>–</div></td><td class='r' data-label='Kurs'><div class='cv'>–</div></td><td class='r' data-label='Kurswert'><div class='cv'>100.000,00 €</div></td><td class='r' data-label='Gebühren'><div class='cv'>0,00 €</div></td><td class='r' data-label='KESt'><div class='cv'>0,00 €</div></td><td class='r pos' data-label='Cash-Wirkung'><div class='cv'>100.000,00 €</div></td><td class='these' data-label='Begründung'><div class='cv'>Eröffnung ETF-Depot</div></td></tr></tbody></table></div></section>
 <div class="grid3"><section class="card"><h2>Journal</h2><ul class='journal'><li><div class='jh'><span class='nw'>2026-12-09</span> · Beide · <strong>Setup</strong></div><div>Depots eröffnet mit je 100.000 € Cash. Der Agent läuft Mo–Fr um 20:17 (Wien) und baut die Depots schrittweise nach den Regeln auf.</div></li></ul></section>
 <section class="card"><h2>Watchlist</h2><p class="muted">Watchlist ist leer.</p></section></div>
 </main>

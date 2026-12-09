@@ -74,27 +74,38 @@ def kpis(title, k):
     return f'<section class="card"><h2>{esc(title)}</h2><div class="tiles">{cells}</div></section>'
 
 
+def cell(label, content, klass=""):
+    """Eine Tabellenzelle; data-label wird auf dem Handy als Beschriftung gezeigt."""
+    return f"<td class='{klass}' data-label='{esc(label)}'><div class='cv'>{content}</div></td>"
+
+
+def table(cols, rows):
+    """cols: Liste (Label, CSS-Klasse); rows: Liste von Listen bereits erzeugter <td>."""
+    head = "".join(f"<th class='{c}'>{esc(l)}</th>" for l, c in cols)
+    body = "".join(f"<tr>{''.join(r)}</tr>" for r in rows)
+    return f"<div class='tw'><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>"
+
+
 def positions_table(rows, extra_label):
     if not rows:
         return '<p class="muted">Noch keine Positionen – Kapital liegt als Cash bereit.</p>'
-    head = (
-        "<tr><th>Name</th><th class='r'>Stück</th><th class='r'>Ø Kaufkurs</th><th class='r'>Kurs</th>"
-        "<th class='r'>Marktwert</th><th class='r'>G/V €</th><th class='r'>G/V %</th><th class='r'>Gewicht</th>"
-        f"<th>{esc(extra_label)}</th><th>These</th></tr>"
-    )
-    body = ""
+    cols = [("Name", ""), ("Stück", "r"), ("Ø Kaufkurs", "r"), ("Kurs", "r"), ("Marktwert", "r"),
+            ("G/V €", "r"), ("G/V %", "r"), ("Gewicht", "r"), (extra_label, ""), ("These", "")]
+    out = []
     for p in sorted(rows, key=lambda r: -(num(r.get("marktwert")) or 0)):
-        body += (
-            f"<tr><td><strong>{esc(p.get('name'))}</strong><div class='muted small'>{esc(p.get('isin'))} · {esc(p.get('handelsplatz'))}</div></td>"
-            f"<td class='r'>{qty(p.get('stueck'))}</td><td class='r'>{eur(p.get('kaufkurs'))}</td>"
-            f"<td class='r'>{eur(p.get('kurs'))}<div class='muted small'>{esc(p.get('kursdatum'))}</div></td>"
-            f"<td class='r'>{eur(p.get('marktwert'))}</td>"
-            f"<td class='r {cls(p.get('gv_eur'))}'>{eur(p.get('gv_eur'))}</td>"
-            f"<td class='r {cls(p.get('gv_pct'))}'>{pct(p.get('gv_pct'), True)}</td>"
-            f"<td class='r'>{pct(p.get('gewicht'))}</td>"
-            f"<td>{esc(p.get('kategorie'))}</td><td class='these'>{esc(p.get('these'))}</td></tr>"
-        )
-    return f"<div class='tw'><table>{head}{body}</table></div>"
+        out.append([
+            cell("Name", f"<strong>{esc(p.get('name'))}</strong><div class='muted small'>{esc(p.get('isin'))} · {esc(p.get('handelsplatz'))}</div>", "title"),
+            cell("Stück", qty(p.get("stueck")), "r"),
+            cell("Ø Kaufkurs", eur(p.get("kaufkurs")), "r"),
+            cell("Kurs", f"{eur(p.get('kurs'))}<div class='muted small'>{esc(p.get('kursdatum'))}</div>", "r"),
+            cell("Marktwert", f"<strong>{eur(p.get('marktwert'))}</strong>", "r"),
+            cell("G/V €", eur(p.get("gv_eur")), f"r {cls(p.get('gv_eur'))}"),
+            cell("G/V %", pct(p.get("gv_pct"), True), f"r {cls(p.get('gv_pct'))}"),
+            cell("Gewicht", pct(p.get("gewicht")), "r"),
+            cell(extra_label, esc(p.get("kategorie"))),
+            cell("These", esc(p.get("these")), "these"),
+        ])
+    return table(cols, out)
 
 
 def depot_section(key, title, positions, extra_label, cash):
@@ -112,24 +123,26 @@ def depot_section(key, title, positions, extra_label, cash):
 def transactions(rows):
     if not rows:
         return '<p class="muted">Keine Transaktionen.</p>'
-    head = (
-        "<tr><th>Datum</th><th>Depot</th><th>Typ</th><th>Name</th><th class='r'>Stück</th><th class='r'>Kurs</th>"
-        "<th class='r'>Kurswert</th><th class='r'>Gebühren</th><th class='r'>KESt</th><th class='r'>Cash-Wirkung</th><th>Begründung</th></tr>"
-    )
-    body = ""
+    cols = [("Datum", ""), ("Depot", ""), ("Typ", ""), ("Name", ""), ("Stück", "r"), ("Kurs", "r"),
+            ("Kurswert", "r"), ("Gebühren", "r"), ("KESt", "r"), ("Cash-Wirkung", "r"), ("Begründung", "")]
+    out = []
     for t in sorted(rows, key=lambda r: str(r.get("datum", "")), reverse=True):
         fees = (num(t.get("ordergebuehr")) or 0) + (num(t.get("fremdspesen")) or 0)
         typ = str(t.get("typ", ""))
-        body += (
-            f"<tr><td class='nw'>{esc(t.get('datum'))}</td><td>{esc(t.get('depot'))}</td>"
-            f"<td><span class='tag t-{esc(typ.lower())}'>{esc(typ)}</span></td>"
-            f"<td>{esc(t.get('name'))}<div class='muted small'>{esc(t.get('isin'))} {esc(t.get('handelsplatz'))}</div></td>"
-            f"<td class='r'>{qty(t.get('stueck'))}</td><td class='r'>{eur(t.get('kurs'))}</td>"
-            f"<td class='r'>{eur(t.get('kurswert'))}</td><td class='r'>{eur(fees)}</td>"
-            f"<td class='r'>{eur(t.get('kest'))}</td><td class='r {cls(t.get('cash'))}'>{eur(t.get('cash'))}</td>"
-            f"<td class='these'>{esc(t.get('begruendung'))}</td></tr>"
-        )
-    return f"<div class='tw'><table>{head}{body}</table></div>"
+        out.append([
+            cell("Datum", esc(t.get("datum")), "nw"),
+            cell("Depot", esc(t.get("depot"))),
+            cell("Typ", f"<span class='tag t-{esc(typ.lower())}'>{esc(typ)}</span>"),
+            cell("Name", f"{esc(t.get('name'))}<div class='muted small'>{esc(t.get('isin'))} {esc(t.get('handelsplatz'))}</div>", "title"),
+            cell("Stück", qty(t.get("stueck")), "r"),
+            cell("Kurs", eur(t.get("kurs")), "r"),
+            cell("Kurswert", eur(t.get("kurswert")), "r"),
+            cell("Gebühren", eur(fees), "r"),
+            cell("KESt", eur(t.get("kest")), "r"),
+            cell("Cash-Wirkung", eur(t.get("cash")), f"r {cls(t.get('cash'))}"),
+            cell("Begründung", esc(t.get("begruendung")), "these"),
+        ])
+    return table(cols, out)
 
 
 def journal(rows):
@@ -147,14 +160,16 @@ def journal(rows):
 def watchlist(rows):
     if not rows:
         return '<p class="muted">Watchlist ist leer.</p>'
-    head = "<tr><th>Datum</th><th>Depot</th><th>Name</th><th>These / Katalysator</th><th>Einstieg</th><th>Status</th></tr>"
-    body = "".join(
-        f"<tr><td class='nw'>{esc(w.get('datum'))}</td><td>{esc(w.get('depot'))}</td>"
-        f"<td>{esc(w.get('name'))}<div class='muted small'>{esc(w.get('isin'))}</div></td>"
-        f"<td class='these'>{esc(w.get('these'))}</td><td>{esc(w.get('einstieg'))}</td><td>{esc(w.get('status'))}</td></tr>"
-        for w in rows
-    )
-    return f"<div class='tw'><table>{head}{body}</table></div>"
+    cols = [("Name", ""), ("Datum", ""), ("Depot", ""), ("These / Katalysator", ""), ("Einstieg", ""), ("Status", "")]
+    out = [[
+        cell("Name", f"<strong>{esc(w.get('name'))}</strong><div class='muted small'>{esc(w.get('isin'))}</div>", "title"),
+        cell("Datum", esc(w.get("datum")), "nw"),
+        cell("Depot", esc(w.get("depot"))),
+        cell("These", esc(w.get("these")), "these"),
+        cell("Einstieg", esc(w.get("einstieg")), "these"),
+        cell("Status", esc(w.get("status"))),
+    ] for w in rows]
+    return table(cols, out)
 
 
 CSS = """
@@ -163,21 +178,36 @@ CSS = """
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header{padding:28px 20px 8px;max-width:1280px;margin:auto}h1{margin:0;font-size:26px}
 .sub{color:var(--mut);margin-top:4px}.warn{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:999px;background:rgba(217,119,6,.12);color:var(--acc2);font-size:13px}
-main{max-width:1280px;margin:auto;padding:8px 20px 40px;display:grid;gap:18px}
+main{max-width:1280px;margin:auto;padding:8px 20px 40px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-h2{margin:0 0 14px;font-size:18px}.grid3{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(360px,1fr))}
+h2{margin:0 0 14px;font-size:18px}.grid3{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr))}.grid3>*{min-width:0}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .tile{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.lbl{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
 .val{font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
 .pos{color:var(--pos)}.neg{color:var(--neg)}.muted{color:var(--mut)}.small{font-size:12px}.nw{white-space:nowrap}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
-.r{text-align:right;white-space:nowrap}.these{min-width:240px;max-width:460px}
-.split{display:flex;gap:20px;flex-wrap:wrap}.donut{width:240px;max-width:100%}.grow{flex:1;min-width:300px}
-.chartbox{position:relative;height:320px}
+.r{text-align:right;white-space:nowrap}.these{min-width:170px;max-width:420px}
+.split{display:flex;gap:20px;flex-wrap:wrap}.donut{width:200px;max-width:100%}.grow{flex:1 1 300px;min-width:0}
+.chartbox{position:relative;height:320px}canvas{max-width:100%}
 .tag{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--line)}.t-kauf{background:rgba(37,99,235,.15);color:var(--acc)}.t-verkauf{background:rgba(217,119,6,.15);color:var(--acc2)}
 .journal{list-style:none;margin:0;padding:0}.journal li{padding:10px 0;border-bottom:1px solid var(--line)}.jh{color:var(--mut);font-size:13px}
 footer{color:var(--mut);font-size:12px;text-align:center;padding:0 20px 30px}
+@media (max-width:860px){
+ body{font-size:14px}header{padding:18px 14px 4px}h1{font-size:21px}main{padding:6px 10px 28px;gap:12px}
+ .card{padding:14px 12px;border-radius:12px}h2{font-size:16px;margin-bottom:10px}
+ .tiles{grid-template-columns:1fr 1fr;gap:8px}.tile{padding:8px 10px}.val{font-size:15px}
+ .split{flex-direction:column;gap:12px}.donut{width:190px;margin:0 auto}
+ .chartbox{height:240px}
+ .tw{overflow:visible}.tw table,.tw tbody,.tw tr,.tw td{display:block;width:100%}.tw thead{display:none}
+ .tw tr{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;padding:6px 12px;margin-bottom:10px}
+ .tw td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:5px 0;border:0;text-align:right;white-space:normal}
+ .tw td::before{content:attr(data-label);color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.04em;text-align:left;flex-shrink:0}
+ .tw td.title{display:block;text-align:left;font-size:15px;padding:6px 0 8px;margin-bottom:2px;border-bottom:1px solid var(--line)}
+ .tw td.title{order:-1}.tw td.title::before{content:none}
+ .tw td.these{display:block;text-align:left;min-width:0;max-width:none}.tw td.these::before{display:block;margin-bottom:2px}
+ .tw td:has(> .cv:empty){display:none}
+}
 """
 
 JS = """
