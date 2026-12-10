@@ -24,6 +24,17 @@ Befehle (PROFIL = langfrist | trading):
         Trend-Aktien unabhängig von Indizes (viel gesuchte Werte, Wachstums-Tech, aggressive Nebenwerte – nur
         intakte Aufwärtstrends); Quartalszahlen heute und am nächsten Handelstag (Nasdaq); Krypto.
         Schreibt state/scan-PROFIL.json (Standard-PROFIL: trading).
+  python3 scripts/marktdaten.py scan langfrist [--top N]
+        Langfrist-Scan: Lücken-Analyse des Depots, Europa (DAX, MDAX, ATX, Euro Stoxx 50) mit Bewertung und Jahrestrend –
+        Aufwärtstrends mit vernünftigem KGV und „Qualität im Ausverkauf“; USA-Screener für unterbewertetes Wachstum,
+        unterbewertete Großwerte und Wachstums-Tech; ETF-Rotation (Region/Sektor gegenüber MSCI World).
+  python3 scripts/marktdaten.py fundamental ISIN [ISIN ...]
+        Steckbrief einer Aktie: KGV (aktuell und erwartet), PEG, Dividende, Gewinn je Aktie, Umsatzwachstum, Marge,
+        Eigenkapitalrendite und -quote, 200-Tage-Linie, Performance, relative Stärke (Quelle onvista).
+  python3 scripts/marktdaten.py etf ISIN [ISIN ...] [--kern]
+        ETF-Prüfung nach den Regeln: Meldefonds-Status AT, TER, Fondsgröße, Ertragsverwendung, Replikation, Performance.
+  python3 scripts/marktdaten.py luecken
+        Lücken-Analyse des Langfrist-Depots: Sektoren und Regionen gegen die Grenzen, fehlende Sektoren, ETF-Kern/Satelliten.
   python3 scripts/marktdaten.py isin SUCHBEGRIFF
         ISIN zu Ticker oder Name finden (z. B. „AMD“, „Rheinmetall“), über die onvista-Suche.
 
@@ -659,6 +670,363 @@ def cmd_scan(profil, top, min_mcap):
     print(f"\nGespeichert: state/scan-{profil}.json – ISIN zu einem US-Ticker: python3 scripts/marktdaten.py isin TICKER")
 
 
+# ------------------------------------------------------------------ Langfrist: Steckbriefe, ETF-Check, Lücken, Scan
+from concurrent.futures import ThreadPoolExecutor
+
+YAHOO_SUFFIX = {"GER": ".DE", "VIE": ".VI", "PAR": ".PA", "AMS": ".AS", "MCE": ".MC", "BRU": ".BR", "MIL": ".MI",
+                "HEL": ".HE", "LIS": ".LS", "DUB": ".IR", "SWX": ".SW", "STO": ".ST", "CPH": ".CO", "OSL": ".OL"}
+SEKTOREN = ["Technologie", "Kommunikation", "Gesundheit", "Finanzen", "Industrie", "Konsum zyklisch", "Konsum Basis",
+            "Energie", "Versorger", "Grundstoffe", "Immobilien"]
+# Region- und Sektor-ETFs für die Satelliten-Rotation (Prüfung von TER/Meldefonds vor jedem Kauf mit `etf`)
+ETF_ROTATION = [
+    ("IE00B4L5Y983", "MSCI World (Referenz)"), ("IE00B5BMR087", "S&P 500"), ("IE00B53SZB19", "Nasdaq 100"),
+    ("IE00B4K48X80", "MSCI Europe"), ("LU0274211480", "DAX"), ("IE00B4L5YX21", "MSCI Japan IMI"),
+    ("IE00BKM4GZ66", "MSCI EM IMI"), ("IE00BZCQB185", "MSCI India"), ("IE00BJ5JPG56", "MSCI China"),
+    ("IE00BF4RFH31", "MSCI World Small Cap"), ("IE00B43HR379", "S&P 500 Gesundheit"),
+    ("IE00BM67HK77", "MSCI World Gesundheit"), ("IE00B3WJKG14", "S&P 500 Informationstechnologie"),
+    ("IE00BM67HT60", "MSCI World IT"), ("IE00BMC38736", "Halbleiter (VanEck)"), ("IE00BYZK4552", "Automation & Robotik"),
+    ("IE00BYXG2H39", "Nasdaq US Biotech"), ("IE00B1XNHC34", "Global Clean Energy"), ("IE000YYE6WK5", "Verteidigung (VanEck)"),
+]
+
+
+def ov_snapshot(isin):
+    q = json.loads(hole("https://api.onvista.de/api/v1/instruments/query?searchValue=" + urllib.parse.quote(isin)))
+    treffer = [x for x in q.get("list", []) if (x.get("urls") or {}).get("WEBSITE") and (x.get("isin") in (isin, None))]
+    if not treffer:
+        raise RuntimeError(f"onvista kennt {isin} nicht")
+    url = treffer[0]["urls"]["WEBSITE"]
+    h = hole(url)
+    d = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))
+    return url, d["props"]["pageProps"]["data"]["snapshot"]
+
+
+def sektor_norm(text):
+    t = str(text or "").lower()
+    regeln = [("Kommunikation", ("kommunikation", "telekom", "medien", "internet")),
+              ("Technologie", ("tech", "software", "halbleiter", "informationstechn", " it", "computer", "elektronik")),
+              ("Gesundheit", ("gesund", "pharma", "medizin", "biotech")), ("Finanzen", ("finanz", "bank", "versicher")),
+              ("Konsum Basis", ("basis", "lebensmittel", "getränk", "nahrung", "haushalt", "tabak")),
+              ("Konsum zyklisch", ("konsum", "einzelhandel", "auto", "luxus", "freizeit", "reise", "bekleidung")),
+              ("Energie", ("energie", "öl", "gas", "erdöl")), ("Versorger", ("versorg", "strom", "wasser")),
+              ("Grundstoffe", ("chemie", "rohstoff", "grundstoff", "bergbau", "stahl", "metall", "papier")),
+              ("Immobilien", ("immobil",)),
+              ("Industrie", ("industrie", "rüstung", "verteidig", "luftfahrt", "maschinen", "logistik", "bau", "transport"))]
+    for name, keys in regeln:
+        if any(k in t for k in keys):
+            return name
+    return "Sonstige"
+
+
+def region_norm(text):
+    t = str(text or "").lower()
+    wort = lambda *ks: any(re.search(rf"\b{re.escape(k)}\b", t) for k in ks)
+    if wort("usa", "us", "nordamerika", "kanada", "vereinigte staaten"):
+        return "Nordamerika"
+    if wort("japan", "asien", "china", "taiwan", "korea", "indien", "em", "schwellenländer", "lateinamerika", "brasilien"):
+        return "Asien/Schwellenländer"
+    if wort("europa", "eu", "at", "de", "cee", "österreich", "deutschland", "frankreich", "schweiz", "uk", "niederlande"):
+        return "Europa"
+    return "Sonstige"
+
+
+def fundamental(isin):
+    url, s = ov_snapshot(isin)
+    inst, comp = s.get("instrument") or {}, s.get("company") or {}
+    br = comp.get("branch") or {}
+    jahr = jetzt().year
+    fund = {str(e.get("label")): e for e in ((s.get("stocksCnFundamentalList") or {}).get("list") or [])}
+    fin = {str(e.get("label")): e for e in ((s.get("stocksCnFinancialList") or {}).get("list") or [])}
+    bil = [e for e in ((s.get("stocksBalanceSheetList") or {}).get("list") or [])]
+    tech, perf = s.get("stocksCnTechnical") or {}, s.get("cnPerformance") or {}
+    q = s.get("quote") or {}
+
+    def f(lbl, key, d):
+        v = (d.get(lbl) or {}).get(key)
+        return round(v, 2) if isinstance(v, (int, float)) else None
+    kgv = {lbl: f(lbl, "cnPer", fund) for lbl in (str(jahr - 1), f"{jahr}e", f"{jahr + 1}e", f"{jahr + 2}e") if lbl in fund}
+    eps = {lbl: f(lbl, "cnEpsAdj", fin) for lbl in (str(jahr - 2), str(jahr - 1), f"{jahr}e", f"{jahr + 1}e", f"{jahr + 2}e") if lbl in fin}
+    out = {"isin": isin, "name": inst.get("name"), "url": url, "sektor_onvista": (br.get("sector") or {}).get("name"),
+           "branche": br.get("name"), "land": comp.get("nameCountry"),
+           "sektor": sektor_norm(f"{br.get('name')} {(br.get('sector') or {}).get('name')}"),
+           "mcap_mrd_eur": round(((s.get("stocksFigure") or {}).get("marketCapCompany") or 0) / 1e9, 1) or None,
+           "kurs": zahl(q.get("last")), "kgv": kgv, "eps": eps,
+           "peg_naechstes_jahr": f(f"{jahr + 1}e", "cnPeg", fund), "div_rendite_pct": f(f"{jahr}e", "cnDivYield", fund)}
+    if len(bil) >= 2:
+        a, b = bil[-1], bil[-2]
+        def rate(x, y):
+            return round((x / y - 1) * 100, 1) if x and y else None
+        out["bilanzjahr"] = a.get("label")
+        out["umsatz_mrd"] = a.get("turnover") and round(a["turnover"] / 1e9, 2)
+        out["waehrung_bilanz"] = a.get("isoCurrency")
+        out["umsatzwachstum_pct"] = rate(a.get("turnover"), b.get("turnover"))
+        out["nettomarge_pct"] = round(a["earningsAfterTax"] / a["turnover"] * 100, 1) if a.get("earningsAfterTax") and a.get("turnover") else None
+        out["ek_quote_pct"] = round(a["shareholdersEquity"] / a["totalAssets"] * 100, 1) if a.get("shareholdersEquity") and a.get("totalAssets") else None
+        out["ek_rendite_pct"] = round(a["earningsAfterTax"] / a["shareholdersEquity"] * 100, 1) if a.get("earningsAfterTax") and a.get("shareholdersEquity") else None
+    k = out["kurs"]
+    ma200 = tech.get("movingAverage200")
+    out["ueber_200_tage_linie"] = (k > ma200) if k and ma200 else None
+    out["abstand_200_tage_pct"] = round((k / ma200 - 1) * 100, 1) if k and ma200 else None
+    out["perf_3m_pct"], out["perf_6m_pct"], out["perf_1j_pct"] = (perf.get("performanceAbsM3"), perf.get("performanceAbsM6"),
+                                                              perf.get("performanceAbsW52"))
+    out["rel_staerke_1j"] = tech.get("relativeStrengthLevy250") and round(tech["relativeStrengthLevy250"], 2)
+    return out
+
+
+def druck_fundamental(x):
+    print(f"\n{x['name']} ({x['isin']}) – {x.get('branche')} / {x.get('sektor_onvista')} → Sektor {x['sektor']}, {x.get('land')}, "
+          f"Marktkap. {x.get('mcap_mrd_eur')} Mrd €")
+    print(f"  Bewertung: KGV {', '.join(f'{k} {v}' for k, v in x['kgv'].items()) or '–'} | PEG nächstes Jahr {x.get('peg_naechstes_jahr')} | "
+          f"Dividendenrendite {x.get('div_rendite_pct')} %")
+    print(f"  Gewinn je Aktie: {', '.join(f'{k} {v}' for k, v in x['eps'].items()) or '–'}")
+    if x.get("bilanzjahr"):
+        print(f"  Bilanz {x['bilanzjahr']}: Umsatz {x.get('umsatz_mrd')} Mrd {x.get('waehrung_bilanz')} ({x.get('umsatzwachstum_pct')} % ggü. Vorjahr), "
+              f"Nettomarge {x.get('nettomarge_pct')} %, Eigenkapitalrendite {x.get('ek_rendite_pct')} %, Eigenkapitalquote {x.get('ek_quote_pct')} %")
+    print(f"  Trend: Kurs {x.get('kurs')}, {'über' if x.get('ueber_200_tage_linie') else 'unter'} der 200-Tage-Linie "
+          f"({x.get('abstand_200_tage_pct')} %), Performance 3M {x.get('perf_3m_pct')} %, 6M {x.get('perf_6m_pct')} %, "
+          f"1J {x.get('perf_1j_pct')} %, relative Stärke 1J {x.get('rel_staerke_1j')} (>1 = stärker als der eigene Schnitt)")
+    print(f"  Quelle: {x['url']}")
+
+
+def etf_info(isin):
+    out = {"isin": isin}
+    try:
+        h = hole(f"https://www.justetf.com/at/etf-profile.html?isin={isin}")
+        t = html_text(h)
+        def such(muster):
+            m = re.search(muster, t)
+            return m.group(1).strip() if m else None
+        out.update({"ter_pct": zahl(such(r"Gesamtkostenquote \(TER\) ([0-9,]+)% p\.a\.")),
+                    "fondsgroesse_mio_eur": zahl((such(r"Fondsgröße EUR ([0-9.,]+) Mio") or "").replace(".", "")),
+                    "replikation": such(r"Replikationsmethode (\w+(?: \( [^)]+ \))?)"),
+                    "ertragsverwendung": such(r"Ertragsverwendung (\w+)"), "domizil": such(r"Fondsdomizil (\w+)"),
+                    "steuerstatus_at": such(r"Steuerstatus Österreich (Meldefonds|Kein Meldefonds|Nicht-Meldefonds|[\w-]+)"),
+                    "auflage": such(r"Auflagedatum (\d+\. \w+ \d{4})"), "quelle_justetf": f"https://www.justetf.com/at/etf-profile.html?isin={isin}"})
+    except Exception as e:
+        out["hinweis_justetf"] = str(e)
+    try:
+        url, s = ov_snapshot(isin)
+        det, base = s.get("fundsDetails") or {}, s.get("fundsBaseData") or {}
+        out["name"] = (s.get("instrument") or {}).get("name") or det.get("officialName")
+        out["schwerpunkt"] = (det.get("fundsInvestmentFocus") or {}).get("name")
+        out.setdefault("ter_pct", base.get("ongoingCharges"))
+        if not out.get("fondsgroesse_mio_eur") and base.get("volumeFundEuro"):
+            out["fondsgroesse_mio_eur"] = round(base["volumeFundEuro"] / 1e6)
+        out["performance_pct"] = {p["timeSpan"]: round(p["performanceTimeSpanPct"], 1)
+                                  for p in ((s.get("fundsPerformanceList") or {}).get("list") or [])
+                                  if p.get("timeSpan") in ("1M", "3M", "1Y", "3Y") and p.get("performanceTimeSpanPct") is not None}
+        out["quelle_onvista"] = url
+    except Exception as e:
+        out["hinweis_onvista"] = str(e)
+    return out
+
+
+def html_text(h):
+    import html as _html
+    return _html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h)))
+
+
+def etf_regelcheck(e, rolle="Satellit"):
+    grenze = 0.30 if rolle == "Kern" else 0.75
+    checks = [("Meldefonds (AT)", e.get("steuerstatus_at") == "Meldefonds", e.get("steuerstatus_at")),
+              (f"TER ≤ {grenze:.2f} %", e.get("ter_pct") is not None and e["ter_pct"] <= grenze, e.get("ter_pct")),
+              ("Fondsgröße ≥ 100 Mio. €", (e.get("fondsgroesse_mio_eur") or 0) >= 100, e.get("fondsgroesse_mio_eur")),
+              ("thesaurierend (bevorzugt)", (e.get("ertragsverwendung") or "").lower().startswith("thesaur"), e.get("ertragsverwendung")),
+              ("physisch (bevorzugt)", (e.get("replikation") or "").lower().startswith("physisch"), e.get("replikation"))]
+    return checks
+
+
+def cmd_etf(isins, rolle):
+    for i in isins:
+        e = etf_info(i)
+        print(f"\n{e.get('name') or i} ({i}) – {e.get('schwerpunkt') or ''}")
+        print(f"  TER {e.get('ter_pct')} % | Fondsgröße {e.get('fondsgroesse_mio_eur')} Mio € | {e.get('replikation')} | "
+              f"{e.get('ertragsverwendung')} | Domizil {e.get('domizil')} | Steuerstatus AT: {e.get('steuerstatus_at')} | Auflage {e.get('auflage')}")
+        if e.get("performance_pct"):
+            print("  Performance: " + ", ".join(f"{k} {v:+.1f} %" for k, v in e["performance_pct"].items()))
+        print(f"  Regel-Check ({rolle}):")
+        for name, ok, wert in etf_regelcheck(e, rolle):
+            print(f"    {'OK  ' if ok else 'NEIN'} {name}: {wert}")
+        print(f"  Quellen: {e.get('quelle_justetf')} | {e.get('quelle_onvista')} | Gegenprobe OeKB: "
+              f"https://my.oekb.at/kapitalmarkt-services/kms-output/fonds-info/sd/af/f?isin={i}")
+        for k in ("hinweis_justetf", "hinweis_onvista"):
+            if e.get(k):
+                print(f"  Hinweis: {e[k]}")
+        time.sleep(0.3)
+
+
+def luecken(drucken=True):
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import ledger
+    st = ledger.load("langfrist")
+    _, pos, ov, _, _ = ledger.evaluate("langfrist", st, strict=False)
+    erg = {}
+    akt = [p for p in pos if p["depot"] == "Aktien"]
+    wert = (ov.get("Aktien") or {}).get("depotwert") or 1
+    sek, reg = {}, {}
+    for p in akt:
+        s_, r_ = sektor_norm(p.get("kategorie")), region_norm(p.get("region"))
+        sek[s_] = sek.get(s_, 0) + p["marktwert"] / wert
+        reg[r_] = reg.get(r_, 0) + p["marktwert"] / wert
+    inv = (ov.get("Aktien") or {}).get("invest_quote") or 0
+    fehlend_s = [s_ for s_ in SEKTOREN if s_ not in sek]
+    fehlend_r = [r_ for r_ in ("Europa", "Nordamerika", "Asien/Schwellenländer") if reg.get(r_, 0) < 0.10]
+    investiert = sum(sek.values()) or 1
+    ueber_s = [f"{k} {v / investiert * 100:.0f} % des investierten Teils" for k, v in sek.items() if v / investiert > 0.35]
+    ueber_r = [f"{k} {v / investiert * 100:.0f} % des investierten Teils" for k, v in reg.items() if v / investiert > 0.65]
+    erg["aktien"] = {"positionen": len(akt), "investiert_pct": round(inv * 100, 1),
+                     "sektoren_pct": {k: round(v * 100, 1) for k, v in sorted(sek.items(), key=lambda x: -x[1])},
+                     "regionen_pct": {k: round(v * 100, 1) for k, v in sorted(reg.items(), key=lambda x: -x[1])},
+                     "fehlende_sektoren": fehlend_s, "schwache_regionen": fehlend_r,
+                     "ueber_grenze": ueber_s + ueber_r}
+    etfs = [p for p in pos if p["depot"] == "ETF"]
+    ew = (ov.get("ETF") or {}).get("depotwert") or 1
+    kern = sum(p["marktwert"] for p in etfs if "kern" in str(p.get("kategorie", "")).lower()) / ew
+    sat = sum(p["marktwert"] for p in etfs if "satell" in str(p.get("kategorie", "")).lower()) / ew
+    erg["etf"] = {"anzahl": len(etfs), "kern_pct": round(kern * 100, 1), "satelliten_pct": round(sat * 100, 1),
+                  "abweichung_ziel": [f"{p['name']}: Ist {p['gewicht'] * 100:.1f} % / Ziel {float(p['zielgewicht']) * 100:.1f} %"
+                                      for p in etfs if p.get("zielgewicht") not in (None, "")]}
+    if drucken:
+        a, e = erg["aktien"], erg["etf"]
+        print("== Lücken-Analyse Langfrist (Regeln: 12–20 Aktien, je Sektor ≤ 35 %, je Region ≤ 65 %; ETF Kern 60–75 %, Satelliten 25–40 %, 4–10 ETFs) ==")
+        print(f"Aktien-Depot: {a['positionen']} Positionen, {a['investiert_pct']} % investiert")
+        print("  Sektoren: " + (", ".join(f"{k} {v} %" for k, v in a["sektoren_pct"].items()) or "–"))
+        print("  Regionen: " + (", ".join(f"{k} {v} %" for k, v in a["regionen_pct"].items()) or "–"))
+        print("  Nicht vertreten: " + (", ".join(a["fehlende_sektoren"]) or "–"))
+        print("  Regionen unter 10 % des Depots: " + (", ".join(a["schwache_regionen"]) or "–"))
+        if a["ueber_grenze"]:
+            print("  Über der Grenze (bezogen auf den investierten Teil): " + "; ".join(a["ueber_grenze"]))
+        print(f"  → Suche bevorzugt in: {', '.join(a['schwache_regionen'] + a['fehlende_sektoren'][:6]) or 'breit'}")
+        print(f"ETF-Depot: {e['anzahl']} ETFs, Kern {e['kern_pct']} %, Satelliten {e['satelliten_pct']} %")
+        for z in e["abweichung_ziel"]:
+            print("  " + z)
+    return erg
+
+
+def trend_aus_chart_eu(sym):
+    try:
+        r = yahoo(sym, rng="1y", interval="1d")
+    except Exception:
+        return None
+    c = [x for x in r["indicators"]["quote"][0]["close"] if x is not None]
+    if len(c) < 130:
+        return None
+    p = r["meta"].get("regularMarketPrice") or c[-1]
+    s50, s200 = sum(c[-50:]) / 50, sum(c[-200:]) / min(200, len(c))
+    return {"trend": trend_label(p, s50, s200), "abstand_52w_hoch_pct": round((p / max(c) - 1) * 100, 1),
+            "perf_6m_pct": round((p / c[-127] - 1) * 100, 1), "perf_1j_pct": round((p / c[0] - 1) * 100, 1)}
+
+
+def cmd_scan_langfrist(top):
+    n = jetzt()
+    erg = {"zeit": fmt_zeit(n), "profil": "langfrist"}
+    erg["luecken"] = luecken(True)
+    print(f"\n== Langfrist-Scan {fmt_zeit(n)} (Wien) – Kandidaten zur Prüfung, keine Empfehlung ==")
+
+    # Europa: Indexmitglieder mit Bewertung (onvista) und Jahrestrend (Yahoo)
+    werte = []
+    for name, isin in [("DAX", "DE0008469008"), ("MDAX", "DE0008467416"), ("ATX", "AT0000999982"), ("Euro Stoxx 50", "EU0009658145")]:
+        try:
+            for c in index_mitglieder(isin):
+                i, q = c.get("instrument") or {}, c.get("quote") or {}
+                code = (q.get("market") or {}).get("codeExchange")
+                sym = (i.get("homeSymbol") or i.get("symbol") or "") + YAHOO_SUFFIX.get(code, "")
+                if not YAHOO_SUFFIX.get(code) or any(w["isin"] == i.get("isin") for w in werte):
+                    continue
+                werte.append({"index": name, "name": i.get("name"), "isin": i.get("isin"), "symbol": sym,
+                              "kgv": c.get("cnPer") and round(c["cnPer"], 1), "div_pct": c.get("cnDivYield") and round(c["cnDivYield"], 2),
+                              "mcap_mrd": c.get("marketCapitalization") and round(c["marketCapitalization"] / 1e9, 1)})
+        except Exception as e:
+            print(f"{name}: nicht verfügbar – {e}")
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        trends = list(ex.map(lambda w: trend_aus_chart_eu(w["symbol"]), werte))
+    for w, t in zip(werte, trends):
+        if t:
+            w.update(t)
+    werte = [w for w in werte if w.get("trend")]
+    stark = sorted([w for w in werte if w["trend"] == "Aufwärtstrend" and w.get("kgv") and 0 < w["kgv"] <= 35],
+                   key=lambda w: -(w["perf_6m_pct"] or 0))[:top]
+    ausverkauf = sorted([w for w in werte if (w.get("abstand_52w_hoch_pct") or 0) <= -25 and w.get("kgv") and 0 < w["kgv"] <= 20
+                         and (w.get("mcap_mrd") or 0) >= 3], key=lambda w: w["abstand_52w_hoch_pct"])[:top]
+    erg["europa_aufwaertstrend"], erg["europa_ausverkauf"] = stark, ausverkauf
+
+    def druck_eu(w):
+        print(f"  {w['isin']} {str(w['name'])[:28]:28} [{w['index']}] KGV {w.get('kgv')}, Div {w.get('div_pct')} %, "
+              f"MCap {w.get('mcap_mrd')} Mrd | {w['trend']}, 6M {w['perf_6m_pct']:+.1f} %, 1J {w['perf_1j_pct']:+.1f} %, "
+              f"{w['abstand_52w_hoch_pct']:+.1f} % vom 52W-Hoch")
+    print(f"\nEuropa – Aufwärtstrend mit vernünftiger Bewertung (KGV ≤ 35), stärkste 6 Monate ({len(werte)} Werte geprüft, Quellen onvista + Yahoo):")
+    for w in stark:
+        druck_eu(w)
+    print("\nEuropa – Qualität im Ausverkauf (≥ 25 % unter dem 52W-Hoch, KGV ≤ 20, ≥ 3 Mrd Marktkap.) – antizyklisch prüfen:")
+    for w in ausverkauf:
+        druck_eu(w)
+    if not ausverkauf:
+        print("  (keine)")
+
+    # USA: Bewertungs- und Wachstums-Screener
+    erg["usa"] = {}
+    for titel, sid in [("Unterbewertetes Wachstum", "undervalued_growth_stocks"), ("Unterbewertete Großwerte", "undervalued_large_caps"),
+                       ("Wachstums-Tech", "growth_technology_stocks")]:
+        try:
+            qs = [q for q in yahoo_screener(sid, 60) if (q.get("marketCap") or 0) >= 10e9]
+        except Exception as e:
+            print(f"\n{titel}: nicht verfügbar – {e}")
+            continue
+        zeilen = []
+        for q in qs:
+            z = us_zeile(q)
+            z.update({"kgv_erwartet": q.get("forwardPE") and round(q["forwardPE"], 1), "analysten": q.get("averageAnalystRating"),
+                      "div_pct": q.get("dividendYield")})
+            zeilen.append(z)
+        zeilen.sort(key=lambda z: (z["trend"] != "Aufwärtstrend", -(z.get("perf_52w_pct") or 0)))
+        erg["usa"][sid] = zeilen[:top]
+        print(f"\nUSA – {titel} (ab 10 Mrd $, Quelle Yahoo Finance; Aufwärtstrends zuerst):")
+        for z in zeilen[:top]:
+            print(f"  {z['symbol']:6} {str(z['name'])[:28]:28} erw. KGV {z.get('kgv_erwartet')}, Analysten {z.get('analysten') or '–'} | "
+                  f"{z['trend']}, 1J {z.get('perf_52w_pct')} %, {z.get('abstand_52w_hoch_pct')} % vom 52W-Hoch, MCap {z['mcap_mrd']} Mrd")
+        time.sleep(0.3)
+
+    # ETF-Rotation: Stärke gegenüber dem MSCI World
+    def etf_perf(e):
+        try:
+            _, s = ov_snapshot(e[0])
+            return {p["timeSpan"]: p["performanceTimeSpanPct"] for p in ((s.get("fundsPerformanceList") or {}).get("list") or [])
+                    if p.get("performanceTimeSpanPct") is not None}
+        except Exception as ex:
+            return {"fehler": str(ex)}
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        perfs = list(ex.map(etf_perf, ETF_ROTATION))
+    ref = perfs[0]
+    rot = []
+    for (isin, name), p in zip(ETF_ROTATION, perfs):
+        if "fehler" in p or "3M" not in p:
+            print(f"  ETF {isin} {name}: keine Daten ({p.get('fehler', 'unvollständig')})")
+            continue
+        rel3 = p["3M"] - ref.get("3M", 0)
+        rel1 = p.get("1Y", 0) - ref.get("1Y", 0)
+        rot.append({"isin": isin, "name": name, "perf_1m": round(p.get("1M", 0), 1), "perf_3m": round(p["3M"], 1),
+                    "perf_1j": round(p.get("1Y", 0), 1), "rel_3m": round(rel3, 1), "rel_1j": round(rel1, 1),
+                    "score": round(0.6 * rel3 + 0.4 * rel1 / 4, 2)})
+    rot.sort(key=lambda r: -r["score"])
+    erg["etf_rotation"] = rot
+    print("\nETF-Rotation – Region/Sektor gegenüber dem MSCI World (Punkte = 0,6 × Vorsprung 3M + 0,1 × Vorsprung 1J; Quelle onvista):")
+    for r in rot:
+        print(f"  {r['isin']} {r['name'][:30]:30} 1M {r['perf_1m']:+6.1f} %  3M {r['perf_3m']:+6.1f} % ({r['rel_3m']:+5.1f})  "
+              f"1J {r['perf_1j']:+6.1f} % ({r['rel_1j']:+6.1f})  Punkte {r['score']:+.2f}")
+    print("  → Vor einem Kauf: python3 scripts/marktdaten.py etf ISIN (TER, Fondsgröße, Meldefonds, Replikation)")
+
+    f = ROOT / "state/scan-langfrist.json"
+    f.write_text(json.dumps(erg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("\nGespeichert: state/scan-langfrist.json – Steckbrief eines Kandidaten: python3 scripts/marktdaten.py fundamental ISIN")
+
+
+def index_mitglieder(isin):
+    q = json.loads(hole("https://api.onvista.de/api/v1/instruments/query?searchValue=" + isin))
+    url = next(x["urls"]["WEBSITE"] for x in q["list"] if x.get("entityType") == "INDEX")
+    h = hole(url.replace("/index/", "/index/einzelwerte/"))
+    d = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))
+    return d["props"]["pageProps"]["data"]["constituents"]["list"]
+
+
 def cmd_isin(begriff):
     q = json.loads(hole("https://api.onvista.de/api/v1/instruments/query?searchValue=" + urllib.parse.quote(begriff)))
     for x in q.get("list", [])[:10]:
@@ -684,7 +1052,22 @@ def main():
         prof = a[1] if len(a) >= 2 and a[1] in PROFILE else "trading"
         top = int(a[a.index("--top") + 1]) if "--top" in a else 10
         mm = float(a[a.index("--min-mcap") + 1]) if "--min-mcap" in a else 1.0
-        cmd_scan(prof, top, mm)
+        if prof == "langfrist":
+            cmd_scan_langfrist(top)
+        else:
+            cmd_scan(prof, top, mm)
+    elif cmd == "fundamental" and len(a) >= 2:
+        for i in a[1:]:
+            try:
+                druck_fundamental(fundamental(i))
+            except Exception as e:
+                print(f"\n{i}: kein Steckbrief – {e}")
+            time.sleep(0.3)
+    elif cmd == "etf" and len(a) >= 2:
+        rolle = "Kern" if "--kern" in a else "Satellit"
+        cmd_etf([x for x in a[1:] if not x.startswith("--")], rolle)
+    elif cmd == "luecken":
+        luecken(True)
     elif cmd == "isin" and len(a) >= 2:
         cmd_isin(" ".join(a[1:]))
     elif cmd == "sec" and len(a) >= 2:
