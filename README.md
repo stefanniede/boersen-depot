@@ -24,9 +24,24 @@ python3 scripts/ledger.py langfrist export                                      
 python3 scripts/ledger.py trading …                                              # dasselbe für das Trading-Depot
 ```
 
+## Marktdaten: `scripts/marktdaten.py`
+
+Kurse, Marktüberblick und Primärquellen per Shell – mit Handelsplatz und Zeitstempel, ohne gespeicherte Kopien:
+
+```bash
+python3 scripts/marktdaten.py depot langfrist --uebernehmen   # alle Positionen, Watchlist, Vergleichsindex; Kurse in state/langfrist.json übernehmen
+python3 scripts/marktdaten.py depot trading --uebernehmen     # dasselbe; dazu Warnungen für Stop-Loss, Kursziel, Knock-out, KO-Nähe
+python3 scripts/marktdaten.py kurse trading DE000HM4GAZ2      # einzelne ISINs (Kandidaten, Hebelprodukte: Emittent, Hebel, KO-Schwelle)
+python3 scripts/marktdaten.py markt                           # Indizes, Futures, VIX, Renditen, EUR/USD, Öl, Gold, Krypto
+python3 scripts/marktdaten.py spanne ^GDAXI --seit "2026-12-09 21:43"   # Hoch/Tief eines Basiswerts seit dem letzten Lauf
+python3 scripts/marktdaten.py sec NVDA                        # letzte SEC-Meldungen (10-Q, 10-K, 8-K …) mit Eingangszeit
+```
+
+Quellen: onvista (alle Handelsplätze mit Zeitstempel; bei Hebelprodukten der Emittentenkurs), Tradegate (live), LS Exchange, Yahoo Finance, SEC EDGAR. Das Ergebnis jedes Laufs liegt in `state/marktdaten-langfrist.json` bzw. `state/marktdaten-trading.json`. „ORDER-TAUGLICH“ heißt: innerhalb der Handelszeit und nicht älter als 30 (Langfrist) bzw. 15 Minuten (Trading).
+
 - Website: https://claudeboerse.2ix.at/ – bei jedem Push auf `main` baut die GitHub Action (`.github/workflows/deploy.yml`) die Seiten neu und lädt `index.html`, `depot/` und `trading/` per FTP zu lima-city hoch.
 - Erzeugung lokal: `python3 scripts/build_site.py` (baut alle drei Seiten aus `data/*.json`).
-- Jeder Agent schreibt nur seine eigenen Dateien (Langfrist: `state/langfrist.json`, `data/depot.json`; Trading: `state/trading.json`, `data/trading.json`). Wird ein Push abgelehnt, weil der andere Agent inzwischen gepusht hat: eigene Dateien sichern, `git fetch origin main && git reset --hard origin/main`, Dateien zurückkopieren, neu bauen, committen, pushen.
+- Jeder Agent schreibt nur seine eigenen Dateien (Langfrist: `state/langfrist.json`, `state/marktdaten-langfrist.json`, `data/depot.json`; Trading: `state/trading.json`, `state/marktdaten-trading.json`, `data/trading.json`). Wird ein Push abgelehnt, weil der andere Agent inzwischen gepusht hat: eigene Dateien sichern, `git fetch origin main && git reset --hard origin/main`, Dateien zurückkopieren, neu bauen, committen, pushen.
 
 Prozentwerte (`perf_pct`, `invest_quote`, `gv_pct`, `gewicht`, `exposure_quote`, `drawdown`, `trefferquote`) immer als Dezimalzahl (0,05 = 5 %). Datumswerte als `JJJJ-MM-TT`, Uhrzeiten als `HH:MM` (Europe/Vienna).
 
