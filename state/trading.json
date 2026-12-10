@@ -20,25 +20,47 @@
    "stueck": 1620.0,
    "kurs": 6.16,
    "begruendung": "Q4-Zahlen 9.12. (SEC 8-K Ex.99.1): Umsatz +97 %, AI-Halbleiter +245 %, Q1-Ausblick 38,7 Mrd $ (+100 %); Aktie +7 % mit starkem Eröffnungsimpuls 323,5→341,8 $. Momentum-Long, Stop Basiswert 328 $, Ziel 368 $ (C/R ~2,1:1). Frankfurt Zertifikate Geld 6,15/Brief 6,16 €, 2026-12-10 15:45:37, ORDER-TAUGLICH"
+  },
+  {
+   "datum": "2026-12-10",
+   "zeit": "21:44",
+   "typ": "Verkauf",
+   "name": "Broadcom Turbo Long UBS KO 275,24",
+   "isin": "DE000UJ6RJR0",
+   "produkt": "Knock-out Long Broadcom",
+   "stueck": 1620.0,
+   "kurs": 4.9,
+   "begruendung": "Stop-Loss 4,90 erreicht (Geld 4,90 ≤ Stop); Broadcom fiel vom Hoch 345,7 $ auf 322,8 $ im breiten US-Ausverkauf (S&P −2,6 %, VIX 26). Frankfurt Zertifikate/UBS Geld 4,90 / Brief 4,91, 2026-12-10 21:43:23, ORDER-TAUGLICH"
+  },
+  {
+   "datum": "2026-12-10",
+   "zeit": "21:45",
+   "typ": "Kauf",
+   "name": "Nasdaq 100 Turbo Short HSBC KO 33.190",
+   "isin": "DE000HM4YCS6",
+   "produkt": "Knock-out Short Nasdaq 100",
+   "stueck": 148.0,
+   "kurs": 65.88,
+   "begruendung": "Watchlist-Trigger Bruch 26.300 erfüllt: Nasdaq 100 26.076 (−2,8 %, Monatstief 26.030) nach Fed-Zinserhöhung 9.12. mit 2 weiteren Erhöhungen signalisiert, CPI 3,7 %, 94 % der S&P-Werte im Minus, VIX 26. Niedriger Hebel 3,65 wegen Overnight-/Freitagsrisiko. Stop 61,90 € (≈ NDX 26.500), Ziel 74,00 € (≈ NDX 25.200), C/R 2,06:1. HSBC außerbörslich Geld 65,86 / Brief 65,88, 2026-12-10 21:45:07, ORDER-TAUGLICH"
   }
  ],
  "positionen": [
   {
-   "isin": "DE000UJ6RJR0",
-   "name": "Broadcom Turbo Long UBS",
+   "isin": "DE000HM4YCS6",
+   "name": "Nasdaq 100 Turbo Short HSBC",
    "typ": "Knock-out",
-   "richtung": "Long",
-   "hebel": 7.36,
-   "kurs": 6.15,
-   "kurszeit": "2026-12-10 15:45",
-   "basiswert": "Broadcom",
-   "basiswert_kurs": 330.2,
-   "ko_schwelle": 275.23776,
-   "stop": 4.9,
-   "ziel": 8.6,
-   "emittent": "UBS",
+   "richtung": "Short",
+   "hebel": 3.65,
+   "kurs": 65.86,
+   "kurszeit": "2026-12-10 21:45",
+   "basiswert": "Nasdaq 100",
+   "basiswert_kurs": 26076.24832,
+   "ko_schwelle": 33189.73,
+   "stop": 61.9,
+   "ziel": 74.0,
+   "emittent": "HSBC",
    "kaufdatum": "2026-12-10",
-   "these": "Post-Earnings-Momentum nach Rekordquartal und Ausblick +100 %. Exit: Stop 4,90 € (≈ Broadcom 328 $, unter Eröffnungsbereich), Ziel 8,60 € (≈ 368 $) → Hälfte verkaufen, Rest Stop nachziehen; Exit auch bei Schlusskurs unter 330 $ (Gap-Fehlschlag) oder neuer AI-Finanzierungsschock"
+   "these": "Momentum-Short nach Bruch 26.300: Fed hawkish (Zinserhöhung 9.12., 2 weitere 2027 signalisiert), AI-Finanzierungssorgen (Nscale), breiter Ausverkauf. Exit: Stop 61,90 € (NDX ~26.500), Ziel 74,00 € (NDX ~25.200), halbe Position am Ziel; NDX-Schluss über 26.700 = These gebrochen"
   }
  ],
  "verlauf": [
@@ -86,6 +108,15 @@
    "exposure_quote": 0.7334029453065928,
    "notiz": "Kauf Broadcom-Turbo-Long nach Rekordquartal; Nasdaq dreht ins Plus",
    "benchmark": 128.7675
+  },
+  {
+   "datum": "2026-12-10",
+   "zeit": "21:46",
+   "trading": 97952.84,
+   "cash": 88205.56,
+   "exposure_quote": 0.36321123512090103,
+   "notiz": "Broadcom-Stop ausgelöst (−2.041 €); Nasdaq-100-Short eröffnet nach Fed-/CPI-Ausverkauf",
+   "benchmark": 126.29
   }
  ],
  "journal": [
@@ -118,6 +149,12 @@
    "zeit": "15:47",
    "entscheidung": "Kauf",
    "text": "Lauf 15:43 Wien (kurz nach US-Eröffnung). Kein Risiko-Fall (keine Positionen vor dem Lauf). Kauf Broadcom: 1.620 UBS-Turbo-Long DE000UJ6RJR0 (KO 275,24 $, Abstand ~19 %, Hebel laut onvista 7,36, effektiv ~5,2) zu 6,16 € – Q4-Zahlen 9.12. laut SEC 8-K Ex.99.1: Umsatz 35,4 Mrd $ (+97 %), AI-Halbleiter 22,3 Mrd $ (+245 %), Q1-Ausblick 38,7 Mrd $ (+100 %), Dividende +11 %; Aktie +7 % mit Eröffnungsimpuls 323,5→341,8 $. Stop 4,90 € (≈ 328 $), Ziel 8,60 € (≈ 368 $), C/R ~2,1:1, Einsatz ~10 %, Risiko bis Stop ~2 % Depotwert. Markt: Nasdaq 100 dreht ins Plus (26.960, +0,4 %, Tief 26.620) → Nasdaq-Short-Trigger 26.300 fern, auf Beobachten; DAX 25.837 (−0,5 %), Tief 25.726 knapp über Short-Trigger 25.700; VIX 22, US-10J 4,97 %, Brent 90,7 $. Bitcoin 48.150 $ (Spanne 47.485–48.740), kein Trigger. Scan: geprüft Broadcom, Ciena, Birkenstock, Micron, Celestica, Rheinmetall, SAP, Lanxess, Hypoport, XPeng, Vanda, Glaukos, Uranium Energy; aufgenommen Broadcom (eröffnet), Ciena (Kandidat: −6 % trotz FY27-Ausblick 8,6 Mrd $ und 5-Mrd-$-Rückkauf, Ursache Lagerabschreibung, SEC 8-K); verworfen Birkenstock (−17 % nach FY26-Zahlen/20-F, Short wäre Hinterherlaufen), Micron/Celestica (Abwärtstrend, Mitläufer), Rheinmetall (Arminius-Freigabe offen), SAP (Abwärtstrend ohne neuen Katalysator), Vanda/XPeng (Pump/Abwärtstrend). Quellen: SEC EDGAR avgo-20261209 Ex.99.1 (sec.gov/Archives/edgar/data/1730168/000173016826000089), Ciena 8-K Ex.99.1 (sec.gov/Archives/edgar/data/936395/000162828026078279), Birkenstock 6-K Ex.99.1 (sec.gov/Archives/edgar/data/1977102/000119312526492602), onvista (Produktsuche/Kurse), Yahoo Finance, Motley Fool, aktiencheck, boerse-express, Fortune/CoinStats. Offen für nächsten Lauf: Broadcom-Schluss prüfen (unter 330 $ → raus, über 350 $ Stop auf ~Einstand 6,16 nachziehen); Ciena-Trigger 262 $; DAX 25.700; Costco-Zahlen nachbörslich."
+  },
+  {
+   "datum": "2026-12-10",
+   "zeit": "21:46",
+   "entscheidung": "Stop ausgelöst",
+   "text": "Lauf 21:43 Wien (vor US-Schluss). RISIKO: Broadcom-Turbo-Long (UBS DE000UJ6RJR0) Stop 4,90 € erreicht – Verkauf 1.620 Stk zu 4,90 € (Frankfurt Zertifikate 21:43:23), realisiert −2.041 € (−20 %). Broadcom stieg auf 345,7 $ und fiel im Marktausverkauf auf 322,8 $ (Spanne seit 15:47); kein KO (Schwelle 275 $). Nachrichtenlage: breiter US-Ausverkauf – S&P 500 −2,6 %, Nasdaq 100 −2,8 % (26.100, Monatstief 26.030), Dow −2,9 %, VIX 26 (+26 %), 94 % der S&P-Werte im Minus; Auslöser: Fed-Zinserhöhung 9.12. mit zwei weiteren Erhöhungen 2027 signalisiert, US-CPI November 3,7 % J/J (im Rahmen), 10J-Rendite kurz 4,99 %; AI-Infrastruktur unter Druck (Nscale-Pause, Caterpillar −7 %, NVIDIA −5 % wegen China-Exportsorgen), Lebensversicherer −7 bis −8 %. DAX 25.605 (−1,4 %), X-DAX 21:43 25.451. Bitcoin 47.370 $ (−5 %, Hoch 9.12. 51.015 $), kein Trigger. KAUF: Nasdaq-100-Short – Watchlist-Trigger Bruch 26.300 erfüllt: 148 HSBC Open-End-Turbo-Put DE000HM4YCS6 (KO 33.190, Hebel 3,65, Spread 0,03 %) zu 65,88 € (HSBC 21:45:07), Einsatz ~10 %, Stop 61,90 € (NDX ~26.500), Ziel 74,00 € (NDX ~25.200), C/R 2,06:1, Risiko bis Stop ~0,6 % Depotwert; bewusst niedriger Hebel wegen Overnight-Risiko nach −2,8 %-Tag. DAX-Short-Trigger 25.700 ebenfalls gebrochen, aber Einstieg 250 Pkt. tiefer ergibt C/R < 2:1 → kein Trade, neuer Trigger Pullback an 25.700. Scan: geprüft Caterpillar, Ciena, Viking Therapeutics, MetLife/Prudential, United Rentals, Copart, Nebius, Applied Materials, Freedom Holding, Siemens Energy, Nemetschek, AT&S, Rheinmetall, CNEY/YSXT; aufgenommen Caterpillar (Short-Kandidat bei Bruch 520 $, Nscale-Pause); verworfen Ciena (Gegenbewegung gescheitert, −13 %), Viking (Grund des +17 % unklar, kein Primärbeleg), Versicherer/URI (marktgetrieben ohne Firmennews, nach −8 % Hinterherlaufen), Copart/Freedom (Gegen-Markt-Gewinner ohne Trigger), Nebius/AMAT (Short nach −7 bis −10 % zu spät), Rheinmetall/AT&S (Xetra geschlossen, kein Setup), CNEY/YSXT (Pump >+500 %). Quellen: federalreserve.gov/newsevents/pressreleases.htm und fomccalendars.htm, bls.gov/schedule/news_release/cpi.htm, SEC EDGAR CIEN 8-K (sec.gov/Archives/edgar/data/936395/000162828026078279) und CAT-Meldungsliste, BNN Bloomberg/AP (bnnbloomberg.ca 2026-12-10), Motley Fool Midday 10.12., GuruFocus, onvista/HSBC (Produkt), Yahoo Finance. Offen für nächsten Lauf: Nasdaq-Short – Stop 61,90 / NDX über 26.500 prüfen, Ziel 74,00; Freitag 21:43 Exposure ≤ 200 % (aktuell ~36 %); DAX-Pullback an 25.700; Caterpillar-Trigger 520 $; Bitcoin 45.000/51.100 $; NVIDIA China-Exportthema."
   }
  ],
  "watchlist": [
@@ -150,8 +187,8 @@
    "name": "DAX",
    "isin": "DE0008469008",
    "these": "Fed-Zinserhöhung eingepreist; milder Warsh-Ton → 26.000, mehr Erhöhungen signalisiert → 25.000",
-   "einstieg": "KO Short bei Bruch 25.700 (Stop 26.000, Ziel 25.000); 10.12. Tief 25.726 – knapp verfehlt; KO Long erst über 26.000",
-   "status": "Kandidat"
+   "einstieg": "Trigger 25.700 am 10.12. gebrochen (X-DAX 25.451 um 21:43), Einstieg verpasst – kein Short nach −1,4 % ohne Pullback; neuer Short-Trigger: Rückprall an 25.700 scheitert (Stop 25.950, Ziel 25.000); Long erst über 26.000",
+   "status": "Beobachten"
   },
   {
    "datum": "2026-12-09",
@@ -166,23 +203,31 @@
    "name": "Nasdaq 100",
    "isin": "US6311011026",
    "these": "Nscale verschiebt 45-Mrd-$-Anthropic-Rechenzentrum, AI-Finanzierungssorgen; Nasdaq-Future −1,25 % am Morgen, Neoclouds nachbörslich −2 bis −3 %",
-   "einstieg": "Short-KO erst bei Bruch unter 26.300 (Stop 26.700, Ziel 25.500); 10.12. 15:46 Erholung auf 26.960 (+0,4 %), Tief 26.620 – Trigger fern",
-   "status": "Beobachten"
+   "einstieg": "Eröffnet 10.12. 21:45 mit HSBC Turbo Short DE000HM4YCS6 (Hebel 3,65) bei NDX 26.076; Stop NDX 26.500, Ziel 25.200",
+   "status": "Eröffnet"
   },
   {
    "datum": "2026-12-10",
    "name": "Broadcom",
    "isin": "US11135F1012",
    "these": "Q4 9.12.: Umsatz +97 %, Q1-Ausblick 38,7 Mrd $ (+100 %); Gap-up +7 %, Eröffnungsimpuls 323,5→341,8 $",
-   "einstieg": "Eröffnet 10.12. 15:46: Produkt DE000UJ6RJR0 (UBS, KO 275,24, Hebel ~5–7); Stop Basiswert 328 $, Ziel 368 $",
-   "status": "Eröffnet"
+   "einstieg": "Stop ausgelöst 10.12. 21:43 bei 4,90 €; Neueinstieg nur über Schluss > 345 $",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-10",
    "name": "Ciena",
    "isin": "US1717793095",
    "these": "Q4 10.12. vorbörslich: Umsatz 1,80 Mrd $ (+33 %), FY27-Ausblick angehoben auf 8,6 Mrd $, 5-Mrd-$-Rückkauf; Aktie dennoch −6 % (Lagerabschreibung drückt Bruttomarge 3,4 Pkt.) – mögliche Überreaktion",
-   "einstieg": "Gegenbewegungs-Long bei Rückeroberung 262 $ (Vortagsniveau) nach Tagesschluss; Stop 240 $, Ziel 300 $; Produkt noch suchen (UBS/HSBC Turbo, Hebel ≤ 5)",
+   "einstieg": "Gegenbewegung gescheitert: −13 % auf 231 $ (Tief 227,4), Trigger 262 $ außer Reichweite",
+   "status": "Verworfen"
+  },
+  {
+   "datum": "2026-12-10",
+   "name": "Caterpillar",
+   "isin": "US1491231015",
+   "these": "−7,4 % auf 532 $ nach Nscale-Pause für West-Virginia-Campus (Finanzierung; CAT liefert 2 GW Gasgeneratoren), Abwärtstrend −50 % vom Hoch, AI-Infrastruktur-Abkühlung",
+   "einstieg": "Short-KO bei Bruch 520 $ (Stop 560 $, Ziel 460 $); Produkt noch suchen (HSBC/UBS Turbo Put, Hebel ≤ 5)",
    "status": "Kandidat"
   }
  ]
