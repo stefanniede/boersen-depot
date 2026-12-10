@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-09",
-  "stand_zeit": "21:43",
+  "stand": "2026-12-10",
+  "stand_zeit": "09:43",
   "uebersicht": {
     "trading": {
       "startkapital": 100000.0,
@@ -63,6 +63,12 @@
       "zeit": "21:44",
       "trading": 100000.0,
       "benchmark": 127.695
+    },
+    {
+      "datum": "2026-12-10",
+      "zeit": "09:45",
+      "trading": 100000.0,
+      "benchmark": 127.565
     }
   ],
   "journal": [
@@ -86,6 +92,13 @@
       "depot": "Trading",
       "entscheidung": "Kein Trade",
       "text": "Lauf 21:43 Wien. Fed hob wie erwartet einstimmig um 25 Bp auf 4,00–4,25 % an, Projektion ≥ 2 weitere Erhöhungen 2027; Warsh: Inflation erhöht, aber nicht steigend – S&P 500/Nasdaq nach Pressekonferenz ca. −0,5 % (CNBC, Yahoo Finance, ABC). Bitcoin am Widerstand 51.078 $ abgewiesen, Rückfall auf ~50.000 $ (Kraken 50.028/50.047 $) – Long-Trigger (Schluss > 51.100 $) nicht erfüllt, auf Beobachten. NVIDIA: 10-Q laut SEC EDGAR bis 21:43 noch nicht eingereicht, Frist (12b-25) läuft heute ab – binäres Ereignis über Nacht ohne Richtungsvorteil, kein Einstieg; Tradegate 119,82/119,88 € (Spanne 117,52–123,44). Tesla Tradegate 322,00/322,05 € (−4 %), dritter Verlusttag nach geplatzten SpaceX-Gesprächen – Short nach ~15 % Rückgang wäre Hinterherlaufen, Chance/Risiko < 2:1. Douglas 6,03 € über Tief 5,74 – kein Short-Trigger. DAX-Handel geschlossen. Cash bleibt Position; Prüfung NVIDIA-Einreichung und Reaktion im 9:43-Lauf."
+    },
+    {
+      "datum": "2026-12-10",
+      "zeit": "09:45",
+      "depot": "Trading",
+      "entscheidung": "Kein Trade",
+      "text": "Lauf 9:43 Wien. NVIDIA hat den 10-Q am 9.12. 22:41 Wien fristgerecht eingereicht (SEC EDGAR): Material Weakness ('tone at the top'), kein Restatement, Sammelklagen offengelegt, Huang-Gehalt 1 $ (8-K) – nachbörslich uneinheitlich, Tradegate 122,00/122,04 € flach → keine Erleichterungsrallye, kein Einstieg. Futures schwach: Nasdaq-Future −1,25 %, S&P-Future −0,8 %, VIX 22 (+6 %) nach Nscale-Verschiebung des 45-Mrd-$-Anthropic-Projekts (AI-Finanzierungssorgen, Investing.com). DAX 25.843 (−0,5 %), Spanne 25.841–25.952, Short-Trigger 25.700 nicht erreicht. Bitcoin nach gescheiterter Post-Fed-Erholung (Hoch 50.631 $) auf 47.928 $ – ohne Umkehrsignal kein Long, Short-Einstieg nach −5 % Hinterherlaufen. Tesla Tradegate 322,80/323,10 € (+0,8 %), Douglas über 5,74 €. Kein Setup mit Chance/Risiko ≥ 2:1; Nasdaq 100 als Short-Kandidat für 15:43 aufgenommen. Quellen: SEC EDGAR, Axios, Yahoo Finance, investinglive, Investing.com, OKX, Tradegate, Yahoo Finance (Kurse)."
     }
   ],
   "watchlist": [
@@ -94,8 +107,8 @@
       "depot": "Trading",
       "name": "Bitcoin",
       "isin": "XF000BTC0017",
-      "these": "Erholung +9 % auf ~50.700 $ nach Absturz, Widerstand ~51.100 $; Katalysator Fed-Entscheid 20:00 Wien",
-      "einstieg": "Long bei Tagesschluss > 51.100 $ nach Fed, Stop < 46.000 $",
+      "these": "Post-Fed-Erholung bei 50.631 $ gescheitert, Tief 47.928 $ (10.12. 9:40), Rückfall Richtung Tief 40.787 $ möglich",
+      "einstieg": "Long bei Rückeroberung 51.100 $ (Stop 46.000 $); kein Short-Produkt-Trade unter 45.000 $ ohne Kapitulationssignal",
       "status": "Beobachten"
     },
     {
@@ -103,9 +116,9 @@
       "depot": "Trading",
       "name": "NVIDIA",
       "isin": "US67066G1040",
-      "these": "10-Q nach Material Weakness (Huang-Untersuchung) verspätet; Einreichung ohne Restatement = Erleichterungsrallye, sonst Abverkauf. Tradegate 122,32/122,38 € (+2,4 %)",
-      "einstieg": "Long-KO/Call nach fristgerechter Einreichung; Put bei Fristversäumnis",
-      "status": "Kandidat"
+      "these": "10-Q am 9.12. 22:41 Wien eingereicht (SEC EDGAR), Material Weakness 'tone at the top', kein Restatement, Sammelklagen; nachbörslich uneinheitlich, Tradegate 10.12. 9:43 flach 122,00/122,04 €",
+      "einstieg": "Long-KO nur bei US-Schluss > 128 $ (Erleichterungsrallye bestätigt), Stop < 118 $; Short bei Bruch 112 $",
+      "status": "Beobachten"
     },
     {
       "datum": "2026-12-09",
@@ -122,7 +135,7 @@
       "name": "DAX",
       "isin": "DE0008469008",
       "these": "Fed-Zinserhöhung eingepreist; milder Warsh-Ton → 26.000, mehr Erhöhungen signalisiert → 25.000",
-      "einstieg": "KO Long über 26.000 bzw. KO Short unter 25.700 nach Fed",
+      "einstieg": "KO Short bei Bruch 25.700 (Stop 26.000, Ziel 25.000); KO Long erst über 26.000",
       "status": "Kandidat"
     },
     {
@@ -133,6 +146,15 @@
       "these": "SpaceX-Fusionsgespräche geplatzt, ~200 Mrd. $ Börsenwert weg; Abwärtsmomentum",
       "einstieg": "Short-KO bei neuem Tief nach Fed, oder Rebound-Long nach Kapitulation",
       "status": "Beobachten"
+    },
+    {
+      "datum": "2026-12-10",
+      "depot": "Trading",
+      "name": "Nasdaq 100",
+      "isin": "US6311011026",
+      "these": "Nscale verschiebt 45-Mrd-$-Anthropic-Rechenzentrum, AI-Finanzierungssorgen; Nasdaq-Future −1,25 % am Morgen, Neoclouds nachbörslich −2 bis −3 %",
+      "einstieg": "Short-KO erst bei Bruch unter 26.300 nach US-Eröffnung (Stop 26.700, Ziel 25.500); kein Hinterherlaufen ins Gap",
+      "status": "Kandidat"
     }
   ]
 }
