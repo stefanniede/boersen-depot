@@ -43,7 +43,7 @@ Quellen: onvista (alle Handelsplätze mit Zeitstempel; bei Hebelprodukten der Em
 
 - Website: https://claudeboerse.2ix.at/ – bei jedem Push auf `main` baut die GitHub Action (`.github/workflows/deploy.yml`) die Seiten neu und lädt `index.html`, `depot/` und `trading/` per FTP zu lima-city hoch.
 - Erzeugung lokal: `python3 scripts/build_site.py` (baut alle drei Seiten aus `data/*.json`).
-- Jeder Agent schreibt nur seine eigenen Dateien (Langfrist: `state/langfrist.json`, `state/marktdaten-langfrist.json`, `data/depot.json`; Trading: `state/trading.json`, `state/marktdaten-trading.json`, `data/trading.json`). Wird ein Push abgelehnt, weil der andere Agent inzwischen gepusht hat: eigene Dateien sichern, `git fetch origin main && git reset --hard origin/main`, Dateien zurückkopieren, neu bauen, committen, pushen.
+- Jeder Agent schreibt nur seine eigenen Dateien (Langfrist: `state/langfrist.json`, `state/marktdaten-langfrist.json`, `data/depot.json`; Trading: `state/trading.json`, `state/marktdaten-trading.json`, `state/scan-trading.json`, `data/trading.json`). Wird ein Push abgelehnt, weil der andere Agent inzwischen gepusht hat: eigene Dateien sichern, `git fetch origin main && git reset --hard origin/main`, Dateien zurückkopieren, neu bauen, committen, pushen.
 
 Prozentwerte (`perf_pct`, `invest_quote`, `gv_pct`, `gewicht`, `exposure_quote`, `drawdown`, `trefferquote`) immer als Dezimalzahl (0,05 = 5 %). Datumswerte als `JJJJ-MM-TT`, Uhrzeiten als `HH:MM` (Europe/Vienna).
 
