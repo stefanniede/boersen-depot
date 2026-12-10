@@ -18,6 +18,14 @@ Befehle (PROFIL = langfrist | trading):
         (Yahoo-Symbol, z. B. ^GDAXI, NVDA, BTC-EUR). Für die Knock-out-Prüfung seit dem letzten Lauf.
   python3 scripts/marktdaten.py sec TICKER [--anzahl N]
         Letzte Meldungen bei der US-Börsenaufsicht (10-Q, 10-K, 8-K …) mit Eingangszeit – Primärquelle.
+  python3 scripts/marktdaten.py scan [PROFIL] [--top N] [--min-mcap MRD]
+        Ideen-Scan: Gewinner/Verlierer der Indizes DAX, MDAX, SDAX, TecDAX, ATX, Euro Stoxx 50, Dow Jones,
+        Nasdaq 100, S&P 500 (onvista); US-Gewinner/-Verlierer/-Umsätze mit Trend-Markierung (Yahoo-Screener);
+        Trend-Aktien unabhängig von Indizes (viel gesuchte Werte, Wachstums-Tech, aggressive Nebenwerte – nur
+        intakte Aufwärtstrends); Quartalszahlen heute und am nächsten Handelstag (Nasdaq); Krypto.
+        Schreibt state/scan-PROFIL.json (Standard-PROFIL: trading).
+  python3 scripts/marktdaten.py isin SUCHBEGRIFF
+        ISIN zu Ticker oder Name finden (z. B. „AMD“, „Rheinmetall“), über die onvista-Suche.
 
 Quellen: onvista (Kurse aller Handelsplätze mit Zeitstempel, bei Hebelprodukten Emittentenkurs, Hebel,
 Knock-out-Schwelle und „Schwelle berührt“), Tradegate (Live-JSON), LS Exchange, Yahoo Finance
@@ -60,12 +68,16 @@ def jetzt():
     return datetime.now(TZ)
 
 
-def hole(url, ua=UA, versuche=3):
+BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
+           "Accept": "application/json, text/plain, */*", "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
+
+
+def hole(url, ua=UA, versuche=3, headers=None):
     """GET mit Wiederholung bei 429/5xx. Gibt Text zurück oder wirft RuntimeError."""
     letzter = None
     for i in range(versuche):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Language": "de-AT,de;q=0.9"})
+            req = urllib.request.Request(url, headers=headers or {"User-Agent": ua, "Accept-Language": "de-AT,de;q=0.9"})
             with urllib.request.urlopen(req, timeout=25) as r:
                 return r.read().decode(r.headers.get_content_charset() or "utf-8", "replace")
         except urllib.error.HTTPError as e:
@@ -423,6 +435,237 @@ def cmd_sec(ticker, anzahl):
               f"Bericht vom {r['reportDate'][i] or '–'}  {url}")
 
 
+# ------------------------------------------------------------------ Ideen-Scan
+INDIZES = [("DAX", "DE0008469008"), ("MDAX", "DE0008467416"), ("SDAX", "DE0009653386"), ("TecDAX", "DE0007203275"),
+           ("ATX", "AT0000999982"), ("Euro Stoxx 50", "EU0009658145"), ("Dow Jones", "US2605661048"),
+           ("Nasdaq 100", "US6311011026"), ("S&P 500", "US78378X1072")]
+KRYPTO_SCAN = ["BTC-EUR", "ETH-EUR", "SOL-EUR", "XRP-EUR", "ADA-EUR", "DOGE-EUR", "AVAX-EUR", "LINK-EUR"]
+SCREENER = [("US-Gewinner", "day_gainers"), ("US-Verlierer", "day_losers"), ("US-meistgehandelt", "most_actives")]
+TREND_SCREENER = [("Wachstums-Tech", "growth_technology_stocks"), ("Aggressive Nebenwerte", "aggressive_small_caps"),
+                  ("Small-Cap-Gewinner", "small_cap_gainers")]
+
+
+def yahoo_screener(scr_id, n=25):
+    d = json.loads(hole(f"https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds={scr_id}&count={n}"))
+    return d["finance"]["result"][0].get("quotes", [])
+
+
+def trend_label(p, s50, s200):
+    if not (p and s50 and s200):
+        return "?"
+    if p > s50 > s200:
+        return "Aufwärtstrend"
+    if p < s50 < s200:
+        return "Abwärtstrend"
+    return "gemischt"
+
+
+def trend_aus_quote(q):
+    p, hi = q.get("regularMarketPrice"), q.get("fiftyTwoWeekHigh")
+    return {"trend": trend_label(p, q.get("fiftyDayAverage"), q.get("twoHundredDayAverage")),
+            "abstand_52w_hoch_pct": round((p / hi - 1) * 100, 1) if p and hi else None,
+            "perf_52w_pct": round(q["fiftyTwoWeekChangePercent"], 1) if q.get("fiftyTwoWeekChangePercent") is not None else None}
+
+
+def trend_aus_chart(sym):
+    """Trenddaten aus dem Jahreschart: 50/200-Tage-Linie, Abstand zum 52-Wochen-Hoch, Performance 1M/3M/1J."""
+    r = yahoo(sym, rng="1y", interval="1d")
+    c = [x for x in r["indicators"]["quote"][0]["close"] if x is not None]
+    m = r["meta"]
+    if len(c) < 60 or m.get("instrumentType") not in (None, "EQUITY"):
+        return None
+    p = m.get("regularMarketPrice") or c[-1]
+    s50 = sum(c[-50:]) / 50
+    s200 = sum(c[-200:]) / min(200, len(c))
+    hi = max(c)
+    perf = lambda n: round((p / c[-n - 1] - 1) * 100, 1) if len(c) > n else None
+    prev = m.get("chartPreviousClose") or c[-2]
+    return {"symbol": sym, "name": m.get("longName") or m.get("shortName"), "kurs": p, "waehrung": m.get("currency"),
+            "veraenderung_pct": round((p / c[-2] - 1) * 100, 2) if len(c) > 1 else None,
+            "trend": trend_label(p, s50, s200), "abstand_52w_hoch_pct": round((p / hi - 1) * 100, 1),
+            "perf_1m_pct": perf(21), "perf_3m_pct": perf(63), "perf_52w_pct": round((p / c[0] - 1) * 100, 1),
+            "zeit": fmt_zeit(datetime.fromtimestamp(m["regularMarketTime"], timezone.utc).astimezone(TZ))}
+
+
+def index_top_flop(isin):
+    q = json.loads(hole("https://api.onvista.de/api/v1/instruments/query?searchValue=" + isin))
+    url = next(x["urls"]["WEBSITE"] for x in q["list"] if x.get("entityType") == "INDEX")
+    h = hole(url.replace("/index/", "/index/top-flop/"))
+    d = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))["props"]["pageProps"]["data"]
+
+    def eintrag(e):
+        i = e.get("instrument") or {}
+        return {"name": i.get("name"), "isin": i.get("isin"), "symbol": i.get("homeSymbol") or i.get("symbol"),
+                "kurs": zahl(e.get("last")), "waehrung": e.get("isoCurrency"),
+                "veraenderung_pct": round(zahl(e.get("performancePct")) or 0, 2), "zeit": fmt_zeit(zeit_wien(e.get("datetimeLast")))}
+    return [eintrag(e) for e in d.get("topList", [])], [eintrag(e) for e in d.get("flopList", [])]
+
+
+def naechster_handelstag(d):
+    d = d + timedelta(days=1)
+    while d.weekday() >= 5:
+        d += timedelta(days=1)
+    return d
+
+
+def nasdaq_earnings(datum):
+    d = json.loads(hole(f"https://api.nasdaq.com/api/calendar/earnings?date={datum:%Y-%m-%d}", headers=BROWSER, versuche=2))
+    rows = ((d.get("data") or {}).get("rows")) or []
+    out = []
+    for r in rows:
+        mc = zahl(str(r.get("marketCap", "")).replace("$", "").replace(",", ""))
+        zeit = {"time-pre-market": "vorbörslich", "time-after-hours": "nachbörslich"}.get(r.get("time"), "Zeit offen")
+        out.append({"symbol": r.get("symbol"), "name": r.get("name"), "mcap_mrd": mc and round(mc / 1e9, 1),
+                    "zeit": zeit, "eps_erwartung": r.get("epsForecast"), "eps_vorjahr": r.get("lastYearEPS")})
+    return out
+
+
+def us_zeile(q, mit_mcap=True):
+    vol, avg = q.get("regularMarketVolume") or 0, q.get("averageDailyVolume3Month") or 0
+    z = {"symbol": q.get("symbol"), "name": q.get("shortName") or q.get("longName"), "kurs": q.get("regularMarketPrice"),
+         "veraenderung_pct": round(q.get("regularMarketChangePercent") or 0, 2),
+         "rel_volumen": round(vol / avg, 1) if avg else None, "mcap_mrd": round((q.get("marketCap") or 0) / 1e9, 1),
+         "zeit": q.get("regularMarketTime") and fmt_zeit(datetime.fromtimestamp(q["regularMarketTime"], timezone.utc).astimezone(TZ))}
+    z.update(trend_aus_quote(q))
+    return z
+
+
+def druck_us(z):
+    rv = f", Umsatz {z['rel_volumen']}× Ø" if z.get("rel_volumen") else ""
+    hoch = f", {z['abstand_52w_hoch_pct']:+.1f} % vom 52W-Hoch" if z.get("abstand_52w_hoch_pct") is not None else ""
+    j = f", 1J {z['perf_52w_pct']:+.0f} %" if z.get("perf_52w_pct") is not None else ""
+    m = f", 1M {z['perf_1m_pct']:+.1f} %, 3M {z['perf_3m_pct']:+.1f} %" if z.get("perf_1m_pct") is not None else ""
+    mc = f" MCap {z['mcap_mrd']} Mrd" if z.get("mcap_mrd") else ""
+    print(f"  {z['symbol']:7} {str(z['name'])[:30]:30} {z['veraenderung_pct']:+7.2f} %  {z['kurs']}{mc}{rv} | "
+          f"{z['trend']}{hoch}{m}{j}")
+
+
+def cmd_scan(profil, top, min_mcap):
+    n = jetzt()
+    erg = {"zeit": fmt_zeit(n), "profil": profil, "min_mcap_mrd": min_mcap}
+    print(f"== Ideen-Scan {fmt_zeit(n)} (Wien) – je Liste bis {top} Werte, US-Werte ab {min_mcap} Mrd. Marktkapitalisierung ==")
+    print("Trend: Aufwärtstrend = Kurs > 50-Tage-Linie > 200-Tage-Linie; Abwärtstrend umgekehrt. "
+          "Vor 15:30 Wien zeigen US-Listen die letzte US-Sitzung.")
+
+    # 1) Indizes: Gewinner und Verlierer über alle Mitglieder
+    erg["indizes"] = {}
+    for name, isin in INDIZES:
+        try:
+            tops, flops = index_top_flop(isin)
+        except Exception as e:
+            print(f"\n{name}: nicht verfügbar – {e}")
+            continue
+        k = max(1, top // 2)
+        auswahl = tops[:k] + flops[:k]
+        erg["indizes"][name] = auswahl
+        stand = max((w["zeit"] or "" for w in auswahl), default="?")[:16]
+        print(f"\n{name} – Gewinner und Verlierer (Stand {stand}, Quelle onvista):")
+        for w in auswahl:
+            print(f"  {w['isin']} {str(w['name'])[:30]:30} {w['veraenderung_pct']:+7.2f} %  {w['kurs']} {w['waehrung'] or ''}"
+                  f"{'  (' + w['symbol'] + ')' if w.get('symbol') and w['waehrung'] == 'USD' else ''}")
+        time.sleep(0.3)
+
+    # 2) USA gesamt: Screener mit Trend-Markierung
+    for titel, sid in SCREENER:
+        try:
+            qs = [q for q in yahoo_screener(sid, 60) if (q.get("marketCap") or 0) / 1e9 >= min_mcap]
+        except Exception as e:
+            print(f"\n{titel}: nicht verfügbar – {e}")
+            continue
+        zeilen = [us_zeile(q) for q in qs[:top]]
+        erg[sid] = zeilen
+        print(f"\n{titel} (Stand {zeilen[0]['zeit'][:16] if zeilen else '?'}, Quelle Yahoo Finance):")
+        for z in zeilen:
+            druck_us(z)
+        time.sleep(0.3)
+
+    # 3) Trend-Aktien unabhängig von Indizes
+    trend, gesehen = [], set()
+    try:
+        tr = json.loads(hole("https://query1.finance.yahoo.com/v1/finance/trending/US?count=20"))
+        syms = [q["symbol"] for q in tr["finance"]["result"][0].get("quotes", [])]
+    except Exception as e:
+        syms = []
+        print(f"\nViel gesuchte Werte: nicht verfügbar – {e}")
+    print(f"\nTrend-Aktien – gerade viel gesucht in den USA (Quelle Yahoo Finance, Trenddaten aus dem Jahreschart):")
+    for sym in syms:
+        if sym in gesehen or "^" in sym or "=" in sym or sym.endswith("-USD"):
+            continue
+        gesehen.add(sym)
+        try:
+            z = trend_aus_chart(sym)
+        except Exception:
+            z = None
+        if z:
+            z["quelle"] = "viel gesucht"
+            trend.append(z)
+            druck_us(z)
+        time.sleep(0.2)
+    for titel, sid in TREND_SCREENER:
+        try:
+            qs = yahoo_screener(sid, 60)
+        except Exception as e:
+            print(f"\n{titel}: nicht verfügbar – {e}")
+            continue
+        grenze = 0.3 if "small" in sid else min_mcap
+        kand = [us_zeile(q) for q in qs if (q.get("marketCap") or 0) / 1e9 >= grenze and q.get("symbol") not in gesehen]
+        kand = [z for z in kand if z["trend"] == "Aufwärtstrend" and (z["abstand_52w_hoch_pct"] or -99) >= -15]
+        kand.sort(key=lambda z: -(z["perf_52w_pct"] or 0))
+        print(f"\nTrend-Aktien – {titel}, nur intakte Aufwärtstrends nahe dem 52W-Hoch (Quelle Yahoo Finance):")
+        for z in kand[:top]:
+            gesehen.add(z["symbol"])
+            z["quelle"] = titel
+            trend.append(z)
+            druck_us(z)
+        if not kand:
+            print("  (keine)")
+        time.sleep(0.3)
+    erg["trend"] = trend
+
+    # 4) Quartalszahlen heute und am nächsten Handelstag
+    erg["earnings"] = {}
+    for d in (n.date(), naechster_handelstag(n.date())):
+        try:
+            rows = [r for r in nasdaq_earnings(d) if (r["mcap_mrd"] or 0) >= min_mcap]
+        except Exception as e:
+            print(f"\nQuartalszahlen {d:%d.%m.}: nicht verfügbar – {e}")
+            continue
+        rows.sort(key=lambda r: -(r["mcap_mrd"] or 0))
+        erg["earnings"][d.isoformat()] = rows[:top * 2]
+        print(f"\nQuartalszahlen USA {['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][d.weekday()]} {d:%d.%m.} "
+              f"(Quelle Nasdaq, nach Marktkapitalisierung):")
+        for r in rows[:top * 2]:
+            print(f"  {r['symbol']:7} {str(r['name'])[:30]:30} {r['zeit']:12} MCap {r['mcap_mrd']} Mrd  "
+                  f"EPS-Erwartung {r['eps_erwartung'] or '–'} (Vorjahr {r['eps_vorjahr'] or '–'})")
+        if not rows:
+            print("  (keine ab der Mindestgröße)")
+
+    # 5) Krypto
+    erg["krypto"] = []
+    print("\nKrypto (EUR, Veränderung zum Vortag, Quelle Yahoo Finance):")
+    for sym in KRYPTO_SCAN:
+        try:
+            m = yahoo(sym)["meta"]
+            p, vc = m.get("regularMarketPrice"), m.get("chartPreviousClose")
+            ch = round((p / vc - 1) * 100, 2) if p and vc else None
+            erg["krypto"].append({"symbol": sym, "kurs": p, "veraenderung_pct": ch})
+            print(f"  {sym:9} {p:>12,.4f} €  {ch:+.2f} %")
+        except Exception as e:
+            print(f"  {sym:9} – {e}")
+        time.sleep(0.2)
+
+    f = ROOT / f"state/scan-{profil}.json"
+    f.write_text(json.dumps(erg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"\nGespeichert: state/scan-{profil}.json – ISIN zu einem US-Ticker: python3 scripts/marktdaten.py isin TICKER")
+
+
+def cmd_isin(begriff):
+    q = json.loads(hole("https://api.onvista.de/api/v1/instruments/query?searchValue=" + urllib.parse.quote(begriff)))
+    for x in q.get("list", [])[:10]:
+        print(f"  {x.get('isin') or '–':12} {x.get('entityType', ''):10} {x.get('name')}  ({x.get('symbol') or ''})  "
+              f"{(x.get('urls') or {}).get('WEBSITE', '')}")
+
+
 def main():
     a = sys.argv[1:]
     if not a:
@@ -437,6 +680,13 @@ def main():
     elif cmd == "spanne" and len(a) >= 2:
         seit = a[a.index("--seit") + 1] if "--seit" in a else None
         cmd_spanne(a[1], seit)
+    elif cmd == "scan":
+        prof = a[1] if len(a) >= 2 and a[1] in PROFILE else "trading"
+        top = int(a[a.index("--top") + 1]) if "--top" in a else 10
+        mm = float(a[a.index("--min-mcap") + 1]) if "--min-mcap" in a else 1.0
+        cmd_scan(prof, top, mm)
+    elif cmd == "isin" and len(a) >= 2:
+        cmd_isin(" ".join(a[1:]))
     elif cmd == "sec" and len(a) >= 2:
         n = int(a[a.index("--anzahl") + 1]) if "--anzahl" in a else 8
         cmd_sec(a[1], n)

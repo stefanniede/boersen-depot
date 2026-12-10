@@ -35,6 +35,8 @@ python3 scripts/marktdaten.py kurse trading DE000HM4GAZ2      # einzelne ISINs (
 python3 scripts/marktdaten.py markt                           # Indizes, Futures, VIX, Renditen, EUR/USD, Öl, Gold, Krypto
 python3 scripts/marktdaten.py spanne ^GDAXI --seit "2026-12-09 21:43"   # Hoch/Tief eines Basiswerts seit dem letzten Lauf
 python3 scripts/marktdaten.py sec NVDA                        # letzte SEC-Meldungen (10-Q, 10-K, 8-K …) mit Eingangszeit
+python3 scripts/marktdaten.py scan                            # Ideen-Scan: Index-Gewinner/-Verlierer (EU + USA), US-Screener, Trend-Aktien, Quartalszahlen, Krypto
+python3 scripts/marktdaten.py isin AMD                        # ISIN zu Ticker oder Name
 ```
 
 Quellen: onvista (alle Handelsplätze mit Zeitstempel; bei Hebelprodukten der Emittentenkurs), Tradegate (live), LS Exchange, Yahoo Finance, SEC EDGAR. Das Ergebnis jedes Laufs liegt in `state/marktdaten-langfrist.json` bzw. `state/marktdaten-trading.json`. „ORDER-TAUGLICH“ heißt: innerhalb der Handelszeit und nicht älter als 30 (Langfrist) bzw. 15 Minuten (Trading).
