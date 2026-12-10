@@ -1,6 +1,6 @@
 {
  "beschreibung": "Langfrist-Agent: simuliertes Aktien- und ETF-Depot (flatex AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-langfrist.md",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -86,8 +86,8 @@
    "name": "Alphabet Inc. Class A",
    "ticker": "GOOGL",
    "handelsplatz": "Tradegate",
-   "kurs": 258.5,
-   "kursdatum": "2026-12-09",
+   "kurs": 252.35,
+   "kursdatum": "2026-12-10",
    "kategorie": "Kommunikation/Tech",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -99,8 +99,8 @@
    "name": "Eli Lilly & Co.",
    "ticker": "LLY",
    "handelsplatz": "Tradegate",
-   "kurs": 1301.6,
-   "kursdatum": "2026-12-09",
+   "kurs": 1269.0,
+   "kursdatum": "2026-12-10",
    "kategorie": "Gesundheit",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -112,8 +112,8 @@
    "name": "Erste Group Bank AG",
    "ticker": "EBS",
    "handelsplatz": "Tradegate",
-   "kurs": 109.0,
-   "kursdatum": "2026-12-09",
+   "kurs": 108.0,
+   "kursdatum": "2026-12-10",
    "kategorie": "Finanzen",
    "region": "Europa (AT/CEE)",
    "kaufdatum": "2026-12-09",
@@ -125,8 +125,8 @@
    "name": "iShares Core MSCI World UCITS ETF (Acc)",
    "ticker": "EUNL",
    "handelsplatz": "Tradegate",
-   "kurs": 127.88,
-   "kursdatum": "2026-12-09",
+   "kurs": 126.12,
+   "kursdatum": "2026-12-10",
    "kategorie": "Kern",
    "region": "MSCI World",
    "kaufdatum": "2026-12-09",
@@ -139,8 +139,8 @@
    "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
    "ticker": "IS3N",
    "handelsplatz": "Tradegate",
-   "kurs": 44.319,
-   "kursdatum": "2026-12-09",
+   "kurs": 43.947,
+   "kursdatum": "2026-12-10",
    "kategorie": "Kern",
    "region": "MSCI EM IMI",
    "kaufdatum": "2026-12-09",
@@ -156,6 +156,14 @@
    "gesamt": 199986.22,
    "notiz": "Termin-Tag (Fed-Entscheid, CPI am 10.12.): keine Orders, Neubewertung zu Tradegate-Abendkursen",
    "benchmark": 127.88
+  },
+  {
+   "datum": "2026-12-10",
+   "aktien": 99266.65,
+   "etf": 99308.31,
+   "gesamt": 198574.96,
+   "notiz": "Termin-Tag (US-CPI 3,7 %, nach Fed-Anhebung): keine Orders, Watchlist auf 10 Aktien-/4 ETF-Kandidaten erweitert",
+   "benchmark": 126.12
   }
  ],
  "journal": [
@@ -188,6 +196,18 @@
    "depot": "ETF",
    "entscheidung": "Halten – Termin-Tag",
    "text": "Fed-Entscheid heute Abend, CPI morgen → keine Satelliten-Käufe; Japan- und US-Gesundheits-ETF bleiben Kandidaten. MSCI World 127,88 (−0,4 %), MSCI EM IMI 44,32 (+0,2 %); Gewichte im Zielkorridor. Quellen: cash-online.de, Tradegate."
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "entscheidung": "Halten – Termin-Tag",
+   "text": "Termin-Tag: US-CPI November heute (−0,1 % m/m, 3,7 % J/J, Kern 2,9 %); gestern hob die Fed unter Warsh einstimmig um 25 Bp an und signalisiert zwei weitere Anhebungen 2027 (Markt: >80 % für Januar-Anhebung). Dazu neue Sorgen um die Finanzierung von KI-Rechenzentren (Nscale stoppt Projekt) → S&P 500 −2,7 %, Nasdaq 100 −3,0 %, VIX 26, DAX −1,4 %. Keine Käufe, Aufbau-Lauf 2 auf 11.12. verschoben. Bewertung (Tradegate 20:17, order-tauglich): Alphabet 252,30 (−2,4 %), Eli Lilly 1.266 (−2,7 %), Erste Group 107,70 (−1,2 %); kein Review-Kurs berührt. These-Check: keine Quartalszahlen; SEC seit letztem Lauf nur Form 4/144 (Alphabet), Lilly 8-K vom 7.12. lag vor dem Kauf → Thesen halten. Keine Dividenden. Scan: geprüft Münchener Rück, Sanofi, Verbund, Deutsche Börse, Siemens, Nestlé, Toyota, Tokyo Electron, Arista, AMD, Micron, Phillips 66; aufgenommen Münchener Rück, Sanofi, Verbund, Siemens, Toyota, Arista, Phillips 66 (Kandidat), Nestlé, Tokyo Electron (Beobachten); verworfen Deutsche Börse (KGV 25 nach +98 % in 1J), AMD und Micron (Steckbrief ohne KGV-Schätzung, −37 %/−43 % vom Hoch, KI-Zyklus), BMW/Mercedes (Abwärtstrend). Watchlist jetzt 10 Aktien-Kandidaten in 8 Sektoren, 3 Regionen. Quellen: federalreserve.gov/feeds/press_monetary.xml (FOMC-Statement und Projektionen 8.–9.12.), BLS (Bot-Sperre, Zahlen via Reuters/investing.com, fxstreet), sec.gov (EDGAR), marktdaten.py. Offen für nächsten Lauf: Aufbau-Lauf 2 (max. 3 Käufe à 4–10 %), Vorrang Lücken Europa/Industrie/Tech: Sanofi, Münchener Rück oder Siemens, Microsoft (411 € < 450 €-Marke) nur wenn Nordamerika ≤ 65 % bleibt; EZB-Entscheid 17.12. = nächster Termin-Tag."
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "ETF",
+   "entscheidung": "Halten – Termin-Tag",
+   "text": "Termin-Tag (US-CPI 3,7 % J/J nach Fed-Anhebung gestern) → keine Satelliten-Käufe. MSCI World 126,01 Geld (−1,5 %), MSCI EM IMI 43,70 (−1,4 %); Kern 66,7 %, Gewichte im Zielkorridor (World 54,6/55 %, EM 12,1/12 %). ETF-Rotation: Gesundheit (S&P 500 +12,4 Pkt., MSCI World Health +11,6), Biotech, Indien (+8,3) führen; Halbleiter, Clean Energy, China, IT schwach. Steckbriefe geprüft, alle OK (Meldefonds, TER, Größe, physisch, thes.): Japan IMI (TER 0,12 %), S&P 500 Health Care (0,15 %), MSCI World Health Care (0,25 %), MSCI India (0,65 %); Indien und MSCI World Health neu auf der Watchlist. Quellen: marktdaten.py etf/scan (onvista), federalreserve.gov. Offen für nächsten Lauf: erste Satelliten (Gesundheit – S&P 500 oder MSCI World – und Japan, je ~8 %), danach Indien; EZB 17.12. Termin-Tag."
   }
  ],
  "watchlist": [
@@ -226,6 +246,105 @@
    "these": "Satellit defensives Wachstum: Goldman sieht US-Gesundheit als selektiven Defensivwert in Zinserhöhungsphase.",
    "einstieg": "Satellit ~8 % in Lauf 2–4; Meldefonds-Status, TER und Volumen vor Kauf prüfen.",
    "status": "Kandidat Satellit"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "name": "Münchener Rück",
+   "isin": "DE0008430026",
+   "these": "Finanzen/Europa: KGV 2026e 11,0, EPS 2026e 53 (+12 %), EK-Rendite 18,4 %, Div. 4,4 %, 12 % über 200-Tage-Linie; profitiert von höheren Zinsen.",
+   "einstieg": "Nach Termin-Tagen; Rücksetzer Richtung 200-Tage-Linie bzw. ≤ 570 €; Finanzen-Gewicht mit Erste ≤ 35 %.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "name": "Sanofi",
+   "isin": "FR0000120578",
+   "these": "Gesundheit/Europa: KGV 2027e 12,6, PEG 0,87, EPS 2027e +23 %, EK-Quote 56 %, Div. 4,3 %, Aufwärtstrend (+24 % über 200-T-Linie).",
+   "einstieg": "Kauf in Aufbau-Lauf ab 11.12. bei Kurs ≤ 100 € (Tradegate); Europa-Gewicht stärken.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "name": "Verbund",
+   "isin": "AT0000746409",
+   "these": "Versorger/Österreich: Nettomarge 21 %, EK-Quote 55 %, EPS 2027e +72 % (Erholung nach schwachem 2026), KGV 2027e 14,6; über 200-T-Linie.",
+   "einstieg": "Kurs ≤ 70 € oder bestätigte Prognose 2027; Versorger fehlt im Depot.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "name": "Arista Networks",
+   "isin": "US0404132054",
+   "these": "Technologie/USA: Umsatz +29 %, Nettomarge 39 %, EK-Quote 64 %, KGV 2027e 33, PEG 1,3, Aufwärtstrend; KI-Netzwerke ohne Finanzierungsrisiko der Rechenzentrumsbauer.",
+   "einstieg": "Erst nach Beruhigung des KI-Ausverkaufs (Nasdaq stabil 3 Tage) und Kurs ≤ 180 €; Nordamerika-Anteil beachten.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "name": "Phillips 66",
+   "isin": "US7185461040",
+   "these": "Energie/USA: KGV 2026e 7,0, EPS 2026e 32 $ (Raffineriemargen bei Brent ~90 $), EK-Rendite 15,5 %, über 200-T-Linie.",
+   "einstieg": "Nur als Energie-Beimischung, wenn Brent > 80 $ bleibt; Kurs ≤ 235 €.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "name": "Siemens",
+   "isin": "DE0007236101",
+   "these": "Industrie/Europa: Umsatz +5,6 %, Nettomarge 11,3 %, EK-Rendite 13,6 %, knapp über 200-T-Linie; Automatisierung, Elektrifizierung.",
+   "einstieg": "Industrie fehlt; Kauf bei Rückkehr in Aufwärtstrend (> 275 €) oder Kurs ≤ 250 €; Steckbrief-KGV vor Kauf nachrecherchieren (onvista ohne Schätzung).",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "name": "Nestlé",
+   "isin": "CH0038863350",
+   "these": "Konsum Basis/Schweiz: KGV 2027e 20,2, EPS 2027e +13 %, EK-Rendite 28 %, Div. 3,6 %, über 200-T-Linie; Defensive in Zinserhöhungsphase. PEG 2,5 grenzwertig.",
+   "einstieg": "Erst bei Bestätigung Turnaround (organisches Wachstum > 3 %) oder Kurs ≤ 88 €.",
+   "status": "Beobachten"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "name": "Tokyo Electron",
+   "isin": "JP3571400005",
+   "these": "Technologie/Japan: Nettomarge 23,5 %, EK-Rendite 28 %, EK-Quote 72 %; aber 19 % unter 200-T-Linie (Halbleiter-Ausverkauf).",
+   "einstieg": "Erst wenn Kurs wieder über der 200-Tage-Linie; Asien-Lücke.",
+   "status": "Beobachten"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "Aktien",
+   "name": "Toyota",
+   "isin": "JP3633400001",
+   "these": "Konsum zyklisch/Japan: Umsatz +5,5 %, Nettomarge 7,9 %, EK-Rendite 10 %, über 200-T-Linie, Yen-Schwäche stützt; KGV-Schätzung fehlt im Steckbrief.",
+   "einstieg": "KGV/Prognose aus IR-Quelle prüfen; Kauf ≤ 18 € bei intaktem Trend; Asien-Lücke.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "ETF",
+   "name": "iShares MSCI India UCITS ETF",
+   "isin": "IE00BZCQB185",
+   "these": "Satellit Indien: Meldefonds, TER 0,65 %, 5,4 Mrd €, physisch, thes.; 3M +16,4 % (+15 Pkt. vs. MSCI World), Rotation-Punkte +8,3.",
+   "einstieg": "Satellit ~6–8 % nach Termin-Tagen; Überschneidung mit EM IMI (Indien ~20 %) beachten.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-10",
+   "depot": "ETF",
+   "name": "Xtrackers MSCI World Health Care UCITS ETF",
+   "isin": "IE00BM67HK77",
+   "these": "Satellit Gesundheit global: Meldefonds, TER 0,25 %, 4,2 Mrd €, physisch, thes.; 3M +18,4 %, Rotation-Punkte +11,6 – breiter als S&P-500-Gesundheit.",
+   "einstieg": "Alternative zum S&P 500 Health Care: nur einer der beiden; Entscheidung im nächsten Aufbau-Lauf.",
+   "status": "Kandidat"
   }
  ]
 }
