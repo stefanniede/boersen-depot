@@ -1,6 +1,6 @@
 {
  "beschreibung": "Langfrist-Agent: simuliertes Aktien- und ETF-Depot (flatex AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-langfrist.md",
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -77,6 +77,66 @@
    "kurs": 43.979,
    "fremdspesen": 0.85,
    "begruendung": "Kern 2 (Ziel 12 %): Schwellenländer inkl. Small Caps (Korea/Taiwan-Speicherchips als Wachstumstreiber laut Goldman/Bergos), TER 0,18 %, thesaurierend, AT-Meldefonds. Kurs: Tradegate Brief 43,979 € um 13:03 (Wien)."
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "Aktien",
+   "typ": "Kauf",
+   "name": "Sanofi",
+   "isin": "FR0000120578",
+   "handelsplatz": "Tradegate",
+   "stueck": 80.0,
+   "kurs": 98.47,
+   "fremdspesen": 0.85,
+   "begruendung": "Aufbau Lauf 2: europäische Pharma, KGV 26e 15,6/27e 12,6, PEG 0,87, EPS 27e +23 %, Div 4,3 %, EK-Quote 56 %, Kurs 25 % über 200-Tage-Linie; Tradegate Geld 98,40/Brief 98,47, 11.12.2026 20:17:56 (marktdaten.py)"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "Aktien",
+   "typ": "Kauf",
+   "name": "Talanx",
+   "isin": "DE000TLX1005",
+   "handelsplatz": "Tradegate",
+   "stueck": 58.0,
+   "kurs": 136.8,
+   "fremdspesen": 0.85,
+   "begruendung": "Aufbau Lauf 2: Versicherer (Hannover-Rück-Mutter), KGV 26e 12,6, PEG 1,98, EPS 24–28e +66 %, EK-Rendite 29 %, Aufwärtstrend 17 % über 200-Tage-Linie; statt Münchener Rück (nur LS-Exchange-Kurs); Tradegate Geld 136,10/Brief 136,80, 11.12.2026 20:19:44 (marktdaten.py)"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "Aktien",
+   "typ": "Kauf",
+   "name": "Verbund",
+   "isin": "AT0000746409",
+   "handelsplatz": "Tradegate",
+   "stueck": 115.0,
+   "kurs": 68.9,
+   "fremdspesen": 0.85,
+   "begruendung": "Aufbau Lauf 2: Versorger-Lücke, Wasserkraft Österreich, KGV 27e 14,2 nach Ergebnisdelle 2026, Nettomarge 21 %, EK-Quote 55 %, 10 % über 200-Tage-Linie; Tradegate Geld 68,65/Brief 68,90, 11.12.2026 20:19:36 (marktdaten.py)"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "ETF",
+   "typ": "Kauf",
+   "name": "Xtrackers MSCI World Health Care UCITS ETF 1C",
+   "isin": "IE00BM67HK77",
+   "handelsplatz": "Tradegate",
+   "stueck": 129.0,
+   "kurs": 61.54,
+   "fremdspesen": 0.85,
+   "begruendung": "Satellit Gesundheit ~8 %: Rotation +11,1 Pkt. (3M +18,3 %), defensiv bei Fed-Straffung; Meldefonds, TER 0,25 %, 4,2 Mrd €, physisch, thes.; Tradegate Geld 61,27/Brief 61,54, 11.12.2026 20:19:38 (marktdaten.py)"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "ETF",
+   "typ": "Kauf",
+   "name": "iShares Core MSCI Japan IMI UCITS ETF",
+   "isin": "IE00B4L5YX21",
+   "handelsplatz": "Tradegate",
+   "stueck": 113.0,
+   "kurs": 70.3156,
+   "fremdspesen": 0.85,
+   "begruendung": "Satellit Japan ~8 %: Reformen/Buybacks, Übergewichtung Goldman/Bergos 2027, 1J +20 %, Rücksetzer (3M −2,7 %, Nikkei −3,8 % heute) als Einstieg; Meldefonds, TER 0,12 %, 7,3 Mrd €, physisch, thes.; Tradegate Geld 70,203/Brief 70,3156, 11.12.2026 20:17:39 (marktdaten.py)"
   }
  ],
  "positionen": [
@@ -86,8 +146,8 @@
    "name": "Alphabet Inc. Class A",
    "ticker": "GOOGL",
    "handelsplatz": "Tradegate",
-   "kurs": 252.35,
-   "kursdatum": "2026-12-10",
+   "kurs": 248.05,
+   "kursdatum": "2026-12-11",
    "kategorie": "Kommunikation/Tech",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -99,8 +159,8 @@
    "name": "Eli Lilly & Co.",
    "ticker": "LLY",
    "handelsplatz": "Tradegate",
-   "kurs": 1269.0,
-   "kursdatum": "2026-12-10",
+   "kurs": 1275.6,
+   "kursdatum": "2026-12-11",
    "kategorie": "Gesundheit",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -112,8 +172,8 @@
    "name": "Erste Group Bank AG",
    "ticker": "EBS",
    "handelsplatz": "Tradegate",
-   "kurs": 108.0,
-   "kursdatum": "2026-12-10",
+   "kurs": 105.8,
+   "kursdatum": "2026-12-11",
    "kategorie": "Finanzen",
    "region": "Europa (AT/CEE)",
    "kaufdatum": "2026-12-09",
@@ -125,8 +185,8 @@
    "name": "iShares Core MSCI World UCITS ETF (Acc)",
    "ticker": "EUNL",
    "handelsplatz": "Tradegate",
-   "kurs": 126.12,
-   "kursdatum": "2026-12-10",
+   "kurs": 126.22,
+   "kursdatum": "2026-12-11",
    "kategorie": "Kern",
    "region": "MSCI World",
    "kaufdatum": "2026-12-09",
@@ -139,13 +199,80 @@
    "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
    "ticker": "IS3N",
    "handelsplatz": "Tradegate",
-   "kurs": 43.947,
-   "kursdatum": "2026-12-10",
+   "kurs": 43.937,
+   "kursdatum": "2026-12-11",
    "kategorie": "Kern",
    "region": "MSCI EM IMI",
    "kaufdatum": "2026-12-09",
    "zielgewicht": 0.12,
    "these": "Kern: Schwellenländer inkl. Small Caps (TER 0,18 %), Ergänzung zu MSCI World, AT-Meldefonds."
+  },
+  {
+   "isin": "FR0000120578",
+   "depot": "Aktien",
+   "name": "Sanofi",
+   "ticker": "SAN",
+   "handelsplatz": "Tradegate",
+   "kurs": 98.3,
+   "kursdatum": "2026-12-11",
+   "kategorie": "Gesundheit",
+   "region": "Europa",
+   "kaufdatum": "2026-12-11",
+   "these": "Günstige europäische Pharma (KGV 27e 12,6, PEG 0,87, EPS 27e +23 %, Div 4,3 %), Pipeline Immunologie (Dupixent-Nachfolge), Aufwärtstrend. Bruch: Umsatz Dupixent/Pipeline-Rückschlag mit EPS-Prognose 2027 < 7 € oder Kurs < Review."
+  },
+  {
+   "isin": "DE000TLX1005",
+   "depot": "Aktien",
+   "name": "Talanx",
+   "ticker": "TLX",
+   "handelsplatz": "Tradegate",
+   "kurs": 136.2,
+   "kursdatum": "2026-12-11",
+   "kategorie": "Finanzen",
+   "region": "Europa",
+   "kaufdatum": "2026-12-11",
+   "these": "Versicherer mit hoher Eigenkapitalrendite (29 %), KGV 26e 12,6, PEG 1,98, Div 3,2 %, Rückversicherung (Hannover Rück) profitiert von hohen Zinsen. Bruch: Gewinnziel 2026/27 gesenkt oder Großschadenbudget deutlich überschritten."
+  },
+  {
+   "isin": "AT0000746409",
+   "depot": "Aktien",
+   "name": "Verbund",
+   "ticker": "VER",
+   "handelsplatz": "Tradegate",
+   "kurs": 68.8,
+   "kursdatum": "2026-12-11",
+   "kategorie": "Versorger",
+   "region": "Europa",
+   "kaufdatum": "2026-12-11",
+   "these": "Wasserkraft-Versorger, Erholung des Gewinns 2027 (EPS 2,82→4,95, KGV 27e 14,2), Nettomarge 21 %, EK-Quote 55 %, Strombedarf durch Elektrifizierung/KI. Bruch: EPS-Ausblick 2027 < 4 € (Wasserführung/Strompreise) oder Übergewinnsteuer-Verschärfung."
+  },
+  {
+   "isin": "IE00BM67HK77",
+   "depot": "ETF",
+   "name": "Xtrackers MSCI World Health Care UCITS ETF 1C",
+   "ticker": "XDWH",
+   "handelsplatz": "Tradegate",
+   "kurs": 61.27,
+   "kursdatum": "2026-12-11",
+   "kategorie": "Satellit",
+   "region": "MSCI World Health Care",
+   "kaufdatum": "2026-12-11",
+   "zielgewicht": 0.08,
+   "these": "Satellit Gesundheit: defensiver Sektor mit Gewinnwachstum, starke relative Stärke (3M +18 %), bei restriktiver Fed bevorzugt."
+  },
+  {
+   "isin": "IE00B4L5YX21",
+   "depot": "ETF",
+   "name": "iShares Core MSCI Japan IMI UCITS ETF",
+   "ticker": "SJPA",
+   "handelsplatz": "Tradegate",
+   "kurs": 70.3989,
+   "kursdatum": "2026-12-11",
+   "kategorie": "Satellit",
+   "region": "MSCI Japan IMI",
+   "kaufdatum": "2026-12-11",
+   "zielgewicht": 0.08,
+   "these": "Satellit Japan: Corporate-Governance-Reformen, Rückkäufe, Übergewichtung bei Goldman/Bergos 2027; Einstieg nach Rücksetzer."
   }
  ],
  "verlauf": [
@@ -164,6 +291,14 @@
    "gesamt": 198574.96,
    "notiz": "Termin-Tag (US-CPI 3,7 %, nach Fed-Anhebung): keine Orders, Watchlist auf 10 Aktien-/4 ETF-Kandidaten erweitert",
    "benchmark": 126.12
+  },
+  {
+   "datum": "2026-12-11",
+   "aktien": 98857.1,
+   "etf": 99301.67,
+   "gesamt": 198158.77,
+   "notiz": "Aufbau Lauf 2: Aktien +Sanofi, Talanx, Verbund (52 % investiert); ETF +MSCI World Health Care, MSCI Japan IMI (83 %)",
+   "benchmark": 126.22
   }
  ],
  "journal": [
@@ -208,6 +343,18 @@
    "depot": "ETF",
    "entscheidung": "Halten – Termin-Tag",
    "text": "Termin-Tag (US-CPI 3,7 % J/J nach Fed-Anhebung gestern) → keine Satelliten-Käufe. MSCI World 126,01 Geld (−1,5 %), MSCI EM IMI 43,70 (−1,4 %); Kern 66,7 %, Gewichte im Zielkorridor (World 54,6/55 %, EM 12,1/12 %). ETF-Rotation: Gesundheit (S&P 500 +12,4 Pkt., MSCI World Health +11,6), Biotech, Indien (+8,3) führen; Halbleiter, Clean Energy, China, IT schwach. Steckbriefe geprüft, alle OK (Meldefonds, TER, Größe, physisch, thes.): Japan IMI (TER 0,12 %), S&P 500 Health Care (0,15 %), MSCI World Health Care (0,25 %), MSCI India (0,65 %); Indien und MSCI World Health neu auf der Watchlist. Quellen: marktdaten.py etf/scan (onvista), federalreserve.gov. Offen für nächsten Lauf: erste Satelliten (Gesundheit – S&P 500 oder MSCI World – und Japan, je ~8 %), danach Indien; EZB 17.12. Termin-Tag."
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "Aktien",
+   "entscheidung": "Kauf",
+   "text": "Aufbau Lauf 2 (kein Termin-Tag: Fed war 9.12., CPI 10.12., EZB erst 17.12.): 3 Käufe à ~8 % zur Schließung der Lücken Europa/Versorger – Sanofi 80 Stk zu 98,47, Talanx 58 Stk zu 136,80, Verbund 115 Stk zu 68,90 (alle Tradegate, Brief, 20:17–20:20, order-tauglich); investiert jetzt 52 %, Europa ~34 %, Nordamerika ~18 % des Depots. Münchener Rück nur mit LS-Exchange-Kurs → statt dessen Talanx (KGV 12,6, EK-Rendite 29 %). Siemens ohne KGV-Schätzung im Steckbrief und knapp unter 200-T-Linie → zurückgestellt. Lage: Nasdaq 100 +1,5 %, S&P 500 +0,6 %, VIX 22,9 (−13 %) erholt nach CPI-/Fed-Schock; Europa schwächer (DAX −1,1 %, ATX −2,5 %), Nikkei −3,8 %, Brent −5,5 % auf 83 $, US-10J 4,90 %. Bewertung: Alphabet 248 (−4,7 % seit Kauf), Eli Lilly 1.276, Erste Group 105,80 (−2,8 %); kein Review-Kurs berührt. These-Check: keine Quartalszahlen; SEC seit letztem Lauf keine neuen Meldungen (Alphabet, Lilly) → Thesen halten. Keine Dividenden. Scan: geprüft Bayer, CTS Eventim, Fresenius, Hannover Rück, LVMH, voestalpine, Canadian Natural, Hasbro, ASE Technology, Dell, Micron, Talanx; aufgenommen CTS Eventim, Canadian Natural, Hasbro, Bayer (Kandidat), LVMH (Beobachten); gekauft Talanx; verworfen ASE (keine Fundamentaldaten), Dell/Micron (KI-Zyklus, −40–50 % vom Hoch), voestalpine (Abwärtstrend), Fresenius/Hannover Rück (Sektoren Gesundheit/Finanzen bereits ~18 %). Quellen: federalreserve.gov/feeds/press_monetary.xml, sec.gov EDGAR (marktdaten.py sec), onvista-Steckbriefe, Tradegate. Offen für nächsten Lauf: EZB 17.12. Termin-Tag; Aufbau Lauf 3 (Ziel ~76 %): Vorrang Technologie/Industrie/Asien – Siemens (Steckbrief mit KGV nachholen), Microsoft (409 €) bei NA ≤ 65 %, Toyota (Spread beachten, nur bei engem Geld/Brief), Münchener Rück nur mit Tradegate-Kurs."
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "ETF",
+   "entscheidung": "Kauf",
+   "text": "Erste Satelliten (kein Termin-Tag): Xtrackers MSCI World Health Care 129 Stk zu 61,54 (Rotation +11,1 Pkt., 3M +18 %, defensiv bei restriktiver Fed) und iShares Core MSCI Japan IMI 113 Stk zu 70,3156 (Reformen/Rückkäufe, Einstieg nach Nikkei −3,8 %) – je ~8 %, Tradegate Brief 20:17–20:20, order-tauglich; Steckbriefe OK (Meldefonds, TER 0,25 %/0,12 %, 4,2/7,3 Mrd €, physisch, thes.). Investiert 82,7 %, Kern 66,7 %, Satelliten ~16 %. S&P 500 Health Care verworfen (redundant zum MSCI World Health Care). Watchlist ergänzt: MSCI Europe, MSCI World Small Cap, VanEck Defense (alle Steckbrief OK), dazu MSCI India. Quellen: marktdaten.py etf/scan (justETF, onvista), OeKB-Link im Steckbrief, Tradegate. Offen für nächsten Lauf: EZB 17.12. Termin-Tag; danach dritter Satellit (MSCI India ~6–8 %) und ggf. Europa, Ziel ≥ 90 % investiert bis spätestens 8.1.2027."
   }
  ],
  "watchlist": [
@@ -236,7 +383,7 @@
    "isin": "IE00B4L5YX21",
    "these": "Satellit Japan: Goldman und Bergos übergewichten Japan (Reformen, Ende der Niedriginflation).",
    "einstieg": "Satellit ~8–10 % in Lauf 2–4; Meldefonds-Status und Kurs vor Kauf prüfen; Yen-Interventionsrisiko (USD/JPY ~161) beachten.",
-   "status": "Kandidat Satellit"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-09",
@@ -245,7 +392,7 @@
    "isin": "IE00B43HR379",
    "these": "Satellit defensives Wachstum: Goldman sieht US-Gesundheit als selektiven Defensivwert in Zinserhöhungsphase.",
    "einstieg": "Satellit ~8 % in Lauf 2–4; Meldefonds-Status, TER und Volumen vor Kauf prüfen.",
-   "status": "Kandidat Satellit"
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-10",
@@ -263,7 +410,7 @@
    "isin": "FR0000120578",
    "these": "Gesundheit/Europa: KGV 2027e 12,6, PEG 0,87, EPS 2027e +23 %, EK-Quote 56 %, Div. 4,3 %, Aufwärtstrend (+24 % über 200-T-Linie).",
    "einstieg": "Kauf in Aufbau-Lauf ab 11.12. bei Kurs ≤ 100 € (Tradegate); Europa-Gewicht stärken.",
-   "status": "Kandidat"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-10",
@@ -272,7 +419,7 @@
    "isin": "AT0000746409",
    "these": "Versorger/Österreich: Nettomarge 21 %, EK-Quote 55 %, EPS 2027e +72 % (Erholung nach schwachem 2026), KGV 2027e 14,6; über 200-T-Linie.",
    "einstieg": "Kurs ≤ 70 € oder bestätigte Prognose 2027; Versorger fehlt im Depot.",
-   "status": "Kandidat"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-10",
@@ -344,6 +491,78 @@
    "isin": "IE00BM67HK77",
    "these": "Satellit Gesundheit global: Meldefonds, TER 0,25 %, 4,2 Mrd €, physisch, thes.; 3M +18,4 %, Rotation-Punkte +11,6 – breiter als S&P-500-Gesundheit.",
    "einstieg": "Alternative zum S&P 500 Health Care: nur einer der beiden; Entscheidung im nächsten Aufbau-Lauf.",
+   "status": "Gekauft"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "Aktien",
+   "name": "CTS Eventim",
+   "isin": "DE0005470306",
+   "these": "Kommunikation/Europa: Live-Entertainment-Marktführer, KGV 27e 18,9, PEG 1,77, EK-Rendite 28 %, EPS 25–28e +39 %, 22 % über 200-T-Linie.",
+   "einstieg": "Rücksetzer auf ≤ 68 € oder bestätigte Prognose mit Q4-Zahlen; Kommunikation ≤ 20 %.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "Aktien",
+   "name": "Canadian Natural Resources",
+   "isin": "CA1363851017",
+   "these": "Energie/Nordamerika: KGV 26e 10,9, Nettomarge 28 %, EK-Rendite 24 %, Div 3,7 %, lange Reservenlaufzeit; über 200-T-Linie. Risiko: Brent fällt (heute −5,5 % auf 83 $).",
+   "einstieg": "Nur wenn Nordamerika < 55 % des investierten Teils; Kurs ≤ 45 € und Brent stabil > 75 $.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "Aktien",
+   "name": "Hasbro",
+   "isin": "US4180561072",
+   "these": "Konsum zyklisch/USA: erw. KGV 17, Analysten Strong Buy, Aufwärtstrend 1J +44 %, Lizenz-/Digitalgeschäft wächst.",
+   "einstieg": "Steckbrief prüfen; Kauf bei Rücksetzer ≥ 5 % ohne Prognosesenkung.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "Aktien",
+   "name": "Bayer",
+   "isin": "DE000BAY0017",
+   "these": "Gesundheit/Agrar Europa: Turnaround, KGV 24, 6M +44 %, Glyphosat-Vergleich als Katalysator.",
+   "einstieg": "Erst nach Klärung Glyphosat-Supreme-Court/Vergleich und Gesundheit < 25 % des Depots.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "Aktien",
+   "name": "LVMH",
+   "isin": "FR0000121014",
+   "these": "Konsum zyklisch/Europa: Qualität im Ausverkauf, KGV 27e 17,3, Div 3,2 %, EK-Quote 48 %; aber Umsatz −4,6 %, 7 % unter 200-T-Linie.",
+   "einstieg": "Erst wenn Kurs wieder über 200-T-Linie und Umsatz-Trend dreht (Q4-Zahlen Ende Jan.).",
+   "status": "Beobachten"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "ETF",
+   "name": "iShares Core MSCI Europe UCITS ETF",
+   "isin": "IE00B4K48X80",
+   "these": "Satellit Europa-Übergewicht: Meldefonds, TER 0,12 %, 16,4 Mrd €, physisch, thes.; niedrigere Bewertung als USA.",
+   "einstieg": "Nach EZB 17.12., wenn Rotation ≥ 0 Punkte; ~6–8 %.",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "ETF",
+   "name": "iShares MSCI World Small Cap UCITS ETF",
+   "isin": "IE00BF4RFH31",
+   "these": "Satellit Faktor Nebenwerte: Meldefonds, TER 0,35 %, 8,2 Mrd €, physisch, thes.; 1J +4,6 Pkt. vor MSCI World.",
+   "einstieg": "Erst wenn Fed-Zinsgipfel absehbar (Small Caps zinssensitiv).",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-11",
+   "depot": "ETF",
+   "name": "VanEck Defense UCITS ETF",
+   "isin": "IE000YYE6WK5",
+   "these": "Satellit Verteidigung: Meldefonds, TER 0,55 %, 6,0 Mrd €, physisch, thes.; Rotation +2,6, 1M +9 %, NATO-Budgets.",
+   "einstieg": "Rücksetzer ≥ 5 % vom 1M-Hoch; max. 5 %.",
    "status": "Kandidat"
   }
  ]
