@@ -1,18 +1,18 @@
 {
   "stand": "2026-12-11",
-  "stand_zeit": "09:43",
+  "stand_zeit": "15:43",
   "uebersicht": {
     "trading": {
       "startkapital": 100000.0,
       "cash": 88205.56,
-      "marktwert": 10203.12,
-      "depotwert": 98408.68,
-      "perf_eur": -1591.32,
-      "perf_pct": -0.015913200000000068,
-      "invest_quote": 0.103681098049481,
-      "exposure": 37241.39,
-      "exposure_quote": 0.37843600788060566,
-      "drawdown": -0.01591320000000007,
+      "marktwert": 9847.92,
+      "depotwert": 98053.48,
+      "perf_eur": -1946.52,
+      "perf_pct": -0.01946520000000004,
+      "invest_quote": 0.10043417122982275,
+      "exposure": 35944.91,
+      "exposure_quote": 0.366584724988853,
+      "drawdown": -0.01946520000000007,
       "gebuehren": 3.0,
       "kest": 0.0,
       "realisiert": -2041.2,
@@ -32,13 +32,13 @@
         "hebel": 3.65,
         "stueck": 148.0,
         "kaufkurs": 65.88,
-        "kurs": 68.94,
-        "kurszeit": "2026-12-11 09:44",
-        "marktwert": 10203.12,
-        "exposure": 37241.39,
-        "gv_eur": 452.88,
-        "gv_pct": 0.04644808743169391,
-        "gewicht": 0.103681098049481,
+        "kurs": 66.54,
+        "kurszeit": "2026-12-11 15:44",
+        "marktwert": 9847.92,
+        "exposure": 35944.91,
+        "gv_eur": 97.68,
+        "gv_pct": 0.010018214936247754,
+        "gewicht": 0.10043417122982275,
         "basiswert": "Nasdaq 100",
         "basiswert_kurs": 25980.116277,
         "ko_schwelle": 33189.73,
@@ -166,6 +166,12 @@
       "zeit": "09:47",
       "trading": 98408.68,
       "benchmark": 124.375
+    },
+    {
+      "datum": "2026-12-11",
+      "zeit": "15:47",
+      "trading": 98053.48,
+      "benchmark": 125.2925
     }
   ],
   "journal": [
@@ -217,6 +223,13 @@
       "depot": "Trading",
       "entscheidung": "Halten",
       "text": "Lauf 9:43 Wien (Europa-Eröffnung, Freitag). RISIKO: keine Warnungen. Nasdaq-100-Short (HSBC Turbo Put DE000HM4YCS6) Geld 68,94/Brief 68,96 € (HSBC 09:44:22) = +4,6 % seit Kauf; NDX-Spanne seit 21:45: Hoch 26.107, Tief 25.949, Schluss 25.980 (−3,25 %), Nasdaq-Future 09:34 25.739 (−1,1 %) – KO 33.190 weit weg. Stop von 61,90 auf 66,00 € nachgezogen (≈ NDX 26.020, sichert Gewinn), Ziel 74,00 € (NDX ~25.150) bleibt. Nachrichtenlage: Ausverkauf setzt sich fort – Nikkei −3,76 % (57.565), Kospi/Taiex −5 %, DAX 25.015 (−2,3 %), ATX −3,1 %, Euro Stoxx 50 −2,2 %; S&P 500 schloss −2,9 % (9,9 % unter Rekord), Dow −3,1 %; VIX 27,6. Treiber: Fed-Erhöhung auf 4,00–4,25 % mit 2 weiteren 2027, CPI Nov 3,7 %, Zweifel an AI-Finanzierung, Kongress-Befragung von NVIDIA-Chef Huang wegen China-Chipexporten (Fortsetzung erwartet); NVIDIA-Insider-Form-4/144 am 10.12. Brent fällt (Iran-Risikoprämie sinkt, Yahoo 83,98 $). Bitcoin 43.100 € (~46.600 $), kein Trigger. EZB-Entscheid 17.12. 14:15 – Erhöhung auf 2,75 % erwartet (dann Zinsregel anpassen). Kein neuer Trade: Gap-down-Eröffnung nach −3 %-Tag, Short-Einstieg jetzt ohne Pullback C/R < 2:1, Long ohne Bodensignal (Goldman: Panik extrem, aber kein Wendesignal), Freitag/Wochenendrisiko; Exposure ~36 %. Scan: geprüft Birkenstock (−23 %, FY27-Ausblick schwach), Uranium Energy (−16 %, Q1-Zahlen, Uranpreis-Proxy), Tempus AI (−12 %, kein Firmengrund gefunden), Powell/INNIO/Applied Digital (AI-Strom-Infrastruktur −11 bis −12 %), Siemens Energy/Infineon/Siemens (−4 bis −4,5 %), AT&S (−5,9 %), Deutsche Bank/RBI/Erste (Banken −4 %), Copart (+4,5 %), Viking (+16 %), XPeng/NIO (+7 %), SoftBank (−7 %); aufgenommen Birkenstock (Short bei Bruch 24 $); verworfen UEC/Tempus (Grund unbelegt), AI-Infrastruktur/Siemens Energy/AT&S (Short nach Gap zu spät, Rebound ohne Signal), Banken (marktgetrieben), Copart/XPeng/NIO (keine Firmennews bzw. Abwärtstrend), Viking (bereits verworfen). Quellen: euronews.com 2026/12/11 further-sell-off-in-tech-stocks, IBTimes/tilt.now Nikkei 11.12., fool.com 2026/12/10 why-birkenstock-plunged-today, chartmill BIRK Q4, hdfcsky Brent 11.12., SEC EDGAR NVDA (Form 4/144 10.12.) und CAT (keine neue Meldung), EZB-Termin via Börsen-Zeitung/cash-online, Yahoo/onvista via marktdaten.py. Offen für nächsten Lauf: Nasdaq-Short Stop 66,00/Ziel 74,00 (bei Ziel Hälfte verkaufen); 21:43 Exposure ≤ 200 %; DAX Rückprall 25.400–25.700 als Short-Chance; Caterpillar-Trigger 520 $ (CAT schloss 530 $) zur US-Eröffnung; Birkenstock 24 $; Bitcoin 45.000/51.100 $; NVIDIA Huang-Befragung."
+    },
+    {
+      "datum": "2026-12-11",
+      "zeit": "15:47",
+      "depot": "Trading",
+      "entscheidung": "Halten",
+      "text": "Lauf 15:43 Wien (kurz nach US-Eröffnung, Freitag). RISIKO: keine Warnungen. Nasdaq-100-Short (HSBC Turbo Put DE000HM4YCS6) Geld 66,54/Brief 66,56 € (HSBC 15:44:30) = +1,0 % seit Kauf, über Stop 66,00; NDX-Spanne seit 9:47: Hoch 26.137 (15:30), Tief 25.956 (15:35), letzter 25.993; Nasdaq-Future Tief 25.674 (10:10) erholt auf 26.080 – KO 33.187 weit weg. Halten mit Stop 66,00 (≈ NDX 26.020–26.050), Ziel 74,00; Stop sichert Einstand. Nachrichtenlage: US-Eröffnung stabil (S&P 500 7.043 ±0, Nasdaq 100 +0,04 %, Dow ±0), VIX 26,1, US-10J 4,88 % (−1 %); Europa schwächer: DAX 25.168 (−1,7 %, Tagestief 24.891 erholt), ATX −2,8 %, Euro Stoxx 50 −1,6 %. Ölpreis bricht ein: Brent 82,95 $ (−5,9 %, Tief seit August) nach Votum des US-Repräsentantenhauses zur Begrenzung des Iran-Kriegs und Friedenshoffnungen → Energie −4 bis −8 % (Chevron, Exxon, APA, EOG, OMV, TotalEnergies), Airlines/Kreuzfahrt +4 bis +9 % (UAL, DAL, LUV, ALK, RCL, Lufthansa). Bitcoin 45.880 $ (Tief 45.851 $), Ethereum −2,3 %. Kein neuer Trade: kein Watchlist-Trigger (DAX-Rückprall 25.400–25.700 nicht erreicht, Caterpillar 530 $ > 520 $, Birkenstock Tief 24,25 $ gehalten, Bitcoin über 45.000 $, NVIDIA 124,6 $ zwischen 112 und 128 $); Öl-/Airline-Bewegung nach −6 % bzw. +5–9 % Hinterherlaufen ohne C/R ≥ 2:1; Freitag/Wochenendrisiko; Exposure ~37 %. Scan: geprüft Dell (−8 %, kein neues Firmendokument seit 10-Q 8.12., AI-Hardware-Druck), RH (−10 %, Q3-Zahlen 10.12. per 8-K), GameStop (−12 %, 8-K/424B5 ATM über bis zu 600 Mio. Aktien), Planet Labs (−13 %, Q3-Zahlen 8-K 10.12., Abwärtstrend), Corcept (+10 %, nur CFO-Ernennung per 8-K, kein Kursgrund belegt), Chevron/APA/EOG/OMV (Ölpreis), United/Delta/Southwest/Frontier (Ölpreis), Li Auto/Baidu/NIO (+7–8 %, China-Erholung im Abwärtstrend), Prosus (+3 %), Douglas (+4,4 %, über 5,74 €). Aufgenommen GameStop (Short bei Bruch 21 $, Stop 23 $, Ziel 17 $); verworfen Dell/RH/Planet Labs (Short nach −8 bis −13 % zu spät), Corcept (Grund unbelegt), Energie/Airlines (Bewegung gelaufen), China-ADRs (Abwärtstrend ohne Katalysator), Douglas (Short-Trigger weit weg). Quellen: SEC EDGAR GME 8-K (sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm), RH 8-K (sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-20261210x8k.htm), Planet Labs 8-K (sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-20261210.htm), Corcept 8-K (sec.gov/Archives/edgar/data/1088856/000119312526492071/d156863d8k.htm), DELL/CAT-Meldungslisten (marktdaten.py sec), globaleye24 (Brent −6 %, 11.12.), Yahoo/onvista/HSBC via marktdaten.py. Offen für nächsten Lauf: 21:43 Exposure ≤ 200 % (aktuell ~37 %); Nasdaq-Short Stop 66,00/Ziel 74,00 – bei US-Schluss nahe Stop über Wochenende bewerten; DAX-Rückprall 25.400–25.700; Caterpillar 520 $; Birkenstock Schluss < 24 $; GameStop 21 $; Bitcoin 45.000/51.100 $; Oracle-Zahlen Mo 14.12. nachbörslich (AI-Capex-Thema, Event-Trade prüfen); EZB 17.12."
     }
   ],
   "watchlist": [
@@ -226,7 +239,7 @@
       "name": "Bitcoin",
       "isin": "XF000BTC0017",
       "these": "Post-Fed-Erholung bei 50.631 $ gescheitert, Tief 47.928 $ (10.12. 9:40), Rückfall Richtung Tief 40.787 $ möglich",
-      "einstieg": "Long bei Rückeroberung 51.100 $ (Stop 46.000 $); kein Short-Produkt-Trade unter 45.000 $ ohne Kapitulationssignal",
+      "einstieg": "Long bei Rückeroberung 51.100 $ (Stop 46.000 $); 11.12. 15:45 Tief 45.851 $ – Short-Produkt erst bei Tagesschluss < 45.000 $ (Stop 48.500 $, Ziel 41.000 $)",
       "status": "Beobachten"
     },
     {
@@ -307,7 +320,16 @@
       "name": "Birkenstock",
       "isin": "JE00BS44BN30",
       "these": "Q4 10.12. Beat, aber FY27-Ausblick Wachstum nur 5–6 %, EPS 2,15–2,30 € unter Konsens 2,46, USA flach, Lagerüberhang; Aktie −23 % auf 25 $, 200-Mio-Rückkauf",
-      "einstieg": "Short bei Bruch 24 $ (Stop 27 $, Ziel 20 $); Gegenbewegung-Long nur über 28 $; Produkt (Turbo Put HSBC/SG) noch suchen",
+      "einstieg": "Tief 11.12. 24,25 $ gehalten, Erholung auf 25,60 $; Short bei Schlusskurs < 24 $ (Stop 27 $, Ziel 20 $); Gegenbewegung-Long nur über 28 $; Produkt (Turbo Put HSBC/SG) noch suchen",
+      "status": "Beobachten"
+    },
+    {
+      "datum": "2026-12-11",
+      "depot": "Trading",
+      "name": "GameStop",
+      "isin": "US36467W1099",
+      "these": "8-K/424B5 10.12.: ATM-Programm über bis zu 600 Mio. neue Aktien (Jefferies) – massive Verwässerung, Aktie −12 % auf 22,2 $, Tief 21,05 $; Meme-Volatilität",
+      "einstieg": "Short bei Bruch 21 $ (Stop 23 $, Ziel 17 $, C/R 2:1); Produkt Turbo Put/Faktor-Short noch suchen, Hebel ≤ 4",
       "status": "Kandidat"
     }
   ]
