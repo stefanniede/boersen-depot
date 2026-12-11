@@ -42,27 +42,20 @@
    "stueck": 148.0,
    "kurs": 65.88,
    "begruendung": "Watchlist-Trigger Bruch 26.300 erfüllt: Nasdaq 100 26.076 (−2,8 %, Monatstief 26.030) nach Fed-Zinserhöhung 9.12. mit 2 weiteren Erhöhungen signalisiert, CPI 3,7 %, 94 % der S&P-Werte im Minus, VIX 26. Niedriger Hebel 3,65 wegen Overnight-/Freitagsrisiko. Stop 61,90 € (≈ NDX 26.500), Ziel 74,00 € (≈ NDX 25.200), C/R 2,06:1. HSBC außerbörslich Geld 65,86 / Brief 65,88, 2026-12-10 21:45:07, ORDER-TAUGLICH"
-  }
- ],
- "positionen": [
+  },
   {
+   "datum": "2026-12-11",
+   "zeit": "21:44",
+   "typ": "Verkauf",
+   "name": "Nasdaq 100 Turbo Short HSBC KO 33.190",
    "isin": "DE000HM4YCS6",
-   "name": "Nasdaq 100 Turbo Short HSBC",
-   "typ": "Knock-out",
-   "richtung": "Short",
-   "hebel": 3.65,
-   "kurs": 66.54,
-   "kurszeit": "2026-12-11 15:44",
-   "basiswert": "Nasdaq 100",
-   "basiswert_kurs": 25980.116277,
-   "ko_schwelle": 33189.73,
-   "stop": 66.0,
-   "ziel": 74.0,
-   "emittent": "HSBC",
-   "kaufdatum": "2026-12-10",
-   "these": "Momentum-Short nach Bruch 26.300: Fed hawkish (Zinserhöhung 9.12., 2 weitere 2027 signalisiert), AI-Finanzierungssorgen (Nscale), breiter Ausverkauf. Exit: Stop 61,90 € (NDX ~26.500), Ziel 74,00 € (NDX ~25.200), halbe Position am Ziel; NDX-Schluss über 26.700 = These gebrochen"
+   "produkt": "Knock-out Short Nasdaq 100",
+   "stueck": 148.0,
+   "kurs": 63.7,
+   "begruendung": "Stop-Loss 66,00 unterschritten (Nasdaq 100 dreht +1,3 % auf 26.320); Verkauf zum Geld; HSBC außerbörslich Geld 63,70/Brief 63,72, 2026-12-11 21:44:15, ORDER-TAUGLICH"
   }
  ],
+ "positionen": [],
  "verlauf": [
   {
    "datum": "2026-12-09",
@@ -135,6 +128,15 @@
    "exposure_quote": 0.366584724988853,
    "notiz": "Nasdaq-Short +1 % (Stop 66,00); Ölpreis −6 %, US stabil, kein neuer Trade",
    "benchmark": 125.2925
+  },
+  {
+   "datum": "2026-12-11",
+   "zeit": "21:46",
+   "trading": 97632.16,
+   "cash": 97632.16,
+   "exposure_quote": 0.0,
+   "notiz": "Nasdaq-Short per Stop verkauft (NDX +1,3 %), 100 % Cash übers Wochenende",
+   "benchmark": 126.03
   }
  ],
  "journal": [
@@ -185,6 +187,12 @@
    "zeit": "15:47",
    "entscheidung": "Halten",
    "text": "Lauf 15:43 Wien (kurz nach US-Eröffnung, Freitag). RISIKO: keine Warnungen. Nasdaq-100-Short (HSBC Turbo Put DE000HM4YCS6) Geld 66,54/Brief 66,56 € (HSBC 15:44:30) = +1,0 % seit Kauf, über Stop 66,00; NDX-Spanne seit 9:47: Hoch 26.137 (15:30), Tief 25.956 (15:35), letzter 25.993; Nasdaq-Future Tief 25.674 (10:10) erholt auf 26.080 – KO 33.187 weit weg. Halten mit Stop 66,00 (≈ NDX 26.020–26.050), Ziel 74,00; Stop sichert Einstand. Nachrichtenlage: US-Eröffnung stabil (S&P 500 7.043 ±0, Nasdaq 100 +0,04 %, Dow ±0), VIX 26,1, US-10J 4,88 % (−1 %); Europa schwächer: DAX 25.168 (−1,7 %, Tagestief 24.891 erholt), ATX −2,8 %, Euro Stoxx 50 −1,6 %. Ölpreis bricht ein: Brent 82,95 $ (−5,9 %, Tief seit August) nach Votum des US-Repräsentantenhauses zur Begrenzung des Iran-Kriegs und Friedenshoffnungen → Energie −4 bis −8 % (Chevron, Exxon, APA, EOG, OMV, TotalEnergies), Airlines/Kreuzfahrt +4 bis +9 % (UAL, DAL, LUV, ALK, RCL, Lufthansa). Bitcoin 45.880 $ (Tief 45.851 $), Ethereum −2,3 %. Kein neuer Trade: kein Watchlist-Trigger (DAX-Rückprall 25.400–25.700 nicht erreicht, Caterpillar 530 $ > 520 $, Birkenstock Tief 24,25 $ gehalten, Bitcoin über 45.000 $, NVIDIA 124,6 $ zwischen 112 und 128 $); Öl-/Airline-Bewegung nach −6 % bzw. +5–9 % Hinterherlaufen ohne C/R ≥ 2:1; Freitag/Wochenendrisiko; Exposure ~37 %. Scan: geprüft Dell (−8 %, kein neues Firmendokument seit 10-Q 8.12., AI-Hardware-Druck), RH (−10 %, Q3-Zahlen 10.12. per 8-K), GameStop (−12 %, 8-K/424B5 ATM über bis zu 600 Mio. Aktien), Planet Labs (−13 %, Q3-Zahlen 8-K 10.12., Abwärtstrend), Corcept (+10 %, nur CFO-Ernennung per 8-K, kein Kursgrund belegt), Chevron/APA/EOG/OMV (Ölpreis), United/Delta/Southwest/Frontier (Ölpreis), Li Auto/Baidu/NIO (+7–8 %, China-Erholung im Abwärtstrend), Prosus (+3 %), Douglas (+4,4 %, über 5,74 €). Aufgenommen GameStop (Short bei Bruch 21 $, Stop 23 $, Ziel 17 $); verworfen Dell/RH/Planet Labs (Short nach −8 bis −13 % zu spät), Corcept (Grund unbelegt), Energie/Airlines (Bewegung gelaufen), China-ADRs (Abwärtstrend ohne Katalysator), Douglas (Short-Trigger weit weg). Quellen: SEC EDGAR GME 8-K (sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm), RH 8-K (sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-20261210x8k.htm), Planet Labs 8-K (sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-20261210.htm), Corcept 8-K (sec.gov/Archives/edgar/data/1088856/000119312526492071/d156863d8k.htm), DELL/CAT-Meldungslisten (marktdaten.py sec), globaleye24 (Brent −6 %, 11.12.), Yahoo/onvista/HSBC via marktdaten.py. Offen für nächsten Lauf: 21:43 Exposure ≤ 200 % (aktuell ~37 %); Nasdaq-Short Stop 66,00/Ziel 74,00 – bei US-Schluss nahe Stop über Wochenende bewerten; DAX-Rückprall 25.400–25.700; Caterpillar 520 $; Birkenstock Schluss < 24 $; GameStop 21 $; Bitcoin 45.000/51.100 $; Oracle-Zahlen Mo 14.12. nachbörslich (AI-Capex-Thema, Event-Trade prüfen); EZB 17.12."
+  },
+  {
+   "datum": "2026-12-11",
+   "zeit": "21:46",
+   "entscheidung": "Stop ausgelöst",
+   "text": "Lauf 21:43 Wien (vor US-Schluss, Freitag). RISIKO: STOP-LOSS-Warnung Nasdaq-100-Short (HSBC Turbo Put DE000HM4YCS6): Geld 63,70 ≤ Stop 66,00 → 148 Stk zu 63,70 € verkauft (HSBC außerbörslich Geld 63,70/Brief 63,72, 21:44:15, ORDER-TAUGLICH), Verlust ca. −326 € inkl. Gebühren; NDX-Spanne seit 15:47: Tief 25.949 (16:00), Hoch 26.496 (17:30), letzter 26.320 – KO 33.187 nie gefährdet. Watchlist Nasdaq 100 → Verworfen. Exposure jetzt 0 % (Freitagsgrenze 200 % eingehalten). Nachrichtenlage: Nasdaq 100 +1,3 %, S&P 500 +0,5 %, Dow ±0, VIX 24,1 (−8 %); Chip-Erholung: Broadcom +7 % (Q4-Zahlen per 8-K 9.12. weiter verarbeitet), Micron +6 %, Teradyne +5 %, ASML +4 %, Meta +5 %; Gegenseite AI-Neoclouds Nebius −7 %, CoreWeave −6 %, IREN/Cipher/TeraWulf −10 bis −12 %, Dell −9 %, Strategy −6 %. Ölpreis Brent 82,8 $ (−6 %, Iran-Votum US-Repräsentantenhaus) → Energie −5 bis −8 %, Airlines +6 bis +15 %. Europa: DAX 25.316 (−1,1 %), ATX −2,5 % (OMV −5,4 %). Bitcoin 43.197 € (−0,8 %), Ethereum 1.334 €. Kein neuer Trade: Freitagabend/Wochenendrisiko, kein Watchlist-Trigger (GameStop 21,14 $ knapp über Trigger 21 $ – Schlusskurs abwarten; Caterpillar über 520 $; Birkenstock 23,50 € Geld, Trigger in $-Schluss < 24 $ prüfen Mo; DAX-Rückprall-Zone 25.400–25.700 nicht erreicht; NVIDIA 127,9 $ knapp unter 128 $; Bitcoin zwischen 45.000/51.100 $ – Bitcoin ~46.700 $ nahe unterer Marke, kein Bruch). Scan: geprüft Broadcom (+7 %, Zahlen-Nachlauf, kein frischer Katalysator), Micron (+6 %), Meta (+5 %, Aufwärtstrend, Grund nicht belegt), Huntington (−6 %, 4× Volumen, kein SEC-8-K, Grund nicht belegt), Principal Financial (−8 %, kein 8-K), IREN/Cipher/TeraWulf (Abwärtstrend AI-Miner), Dell (−9 %), RH (−23 %), Frontier/United/Alaska (Ölpreis-Rally), Chevron/APA/Halliburton (Öl), OMV, Douglas (+6,8 % auf 6,62 €), Cable One (+205 %, Pump-Gefahr). Aufgenommen keine; verworfen Chips/Meta (nach +5–7 % am Freitagabend hinterherlaufen, C/R < 2:1), Huntington/Principal (Grund unbelegt), Miner/Dell/RH (Short nach −9 bis −23 % zu spät), Airlines/Energie (Bewegung gelaufen), Cable One (Pump). Quellen: SEC EDGAR AVGO 8-K Q4 (sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm), GME 8-K ATM 600 Mio. Aktien (sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm), HBAN/PFG-Meldungslisten (marktdaten.py sec, keine 8-K), Fed FOMC-Kalender (federalreserve.gov/monetarypolicy/fomccalendars.htm), EZB-Pressebereich (ecb.europa.eu), WebSearch zu Chips/Banken/Minern (keine datierten Berichte zum 11.12.), Yahoo/onvista/HSBC via marktdaten.py. Offen für nächsten Lauf (Mo 9:43): Depot 100 % Cash; GameStop Schluss < 21 $ → Short-Produkt suchen; Oracle-Zahlen Mo 14.12. nachbörslich (Event-Trade halbe Größe prüfen); EZB 17.12.; DAX-Rückprall 25.400–25.700; Caterpillar 520 $; Birkenstock < 24 $; Bitcoin 45.000/51.100 $; NVIDIA 128 $ Ausbruch; Watchlist-Werte vom 9.12. (Bitcoin, NVIDIA, Douglas, DAX, Tesla) nach 5 Handelstagen am 16.12. verwerfen falls kein Trigger."
   }
  ],
  "watchlist": [
@@ -234,7 +242,7 @@
    "isin": "US6311011026",
    "these": "Nscale verschiebt 45-Mrd-$-Anthropic-Rechenzentrum, AI-Finanzierungssorgen; Nasdaq-Future −1,25 % am Morgen, Neoclouds nachbörslich −2 bis −3 %",
    "einstieg": "Eröffnet 10.12. 21:45 mit HSBC Turbo Short DE000HM4YCS6 (Hebel 3,65) bei NDX 26.076; Stop NDX 26.500, Ziel 25.200",
-   "status": "Eröffnet"
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-10",
@@ -273,7 +281,7 @@
    "name": "GameStop",
    "isin": "US36467W1099",
    "these": "8-K/424B5 10.12.: ATM-Programm über bis zu 600 Mio. neue Aktien (Jefferies) – massive Verwässerung, Aktie −12 % auf 22,2 $, Tief 21,05 $; Meme-Volatilität",
-   "einstieg": "Short bei Bruch 21 $ (Stop 23 $, Ziel 17 $, C/R 2:1); Produkt Turbo Put/Faktor-Short noch suchen, Hebel ≤ 4",
+   "einstieg": "Trigger Schluss < 21 $ (Fr 21:44: 21,14 $ / LS 19,54 €, ATM-Programm 600 Mio. Aktien); Stop 23 $; Ziel 17 $; Produkt noch suchen (Put/Turbo Short, Hebel ≤ 5)",
    "status": "Kandidat"
   }
  ]
