@@ -1,6 +1,6 @@
 {
  "beschreibung": "Trading-Agent: simuliertes Trading-Depot (Trade Republic AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-trading.md",
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -51,12 +51,12 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 3.65,
-   "kurs": 65.86,
-   "kurszeit": "2026-12-10 21:45",
+   "kurs": 68.94,
+   "kurszeit": "2026-12-11 09:44",
    "basiswert": "Nasdaq 100",
-   "basiswert_kurs": 26076.24832,
+   "basiswert_kurs": 25980.116277,
    "ko_schwelle": 33189.73,
-   "stop": 61.9,
+   "stop": 66.0,
    "ziel": 74.0,
    "emittent": "HSBC",
    "kaufdatum": "2026-12-10",
@@ -117,6 +117,15 @@
    "exposure_quote": 0.36321123512090103,
    "notiz": "Broadcom-Stop ausgelöst (−2.041 €); Nasdaq-100-Short eröffnet nach Fed-/CPI-Ausverkauf",
    "benchmark": 126.29
+  },
+  {
+   "datum": "2026-12-11",
+   "zeit": "09:47",
+   "trading": 98408.68,
+   "cash": 88205.56,
+   "exposure_quote": 0.37843600788060566,
+   "notiz": "Nasdaq-Short +4,6 %, Stop auf 66,00 nachgezogen; Ausverkauf Asien/Europa, kein neuer Trade",
+   "benchmark": 124.375
   }
  ],
  "journal": [
@@ -155,6 +164,12 @@
    "zeit": "21:46",
    "entscheidung": "Stop ausgelöst",
    "text": "Lauf 21:43 Wien (vor US-Schluss). RISIKO: Broadcom-Turbo-Long (UBS DE000UJ6RJR0) Stop 4,90 € erreicht – Verkauf 1.620 Stk zu 4,90 € (Frankfurt Zertifikate 21:43:23), realisiert −2.041 € (−20 %). Broadcom stieg auf 345,7 $ und fiel im Marktausverkauf auf 322,8 $ (Spanne seit 15:47); kein KO (Schwelle 275 $). Nachrichtenlage: breiter US-Ausverkauf – S&P 500 −2,6 %, Nasdaq 100 −2,8 % (26.100, Monatstief 26.030), Dow −2,9 %, VIX 26 (+26 %), 94 % der S&P-Werte im Minus; Auslöser: Fed-Zinserhöhung 9.12. mit zwei weiteren Erhöhungen 2027 signalisiert, US-CPI November 3,7 % J/J (im Rahmen), 10J-Rendite kurz 4,99 %; AI-Infrastruktur unter Druck (Nscale-Pause, Caterpillar −7 %, NVIDIA −5 % wegen China-Exportsorgen), Lebensversicherer −7 bis −8 %. DAX 25.605 (−1,4 %), X-DAX 21:43 25.451. Bitcoin 47.370 $ (−5 %, Hoch 9.12. 51.015 $), kein Trigger. KAUF: Nasdaq-100-Short – Watchlist-Trigger Bruch 26.300 erfüllt: 148 HSBC Open-End-Turbo-Put DE000HM4YCS6 (KO 33.190, Hebel 3,65, Spread 0,03 %) zu 65,88 € (HSBC 21:45:07), Einsatz ~10 %, Stop 61,90 € (NDX ~26.500), Ziel 74,00 € (NDX ~25.200), C/R 2,06:1, Risiko bis Stop ~0,6 % Depotwert; bewusst niedriger Hebel wegen Overnight-Risiko nach −2,8 %-Tag. DAX-Short-Trigger 25.700 ebenfalls gebrochen, aber Einstieg 250 Pkt. tiefer ergibt C/R < 2:1 → kein Trade, neuer Trigger Pullback an 25.700. Scan: geprüft Caterpillar, Ciena, Viking Therapeutics, MetLife/Prudential, United Rentals, Copart, Nebius, Applied Materials, Freedom Holding, Siemens Energy, Nemetschek, AT&S, Rheinmetall, CNEY/YSXT; aufgenommen Caterpillar (Short-Kandidat bei Bruch 520 $, Nscale-Pause); verworfen Ciena (Gegenbewegung gescheitert, −13 %), Viking (Grund des +17 % unklar, kein Primärbeleg), Versicherer/URI (marktgetrieben ohne Firmennews, nach −8 % Hinterherlaufen), Copart/Freedom (Gegen-Markt-Gewinner ohne Trigger), Nebius/AMAT (Short nach −7 bis −10 % zu spät), Rheinmetall/AT&S (Xetra geschlossen, kein Setup), CNEY/YSXT (Pump >+500 %). Quellen: federalreserve.gov/newsevents/pressreleases.htm und fomccalendars.htm, bls.gov/schedule/news_release/cpi.htm, SEC EDGAR CIEN 8-K (sec.gov/Archives/edgar/data/936395/000162828026078279) und CAT-Meldungsliste, BNN Bloomberg/AP (bnnbloomberg.ca 2026-12-10), Motley Fool Midday 10.12., GuruFocus, onvista/HSBC (Produkt), Yahoo Finance. Offen für nächsten Lauf: Nasdaq-Short – Stop 61,90 / NDX über 26.500 prüfen, Ziel 74,00; Freitag 21:43 Exposure ≤ 200 % (aktuell ~36 %); DAX-Pullback an 25.700; Caterpillar-Trigger 520 $; Bitcoin 45.000/51.100 $; NVIDIA China-Exportthema."
+  },
+  {
+   "datum": "2026-12-11",
+   "zeit": "09:47",
+   "entscheidung": "Halten",
+   "text": "Lauf 9:43 Wien (Europa-Eröffnung, Freitag). RISIKO: keine Warnungen. Nasdaq-100-Short (HSBC Turbo Put DE000HM4YCS6) Geld 68,94/Brief 68,96 € (HSBC 09:44:22) = +4,6 % seit Kauf; NDX-Spanne seit 21:45: Hoch 26.107, Tief 25.949, Schluss 25.980 (−3,25 %), Nasdaq-Future 09:34 25.739 (−1,1 %) – KO 33.190 weit weg. Stop von 61,90 auf 66,00 € nachgezogen (≈ NDX 26.020, sichert Gewinn), Ziel 74,00 € (NDX ~25.150) bleibt. Nachrichtenlage: Ausverkauf setzt sich fort – Nikkei −3,76 % (57.565), Kospi/Taiex −5 %, DAX 25.015 (−2,3 %), ATX −3,1 %, Euro Stoxx 50 −2,2 %; S&P 500 schloss −2,9 % (9,9 % unter Rekord), Dow −3,1 %; VIX 27,6. Treiber: Fed-Erhöhung auf 4,00–4,25 % mit 2 weiteren 2027, CPI Nov 3,7 %, Zweifel an AI-Finanzierung, Kongress-Befragung von NVIDIA-Chef Huang wegen China-Chipexporten (Fortsetzung erwartet); NVIDIA-Insider-Form-4/144 am 10.12. Brent fällt (Iran-Risikoprämie sinkt, Yahoo 83,98 $). Bitcoin 43.100 € (~46.600 $), kein Trigger. EZB-Entscheid 17.12. 14:15 – Erhöhung auf 2,75 % erwartet (dann Zinsregel anpassen). Kein neuer Trade: Gap-down-Eröffnung nach −3 %-Tag, Short-Einstieg jetzt ohne Pullback C/R < 2:1, Long ohne Bodensignal (Goldman: Panik extrem, aber kein Wendesignal), Freitag/Wochenendrisiko; Exposure ~36 %. Scan: geprüft Birkenstock (−23 %, FY27-Ausblick schwach), Uranium Energy (−16 %, Q1-Zahlen, Uranpreis-Proxy), Tempus AI (−12 %, kein Firmengrund gefunden), Powell/INNIO/Applied Digital (AI-Strom-Infrastruktur −11 bis −12 %), Siemens Energy/Infineon/Siemens (−4 bis −4,5 %), AT&S (−5,9 %), Deutsche Bank/RBI/Erste (Banken −4 %), Copart (+4,5 %), Viking (+16 %), XPeng/NIO (+7 %), SoftBank (−7 %); aufgenommen Birkenstock (Short bei Bruch 24 $); verworfen UEC/Tempus (Grund unbelegt), AI-Infrastruktur/Siemens Energy/AT&S (Short nach Gap zu spät, Rebound ohne Signal), Banken (marktgetrieben), Copart/XPeng/NIO (keine Firmennews bzw. Abwärtstrend), Viking (bereits verworfen). Quellen: euronews.com 2026/12/11 further-sell-off-in-tech-stocks, IBTimes/tilt.now Nikkei 11.12., fool.com 2026/12/10 why-birkenstock-plunged-today, chartmill BIRK Q4, hdfcsky Brent 11.12., SEC EDGAR NVDA (Form 4/144 10.12.) und CAT (keine neue Meldung), EZB-Termin via Börsen-Zeitung/cash-online, Yahoo/onvista via marktdaten.py. Offen für nächsten Lauf: Nasdaq-Short Stop 66,00/Ziel 74,00 (bei Ziel Hälfte verkaufen); 21:43 Exposure ≤ 200 %; DAX Rückprall 25.400–25.700 als Short-Chance; Caterpillar-Trigger 520 $ (CAT schloss 530 $) zur US-Eröffnung; Birkenstock 24 $; Bitcoin 45.000/51.100 $; NVIDIA Huang-Befragung."
   }
  ],
  "watchlist": [
@@ -187,7 +202,7 @@
    "name": "DAX",
    "isin": "DE0008469008",
    "these": "Fed-Zinserhöhung eingepreist; milder Warsh-Ton → 26.000, mehr Erhöhungen signalisiert → 25.000",
-   "einstieg": "Trigger 25.700 am 10.12. gebrochen (X-DAX 25.451 um 21:43), Einstieg verpasst – kein Short nach −1,4 % ohne Pullback; neuer Short-Trigger: Rückprall an 25.700 scheitert (Stop 25.950, Ziel 25.000); Long erst über 26.000",
+   "einstieg": "Gap-down 11.12. auf 25.015 (−2,3 %); Short-Trigger: Rückprall an 25.400–25.700 scheitert (Stop 25.950, Ziel 24.500); Rebound-Long erst bei Tagesschluss > 25.400 nach Kapitulationstief (Stop 24.800, Ziel 26.000)",
    "status": "Beobachten"
   },
   {
@@ -228,6 +243,14 @@
    "isin": "US1491231015",
    "these": "−7,4 % auf 532 $ nach Nscale-Pause für West-Virginia-Campus (Finanzierung; CAT liefert 2 GW Gasgeneratoren), Abwärtstrend −50 % vom Hoch, AI-Infrastruktur-Abkühlung",
    "einstieg": "Short-KO bei Bruch 520 $ (Stop 560 $, Ziel 460 $); Produkt noch suchen (HSBC/UBS Turbo Put, Hebel ≤ 5)",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-11",
+   "name": "Birkenstock",
+   "isin": "JE00BS44BN30",
+   "these": "Q4 10.12. Beat, aber FY27-Ausblick Wachstum nur 5–6 %, EPS 2,15–2,30 € unter Konsens 2,46, USA flach, Lagerüberhang; Aktie −23 % auf 25 $, 200-Mio-Rückkauf",
+   "einstieg": "Short bei Bruch 24 $ (Stop 27 $, Ziel 20 $); Gegenbewegung-Long nur über 28 $; Produkt (Turbo Put HSBC/SG) noch suchen",
    "status": "Kandidat"
   }
  ]
