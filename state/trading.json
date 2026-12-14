@@ -73,10 +73,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 1.9,
-   "kurs": 1.04,
-   "kurszeit": "2026-12-14 15:46",
+   "kurs": 1.05,
+   "kurszeit": "2026-12-14 21:43",
    "basiswert": "Puma",
-   "basiswert_kurs": 19.75,
+   "basiswert_kurs": 19.63,
    "ko_schwelle": 30.03309,
    "stop": 0.87,
    "ziel": 1.35,
@@ -184,6 +184,15 @@
    "exposure_quote": 0.18836570458870563,
    "notiz": "Kauf Puma Turbo Short SG (Hebel 1,9) nach Bruch 20 €; Exposure 19 %",
    "benchmark": 126.995
+  },
+  {
+   "datum": "2026-12-14",
+   "zeit": "21:45",
+   "trading": 97631.16,
+   "cash": 87868.26,
+   "exposure_quote": 0.18999579642401052,
+   "notiz": "Halten Puma-Short; Kein Trade; Exposure 19 %",
+   "benchmark": 125.36
   }
  ],
  "journal": [
@@ -252,6 +261,12 @@
    "zeit": "15:48",
    "entscheidung": "Kauf",
    "text": "Lauf 15:43 Wien (US-Eröffnung, Mo). Risiko: keine Positionen vor dem Lauf, keine Warnungen. Markt: DAX 25.403 (+0,3 %), ATX +0,3 %, S&P 500 +0,6 %, Nasdaq 100 +1,1 %, Dow +0,1 %, VIX 23,2, US-10J 4,87 %, Brent 85,5 $, Gold 3.715 $, Bitcoin 43.450 € (−1,5 %). Offene Punkte: Puma-Trigger < 20,00 € erfüllt (LS 19,725/19,765 um 15:44, −13,8 %, Tageshoch 21,26, Tief 19,635 laut marktdaten.py spanne); SG-Put FH05V71 Spread 1,01 % → stattdessen SG Turbo Unlimited Short DE000FC3Y3Z9 (Hebel 1,9, KO 30,03, Geld 1,04/Brief 1,05, Spread 0,95 %). HSBC-Puts (HF3QWQ5, HF321Y7) ohne Briefkurs → nicht handelbar; UBS-Puts Spread 2–6 %. KAUF Puma Short: 9.298 Stück à 1,05 € (9.763 € = 10 % Depot), Stop 0,87 (≈ Puma 21,30), Ziel 1,35 (≈ Puma 16,50), C/R 2,1:1, Risiko bis Stop ≈ 1.674 € (1,7 %). Oracle: vor Zahlen heute nachbörslich +6,5 % auf 103,5 $ → Marken angepasst (Long > 112 $, Short < 92 $), Reaktion im 21:43-Lauf bzw. morgen; SEC ORCL keine neue 8-K. Übrige Watchlist ohne Trigger: NVIDIA 129 $ (> 128 $, kein Ausbruch), Caterpillar > 520 $, DAX 25.370–25.400 am unteren Rand der Rückprall-Zone, Bitcoin ~50.000 $ zwischen 45.000/51.100 $, Birkenstock LS 23,30/23,45 € (US-Schluss prüfen). Scan: geprüft Bristol-Myers (−8 %, Grund nicht belegt), Chevron (−5,5 %, Ölpreis/Iran-Deeskalation laut StockStory 11.12., heute Brent aber +0,8 % → unklar), Boeing (−5 %, Abwärtstrend, kein Katalysator gefunden), Bayer (+5,6 %, Glyphosat-Vergleich 9.12. + Momentum, nach Lauf kein Einstieg), BMW/VW/Porsche (+3–4 %, Autosektor ohne Einzelnachricht), secunet (+12 %, +29 % seit 2.12., Analystenziele unter Kurs → überhitzt, kein Short ohne Katalysator), Tesla (+5 %), Datadog (+9 %), Marvell (+7 %), Arista (+6 %, Aufwärtstrend nahe Hoch) – Gründe nicht belegt, Oruka (+25 %, Biotech), MTU (−4 %). Aufgenommen keine neuen Kandidaten; verworfen alle obigen (Grund der Bewegung nicht belegt bzw. Bewegung gelaufen, C/R < 2:1). Quellen: onvista Knock-out-Liste Puma Put (onvista.de/derivate/Knock-Outs/Knock-Outs-auf-Puma?idExerciseRight=1), SEC EDGAR ORCL (marktdaten.py sec), EZB-Pressebereich (ecb.europa.eu/press/pr/html/index.en.html), Fed-FOMC-Kalender (federalreserve.gov/monetarypolicy/fomccalendars.htm), EQS-Suche Puma (eqs-news.com, keine neue Meldung), WebSearch Puma/Analysten (finanzen.ch, boerse-express), BMY, Chevron/Boeing (StockStory), Bayer (aktiencheck 9.12.), secunet (aktiencheck KW 50), Oracle, Tesla/Datadog/Marvell, Bitcoin; Kurse LS/SG/Yahoo/onvista via marktdaten.py. Offen für nächsten Lauf (21:43): Puma-Short Stop 0,87/Ziel 1,35 prüfen, bei Puma < 19,00 € Stop auf Einstand (1,05) nachziehen; Oracle-Produkt (Turbo Call/Put HSBC/SG/UBS, Hebel ≤ 5) suchen, Event-Trade erst nach Zahlenreaktion; Birkenstock US-Schluss < 24 $; Caterpillar 520 $; NVIDIA 128 $; DAX 25.400–25.700; Bitcoin 45.000/51.100 $; Watchlist vom 9.12. am 16.12. verwerfen falls kein Trigger; EZB 17.12."
+  },
+  {
+   "datum": "2026-12-14",
+   "zeit": "21:45",
+   "entscheidung": "Halten",
+   "text": "Lauf 21:43 Wien (Mo, vor US-Schluss). Risiko: Puma Turbo Short SG (Puma-Short, Hebel 1,85) Geld 1,05/Brief 1,06 (SG außerbörslich 21:43:48, ORDER-TAUGLICH), Stop 0,87 und Ziel 1,35 nicht berührt, KO 30,03 weit weg (Puma 19,63; Hoch seit 15:43 19,97, Tief 19,50 laut marktdaten.py spanne). Puma-Trigger für Stop-Nachzug (< 19,00 €) nicht erreicht → Stop bleibt. Keine Warnungen. Markt: DAX 25.358 (+0,2 %), S&P 500 -0,8 %, Nasdaq 100 -0,8 %, Dow -0,8 %, VIX 24,2, US-10J 4,86 %, Brent 84,9 $, Gold 3.688 $ (-1,5 %), Bitcoin 43.350 € (-1,7 %). Tech-Abverkauf (Microsoft -2,5 %, KI-Sorgen), Nasdaq laut Presse in Korrektur. Oracle: Zahlen erst heute nach US-Schluss (22:00 Wien), ORCL 98,2 $ (Tief 97,4 seit 15:43) – Marken Long > 112 $/Short < 92 $ nicht erreicht, Event-Trade morgen nach Reaktion; SEC ORCL keine neue 8-K. Caterpillar 498 € LS (535 $ US), Trigger > 520 $ erreicht (+1 % heute), aber Markt schwach, Hebelprodukt nicht vorbereitet → morgen prüfen. Birkenstock 22,90/22,95 € (Trigger < 24 $ ~ erfüllt, kein vorbereitetes Produkt, Zeit knapp). Übrige Watchlist ohne Trigger. Scan: geprüft Take-Two (-8 %, unbestätigter Bericht GTA-VI-Online-Verschiebung Sommer 2027, Bewertungssorgen; Move gelaufen, C/R < 2:1), Microsoft (-2,5 %, OpenAI-Wachstumssorgen laut WSJ-Bericht, Short nach 21 % Rückgang überdehnt), Texas Instruments (-4 %), Netflix (-4,1 %), Bristol-Myers (-8,7 %, Grund weiter nicht belegt), Boeing (-4,8 %), Skydance (+10 %), Datadog (+7 %), Oruka/Braveheart (Biotech, Pump-Risiko), IQM Quantum (+19 %, Grund nicht belegt). Aufgenommen keine neuen Kandidaten; verworfen alle (Grund nicht belegt bzw. Bewegung gelaufen). Kein Trade, Exposure ~19 %. Quellen: SEC EDGAR ORCL (marktdaten.py sec), Fed-FOMC-Kalender (federalreserve.gov/monetarypolicy/fomccalendars.htm), WebSearch Take-Two (unusualwhales.com, 14.12.), Markt/Microsoft (CNBC, Yahoo), Oracle-Termin (investor.oracle.com); Kurse via marktdaten.py. Offen für nächsten Lauf: Oracle-Zahlenreaktion (Long > 112 $/Short < 92 $, Produkt HSBC/SG/UBS Hebel ≤ 5, halbe Größe); Puma-Short Stop 0,87/Ziel 1,35, bei Puma < 19,00 € Stop auf 1,05; Caterpillar/Birkenstock Produkt suchen; DAX 25.400–25.700; Bitcoin 45.000/51.100 $; Watchlist vom 9.12. am 16.12. verwerfen falls kein Trigger; EZB 17.12., Fed-Termin prüfen."
   }
  ],
  "watchlist": [
