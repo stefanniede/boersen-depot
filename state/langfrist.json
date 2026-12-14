@@ -1,6 +1,6 @@
 {
  "beschreibung": "Langfrist-Agent: simuliertes Aktien- und ETF-Depot (flatex AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-langfrist.md",
- "stand": "2026-12-11",
+ "stand": "2026-12-14",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -137,6 +137,54 @@
    "kurs": 70.3156,
    "fremdspesen": 0.85,
    "begruendung": "Satellit Japan ~8 %: Reformen/Buybacks, Übergewichtung Goldman/Bergos 2027, 1J +20 %, Rücksetzer (3M −2,7 %, Nikkei −3,8 % heute) als Einstieg; Meldefonds, TER 0,12 %, 7,3 Mrd €, physisch, thes.; Tradegate Geld 70,203/Brief 70,3156, 11.12.2026 20:17:39 (marktdaten.py)"
+  },
+  {
+   "datum": "2026-12-14",
+   "depot": "Aktien",
+   "typ": "Kauf",
+   "name": "Siemens",
+   "isin": "DE0007236101",
+   "handelsplatz": "Tradegate",
+   "stueck": 30.0,
+   "kurs": 258.95,
+   "fremdspesen": 0.85,
+   "begruendung": "These: Industrie-Lücke, Automatisierung/Digitalisierung, Umsatz +5,6 %, Marge 11,3 %, EK-Rendite 13,6 %, EK-Quote 40,8 %; Bruch: Auftragseingang/Marge deutlich rückläufig. Tradegate Brief 258,95, Zeitstempel 14.12.2026 20:18, order-tauglich"
+  },
+  {
+   "datum": "2026-12-14",
+   "depot": "Aktien",
+   "typ": "Kauf",
+   "name": "Arista Networks",
+   "isin": "US0404132054",
+   "handelsplatz": "Tradegate",
+   "stueck": 44.0,
+   "kurs": 178.72,
+   "fremdspesen": 0.85,
+   "begruendung": "These: KI-Netzwerke, Technologie-Lücke, Umsatz +28,6 %, Marge 39 %, EK-Rendite 28 %, erw. KGV 2027 32,6, PEG 1,26, 200-Tage-Linie +20 %; Bruch: Umsatzwachstum < 20 %. Tradegate Brief 178,72, 14.12.2026 20:18, order-tauglich"
+  },
+  {
+   "datum": "2026-12-14",
+   "depot": "Aktien",
+   "typ": "Kauf",
+   "name": "Canadian Natural Resources",
+   "isin": "CA1363851017",
+   "handelsplatz": "Tradegate",
+   "stueck": 190.0,
+   "kurs": 41.155,
+   "fremdspesen": 0.85,
+   "begruendung": "These: Energie-Lücke, KGV 10, Marge 27,9 %, EK-Rendite 24 %, Dividende 3,9 %, Trend über 200-Tage-Linie; Bruch: Ölpreis dauerhaft < 60 USD oder Dividendenkürzung. Tradegate Brief 41,155, 14.12.2026 20:18, order-tauglich"
+  },
+  {
+   "datum": "2026-12-14",
+   "depot": "ETF",
+   "typ": "Kauf",
+   "name": "iShares MSCI India UCITS ETF",
+   "isin": "IE00BZCQB185",
+   "handelsplatz": "Tradegate",
+   "stueck": 889.0,
+   "kurs": 8.936,
+   "fremdspesen": 0.85,
+   "begruendung": "Satellit Indien: 3M +17,5 %, Meldefonds, TER 0,65 %, 5,4 Mrd €, physisch, thes.; Tradegate Brief 8,936, 14.12.2026 20:18, order-tauglich"
   }
  ],
  "positionen": [
@@ -146,8 +194,8 @@
    "name": "Alphabet Inc. Class A",
    "ticker": "GOOGL",
    "handelsplatz": "Tradegate",
-   "kurs": 248.05,
-   "kursdatum": "2026-12-11",
+   "kurs": 250.2,
+   "kursdatum": "2026-12-14",
    "kategorie": "Kommunikation/Tech",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -159,8 +207,8 @@
    "name": "Eli Lilly & Co.",
    "ticker": "LLY",
    "handelsplatz": "Tradegate",
-   "kurs": 1275.6,
-   "kursdatum": "2026-12-11",
+   "kurs": 1266.9,
+   "kursdatum": "2026-12-14",
    "kategorie": "Gesundheit",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -172,8 +220,8 @@
    "name": "Erste Group Bank AG",
    "ticker": "EBS",
    "handelsplatz": "Tradegate",
-   "kurs": 105.8,
-   "kursdatum": "2026-12-11",
+   "kurs": 105.2,
+   "kursdatum": "2026-12-14",
    "kategorie": "Finanzen",
    "region": "Europa (AT/CEE)",
    "kaufdatum": "2026-12-09",
@@ -185,8 +233,8 @@
    "name": "iShares Core MSCI World UCITS ETF (Acc)",
    "ticker": "EUNL",
    "handelsplatz": "Tradegate",
-   "kurs": 126.22,
-   "kursdatum": "2026-12-11",
+   "kurs": 125.585,
+   "kursdatum": "2026-12-14",
    "kategorie": "Kern",
    "region": "MSCI World",
    "kaufdatum": "2026-12-09",
@@ -199,8 +247,8 @@
    "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
    "ticker": "IS3N",
    "handelsplatz": "Tradegate",
-   "kurs": 43.937,
-   "kursdatum": "2026-12-11",
+   "kurs": 43.424,
+   "kursdatum": "2026-12-14",
    "kategorie": "Kern",
    "region": "MSCI EM IMI",
    "kaufdatum": "2026-12-09",
@@ -213,8 +261,8 @@
    "name": "Sanofi",
    "ticker": "SAN",
    "handelsplatz": "Tradegate",
-   "kurs": 98.3,
-   "kursdatum": "2026-12-11",
+   "kurs": 98.32,
+   "kursdatum": "2026-12-14",
    "kategorie": "Gesundheit",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -226,8 +274,8 @@
    "name": "Talanx",
    "ticker": "TLX",
    "handelsplatz": "Tradegate",
-   "kurs": 136.2,
-   "kursdatum": "2026-12-11",
+   "kurs": 134.3,
+   "kursdatum": "2026-12-14",
    "kategorie": "Finanzen",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -239,8 +287,8 @@
    "name": "Verbund",
    "ticker": "VER",
    "handelsplatz": "Tradegate",
-   "kurs": 68.8,
-   "kursdatum": "2026-12-11",
+   "kurs": 68.4,
+   "kursdatum": "2026-12-14",
    "kategorie": "Versorger",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -252,8 +300,8 @@
    "name": "Xtrackers MSCI World Health Care UCITS ETF 1C",
    "ticker": "XDWH",
    "handelsplatz": "Tradegate",
-   "kurs": 61.27,
-   "kursdatum": "2026-12-11",
+   "kurs": 61.3,
+   "kursdatum": "2026-12-14",
    "kategorie": "Satellit",
    "region": "MSCI World Health Care",
    "kaufdatum": "2026-12-11",
@@ -266,13 +314,66 @@
    "name": "iShares Core MSCI Japan IMI UCITS ETF",
    "ticker": "SJPA",
    "handelsplatz": "Tradegate",
-   "kurs": 70.3989,
-   "kursdatum": "2026-12-11",
+   "kurs": 70.3577,
+   "kursdatum": "2026-12-14",
    "kategorie": "Satellit",
    "region": "MSCI Japan IMI",
    "kaufdatum": "2026-12-11",
    "zielgewicht": 0.08,
    "these": "Satellit Japan: Corporate-Governance-Reformen, Rückkäufe, Übergewichtung bei Goldman/Bergos 2027; Einstieg nach Rücksetzer."
+  },
+  {
+   "isin": "US0404132054",
+   "depot": "Aktien",
+   "name": "Arista Networks",
+   "ticker": "ANET",
+   "handelsplatz": "Tradegate",
+   "kurs": 179.96,
+   "kursdatum": "2026-12-14",
+   "kategorie": "Technologie",
+   "region": "Nordamerika",
+   "kaufdatum": "2026-12-14",
+   "these": "KI-Rechenzentrumsnetzwerke; Umsatz +28,6 %, Marge 39 %, PEG 1,26. Bruch: Umsatzwachstum < 20 %"
+  },
+  {
+   "isin": "DE0007236101",
+   "depot": "Aktien",
+   "name": "Siemens",
+   "ticker": "SIE",
+   "handelsplatz": "Tradegate",
+   "kurs": 258.95,
+   "kursdatum": "2026-12-14",
+   "kategorie": "Industrie",
+   "region": "Europa",
+   "kaufdatum": "2026-12-14",
+   "these": "Automatisierung/Digitalisierung, Marge 11,3 %, EK-Rendite 13,6 %. Bruch: Auftragseingang/Marge deutlich rückläufig"
+  },
+  {
+   "isin": "CA1363851017",
+   "depot": "Aktien",
+   "name": "Canadian Natural Resources",
+   "ticker": "CNQ",
+   "handelsplatz": "Tradegate",
+   "kurs": 41.2,
+   "kursdatum": "2026-12-14",
+   "kategorie": "Energie",
+   "region": "Nordamerika",
+   "kaufdatum": "2026-12-14",
+   "these": "Günstiger Ölproduzent, KGV 10, Div 3,9 %. Bruch: Brent dauerhaft < 60 USD oder Dividendenkürzung"
+  },
+  {
+   "isin": "IE00BZCQB185",
+   "depot": "ETF",
+   "name": "iShares MSCI India UCITS ETF",
+   "ticker": "NDIA",
+   "handelsplatz": "Tradegate",
+   "kurs": 8.936,
+   "kursdatum": "2026-12-14",
+   "kategorie": "Satellit",
+   "region": "Indien",
+   "kaufdatum": "2026-12-14",
+   "zielgewicht": 0.08,
+   "these": "Indien-Wachstum, Rotation +17,5 % 3M"
   }
  ],
  "verlauf": [
@@ -299,6 +400,14 @@
    "gesamt": 198158.77,
    "notiz": "Aufbau Lauf 2: Aktien +Sanofi, Talanx, Verbund (52 % investiert); ETF +MSCI World Health Care, MSCI Japan IMI (83 %)",
    "benchmark": 126.22
+  },
+  {
+   "datum": "2026-12-14",
+   "aktien": 98699.56,
+   "etf": 98877.03,
+   "gesamt": 197576.59,
+   "notiz": "Aufbau Lauf 3: Aktien +Siemens, Arista, CNR (76 %); ETF +MSCI India (90,7 %, Aufbau beendet)",
+   "benchmark": 125.585
   }
  ],
  "journal": [
@@ -355,6 +464,18 @@
    "depot": "ETF",
    "entscheidung": "Kauf",
    "text": "Erste Satelliten (kein Termin-Tag): Xtrackers MSCI World Health Care 129 Stk zu 61,54 (Rotation +11,1 Pkt., 3M +18 %, defensiv bei restriktiver Fed) und iShares Core MSCI Japan IMI 113 Stk zu 70,3156 (Reformen/Rückkäufe, Einstieg nach Nikkei −3,8 %) – je ~8 %, Tradegate Brief 20:17–20:20, order-tauglich; Steckbriefe OK (Meldefonds, TER 0,25 %/0,12 %, 4,2/7,3 Mrd €, physisch, thes.). Investiert 82,7 %, Kern 66,7 %, Satelliten ~16 %. S&P 500 Health Care verworfen (redundant zum MSCI World Health Care). Watchlist ergänzt: MSCI Europe, MSCI World Small Cap, VanEck Defense (alle Steckbrief OK), dazu MSCI India. Quellen: marktdaten.py etf/scan (justETF, onvista), OeKB-Link im Steckbrief, Tradegate. Offen für nächsten Lauf: EZB 17.12. Termin-Tag; danach dritter Satellit (MSCI India ~6–8 %) und ggf. Europa, Ziel ≥ 90 % investiert bis spätestens 8.1.2027."
+  },
+  {
+   "datum": "2026-12-14",
+   "depot": "Aktien",
+   "entscheidung": "Kauf",
+   "text": "Kein Termin-Tag (Fed 8./9.12. vorbei, US-CPI 10.12. vorbei, EZB 17.12. folgt). Markt: S&P 500 -0,5 %, VIX 23,4, US-10J 4,85 %, Brent 85. Aufbau Lauf 3: Siemens 30 Stk à 258,95 (Industrie-Lücke), Arista Networks 44 Stk à 178,72 (Technologie, PEG 1,26, Umsatz +28,6 %), Canadian Natural Resources 190 Stk à 41,155 (Energie, KGV 10, Div 3,9 %) – je ca. 8 %, Tradegate Brief, 20:18, order-tauglich; Steckbriefe geprüft. Nordamerika 34,6 %, Europa 41,4 %, kein Sektor über 18 %. These-Check Eli Lilly (8-K 7.12.) und Alphabet (nur Form 4): keine Bruchmeldung; keine Dividenden fällig. Scan: geprüft Siemens, Arista, CNR, Toyota, Henkel, Vienna Insurance, Micron, Valero, Royal Caribbean, STRABAG, Cloudflare; aufgenommen Henkel, Vienna Insurance; verworfen Micron/Dell/AMD (Abwärtstrend, hoch volatil), Toyota vorerst (kein KGV im Steckbrief). Quellen: federalreserve.gov, ecb.europa.eu, bls.gov, sec.gov via marktdaten.py, onvista. Offen für nächsten Lauf: EZB 17.12. Termin-Tag; danach Käufe Konsum/Asien (Toyota, Henkel, Nestlé) bis ≥ 90 % investiert (jetzt 76 %), spätestens 8.1.2027."
+  },
+  {
+   "datum": "2026-12-14",
+   "depot": "ETF",
+   "entscheidung": "Kauf",
+   "text": "Kein Termin-Tag. Dritter Satellit: iShares MSCI India 889 Stk à 8,936 (3M +17,5 %, Meldefonds, TER 0,65 %, 5,4 Mrd €, physisch, thes.), Tradegate Brief 20:18, order-tauglich. Investiert 90,7 %, Kern 66,6 %, Satelliten 24,1 % – Aufbauphase mit ≥ 90 % beendet; weitere Orders nur bei Bedarf (Ziel ≤ 6/Monat). Watchlist ETF: MSCI Europe, World Small Cap, VanEck Defense. Quelle: marktdaten.py etf (justETF, OeKB-Gegenprobe-Link). Offen für nächsten Lauf: EZB 17.12. Termin-Tag; Quartalsprüfung 4.1.2027; Satellitengewichte beobachten."
   }
  ],
  "watchlist": [
@@ -365,7 +486,7 @@
    "isin": "US5949181045",
    "these": "Azure +48 %, Auftragsbestand ~677 Mrd. $, ~19 % unter Rekord, Forward-KGV ~22, 44 von 48 Analysten Kaufen.",
    "einstieg": "Kauf in einem der nächsten Läufe, wenn Reaktion auf Fed-Entscheid (9.12.) und US-CPI (10.12.) verdaut ist; Kurs ≤ 450 € auf Tradegate.",
-   "status": "Kandidat (Aufbau Lauf 2)"
+   "status": "Kandidat"
   },
   {
    "datum": "2026-12-09",
@@ -428,7 +549,7 @@
    "isin": "US0404132054",
    "these": "Technologie/USA: Umsatz +29 %, Nettomarge 39 %, EK-Quote 64 %, KGV 2027e 33, PEG 1,3, Aufwärtstrend; KI-Netzwerke ohne Finanzierungsrisiko der Rechenzentrumsbauer.",
    "einstieg": "Erst nach Beruhigung des KI-Ausverkaufs (Nasdaq stabil 3 Tage) und Kurs ≤ 180 €; Nordamerika-Anteil beachten.",
-   "status": "Kandidat"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-10",
@@ -446,7 +567,7 @@
    "isin": "DE0007236101",
    "these": "Industrie/Europa: Umsatz +5,6 %, Nettomarge 11,3 %, EK-Rendite 13,6 %, knapp über 200-T-Linie; Automatisierung, Elektrifizierung.",
    "einstieg": "Industrie fehlt; Kauf bei Rückkehr in Aufwärtstrend (> 275 €) oder Kurs ≤ 250 €; Steckbrief-KGV vor Kauf nachrecherchieren (onvista ohne Schätzung).",
-   "status": "Kandidat"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-10",
@@ -482,7 +603,7 @@
    "isin": "IE00BZCQB185",
    "these": "Satellit Indien: Meldefonds, TER 0,65 %, 5,4 Mrd €, physisch, thes.; 3M +16,4 % (+15 Pkt. vs. MSCI World), Rotation-Punkte +8,3.",
    "einstieg": "Satellit ~6–8 % nach Termin-Tagen; Überschneidung mit EM IMI (Indien ~20 %) beachten.",
-   "status": "Kandidat"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-10",
@@ -509,7 +630,7 @@
    "isin": "CA1363851017",
    "these": "Energie/Nordamerika: KGV 26e 10,9, Nettomarge 28 %, EK-Rendite 24 %, Div 3,7 %, lange Reservenlaufzeit; über 200-T-Linie. Risiko: Brent fällt (heute −5,5 % auf 83 $).",
    "einstieg": "Nur wenn Nordamerika < 55 % des investierten Teils; Kurs ≤ 45 € und Brent stabil > 75 $.",
-   "status": "Kandidat"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-11",
@@ -564,6 +685,24 @@
    "these": "Satellit Verteidigung: Meldefonds, TER 0,55 %, 6,0 Mrd €, physisch, thes.; Rotation +2,6, 1M +9 %, NATO-Budgets.",
    "einstieg": "Rücksetzer ≥ 5 % vom 1M-Hoch; max. 5 %.",
    "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-14",
+   "depot": "Aktien",
+   "name": "Henkel Vz.",
+   "isin": "DE0006048432",
+   "these": "Konsum Basis (Lücke): KGV 16,9, Div 2,4 %, Aufwärtstrend 6M +25 %",
+   "einstieg": "Rücksetzer Richtung 200-Tage-Linie, Steckbrief vor Kauf",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-14",
+   "depot": "Aktien",
+   "name": "Vienna Insurance Group",
+   "isin": "AT0000908504",
+   "these": "KGV 10,3, Div 2,5 %, Aufwärtstrend 6M +25 % (Finanzen schon 17,6 % – nachrangig)",
+   "einstieg": "Nur bei Finanzen-Anteil < 20 %",
+   "status": "Beobachten"
   }
  ]
 }
