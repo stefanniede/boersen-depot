@@ -53,9 +53,38 @@
    "stueck": 148.0,
    "kurs": 63.7,
    "begruendung": "Stop-Loss 66,00 unterschritten (Nasdaq 100 dreht +1,3 % auf 26.320); Verkauf zum Geld; HSBC außerbörslich Geld 63,70/Brief 63,72, 2026-12-11 21:44:15, ORDER-TAUGLICH"
+  },
+  {
+   "datum": "2026-12-14",
+   "zeit": "15:48",
+   "typ": "Kauf",
+   "name": "Puma Turbo Short SG KO 30,03",
+   "isin": "DE000FC3Y3Z9",
+   "produkt": "Knock-out Short Puma",
+   "stueck": 9298.0,
+   "kurs": 1.05,
+   "begruendung": "Watchlist-Trigger Puma < 20,00 € erfüllt (LS 19,725/19,765 15:44); Short-Fortsetzung nach Gewinnwarnung 11.12. (Lizenznehmer-Ausfall USA, Verlust 2026 > 80–130 Mio. €), Tageshoch 21,26, Tief 19,635; SG Turbo Unlimited Short, Hebel 1,9, KO 30,03, außerbörslich (Emittent) Geld 1,04/Brief 1,05, 2026-12-14 15:46:07, Spread 0,95 %; Stop Puma 21,30 (Produkt 0,87), Ziel Puma 16,50 (Produkt 1,35), C/R 2,1:1"
   }
  ],
- "positionen": [],
+ "positionen": [
+  {
+   "isin": "DE000FC3Y3Z9",
+   "name": "Puma Turbo Short SG KO 30,03",
+   "typ": "Knock-out",
+   "richtung": "Short",
+   "hebel": 1.9,
+   "kurs": 1.04,
+   "kurszeit": "2026-12-14 15:46",
+   "basiswert": "Puma",
+   "basiswert_kurs": 19.75,
+   "ko_schwelle": 30.03309,
+   "stop": 0.87,
+   "ziel": 1.35,
+   "emittent": "Société Générale",
+   "kaufdatum": "2026-12-14",
+   "these": "Short Puma nach Gewinnwarnung 11.12. und Bruch 20 €: Anschlussverkäufe Richtung 16,50 € (DB-Ziel 16 €). Exit: Stop 0,87 (≈ Puma 21,30 über Tageshoch 14.12.), Ziel 1,35 (≈ Puma 16,50) → Hälfte verkaufen, Rest Stop nachziehen; vor Board-Update 15.1. neu bewerten"
+  }
+ ],
  "verlauf": [
   {
    "datum": "2026-12-09",
@@ -146,6 +175,15 @@
    "exposure_quote": 0.0,
    "notiz": "Kein Trade, 100 % Cash; GameStop-Trigger ohne handelbares Produkt, Puma/Oracle neu auf Watchlist",
    "benchmark": 126.6375
+  },
+  {
+   "datum": "2026-12-14",
+   "zeit": "15:48",
+   "trading": 97538.18,
+   "cash": 87868.26,
+   "exposure_quote": 0.18836570458870563,
+   "notiz": "Kauf Puma Turbo Short SG (Hebel 1,9) nach Bruch 20 €; Exposure 19 %",
+   "benchmark": 126.995
   }
  ],
  "journal": [
@@ -208,6 +246,12 @@
    "zeit": "09:47",
    "entscheidung": "Kein Trade",
    "text": "Lauf 9:43 Wien (Europa-Eröffnung, Mo). Depot 100 % Cash, keine Positionen → keine Stops/Knock-outs zu prüfen, Warnungen keine. Markt: DAX 25.331 (+0,1 %), Euro Stoxx 50 +0,1 %, ATX +0,3 %, S&P-Future +0,6 %, Nasdaq-Future +0,5 %, Nikkei +1,9 %, VIX 22,9, Brent 83,7 $, Gold 3.712 $, Bitcoin 43.600 € (−1,2 %), Ethereum 1.368 €. Termine: Oracle-Zahlen heute nachbörslich, EZB 17.12. Offene Punkte: GameStop-Trigger erfüllt (Schluss Fr 20,80 $ < 21 $, −17,6 %), aber onvista listet Puts/Turbo Shorts nur von Goldman, J.P. Morgan, L&S, Tradegate, Morgan Stanley – kein bei TR handelbarer Emittent → nicht handelbar, Watchlist GameStop → Verworfen. DAX 25.346 unter Rückprall-Zone 25.400–25.700 (kein Trigger); Bitcoin ~47.000 $ zwischen 45.000/51.100 $; NVIDIA Fr-Schluss 127,53 $ < 128 $; Caterpillar über 520 $; Birkenstock LS 23,60/23,75 € – US-Schluss < 24 $ erst heute Abend prüfbar. Scan: geprüft Puma (−11,9 %, Gewinnwarnung 11.12.: Lizenznehmer United Legwear zahlt nicht, 30 Mio. € Impairment, Verlust 2026 über 80–130 Mio. €), MTU (−3,1 %, kein neuer Katalysator, JPM-Abstufung 2.12. bereits verarbeitet), Continental/BMW/VW (+1,7 bis +2,7 %, Autowerte ohne Einzelnachricht), secunet (+4,3 %), pbb (+3,2 %), Douglas (−4,4 %, weiter über Short-Marke 5,74 €), Shopify (+10,3 %, Grund nicht belegt), United/Alaska/Frontier (Ölpreis-Rally gelaufen), IREN/Cipher (Abwärtstrend, −80 % vom Hoch, Short zu spät), Oracle (Zahlen heute), Treeline (+17 %, Biotech ohne belegten Grund). Aufgenommen Puma (Short bei Bruch < 20,00 €, Produkt SG DE000FH05V71 Spread 1,05 % noch zu weit) und Oracle (Event-Trade nach Zahlenreaktion); verworfen MTU/Autos/secunet/pbb (kein Katalysator, C/R < 2:1), Shopify (Grund unbelegt, nach +10 % hinterherlaufen), Airlines/Miner (Bewegung gelaufen), Treeline (Pump-Gefahr). Kein Trade: kein Watchlist-Trigger mit handelbarem Produkt; Puma-Short nach −12 % Gap nur bei Anschlussverkäufen unter 20 € und Spread ≤ 1 %. Quellen: SEC EDGAR GME 8-K 10.12. (sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm), SEC EDGAR ORCL Meldungsliste (marktdaten.py sec, keine neue 8-K), Puma-Newsroom (about.puma.com, keine Seite mit Meldung abrufbar) + Global Banking & Finance/iux24 zur Gewinnwarnung, onvista Knock-out-Listen GameStop und Puma (onvista.de/derivate/Knock-Outs/Knock-Outs-auf-Puma), EZB-Pressebereich (ecb.europa.eu/press/pr/html/index.en.html), BLS CPI-Plan (bls.gov), Fed-Pressemitteilungen (federalreserve.gov), WebSearch Oracle-Vorschau (Earnings Whispers, FMP, Morningstar), MTU (aktiencheck, Börsen-Zeitung), Shopify, Bitcoin; Kurse Yahoo/onvista/LS/SG via marktdaten.py. Offen für nächsten Lauf (15:43): Puma < 20,00 € und Spread SG-Put ≤ 1 % → Short; Oracle-Produkt (Turbo Call/Put HSBC/SG/UBS, Hebel ≤ 5) vorab suchen, Event-Trade nur halbe Größe; Birkenstock US-Kurs < 24 $; Caterpillar 520 $; NVIDIA 128 $; DAX 25.400–25.700; Bitcoin 45.000/51.100 $; Watchlist vom 9.12. (Bitcoin, NVIDIA, Douglas, DAX, Tesla) am 16.12. verwerfen falls kein Trigger; EZB 17.12."
+  },
+  {
+   "datum": "2026-12-14",
+   "zeit": "15:48",
+   "entscheidung": "Kauf",
+   "text": "Lauf 15:43 Wien (US-Eröffnung, Mo). Risiko: keine Positionen vor dem Lauf, keine Warnungen. Markt: DAX 25.403 (+0,3 %), ATX +0,3 %, S&P 500 +0,6 %, Nasdaq 100 +1,1 %, Dow +0,1 %, VIX 23,2, US-10J 4,87 %, Brent 85,5 $, Gold 3.715 $, Bitcoin 43.450 € (−1,5 %). Offene Punkte: Puma-Trigger < 20,00 € erfüllt (LS 19,725/19,765 um 15:44, −13,8 %, Tageshoch 21,26, Tief 19,635 laut marktdaten.py spanne); SG-Put FH05V71 Spread 1,01 % → stattdessen SG Turbo Unlimited Short DE000FC3Y3Z9 (Hebel 1,9, KO 30,03, Geld 1,04/Brief 1,05, Spread 0,95 %). HSBC-Puts (HF3QWQ5, HF321Y7) ohne Briefkurs → nicht handelbar; UBS-Puts Spread 2–6 %. KAUF Puma Short: 9.298 Stück à 1,05 € (9.763 € = 10 % Depot), Stop 0,87 (≈ Puma 21,30), Ziel 1,35 (≈ Puma 16,50), C/R 2,1:1, Risiko bis Stop ≈ 1.674 € (1,7 %). Oracle: vor Zahlen heute nachbörslich +6,5 % auf 103,5 $ → Marken angepasst (Long > 112 $, Short < 92 $), Reaktion im 21:43-Lauf bzw. morgen; SEC ORCL keine neue 8-K. Übrige Watchlist ohne Trigger: NVIDIA 129 $ (> 128 $, kein Ausbruch), Caterpillar > 520 $, DAX 25.370–25.400 am unteren Rand der Rückprall-Zone, Bitcoin ~50.000 $ zwischen 45.000/51.100 $, Birkenstock LS 23,30/23,45 € (US-Schluss prüfen). Scan: geprüft Bristol-Myers (−8 %, Grund nicht belegt), Chevron (−5,5 %, Ölpreis/Iran-Deeskalation laut StockStory 11.12., heute Brent aber +0,8 % → unklar), Boeing (−5 %, Abwärtstrend, kein Katalysator gefunden), Bayer (+5,6 %, Glyphosat-Vergleich 9.12. + Momentum, nach Lauf kein Einstieg), BMW/VW/Porsche (+3–4 %, Autosektor ohne Einzelnachricht), secunet (+12 %, +29 % seit 2.12., Analystenziele unter Kurs → überhitzt, kein Short ohne Katalysator), Tesla (+5 %), Datadog (+9 %), Marvell (+7 %), Arista (+6 %, Aufwärtstrend nahe Hoch) – Gründe nicht belegt, Oruka (+25 %, Biotech), MTU (−4 %). Aufgenommen keine neuen Kandidaten; verworfen alle obigen (Grund der Bewegung nicht belegt bzw. Bewegung gelaufen, C/R < 2:1). Quellen: onvista Knock-out-Liste Puma Put (onvista.de/derivate/Knock-Outs/Knock-Outs-auf-Puma?idExerciseRight=1), SEC EDGAR ORCL (marktdaten.py sec), EZB-Pressebereich (ecb.europa.eu/press/pr/html/index.en.html), Fed-FOMC-Kalender (federalreserve.gov/monetarypolicy/fomccalendars.htm), EQS-Suche Puma (eqs-news.com, keine neue Meldung), WebSearch Puma/Analysten (finanzen.ch, boerse-express), BMY, Chevron/Boeing (StockStory), Bayer (aktiencheck 9.12.), secunet (aktiencheck KW 50), Oracle, Tesla/Datadog/Marvell, Bitcoin; Kurse LS/SG/Yahoo/onvista via marktdaten.py. Offen für nächsten Lauf (21:43): Puma-Short Stop 0,87/Ziel 1,35 prüfen, bei Puma < 19,00 € Stop auf Einstand (1,05) nachziehen; Oracle-Produkt (Turbo Call/Put HSBC/SG/UBS, Hebel ≤ 5) suchen, Event-Trade erst nach Zahlenreaktion; Birkenstock US-Schluss < 24 $; Caterpillar 520 $; NVIDIA 128 $; DAX 25.400–25.700; Bitcoin 45.000/51.100 $; Watchlist vom 9.12. am 16.12. verwerfen falls kein Trigger; EZB 17.12."
   }
  ],
  "watchlist": [
@@ -304,15 +348,15 @@
    "name": "Puma",
    "isin": "DE0006969603",
    "these": "Gewinnwarnung 11.12.: US/Kanada-Lizenznehmer United Legwear zahlt nicht, 30 Mio. € Wertminderung, operativer Verlust 2026 größer als 80–130 Mio. €, Störung bis 2027; Aktie 14.12. −12 % auf 20,2 € (Hoch 21,26/Tief 20,19); Board 15.1. zu Lizenzen/Ausblick 2027",
-   "einstieg": "Short bei Bruch < 20,00 € (Stop 21,60 €, Ziel 16,50 € → C/R 2,1:1); Produkt SG Turbo Put DE000FH05V71 (KO 25,61, Hebel 2,3) nur wenn Spread ≤ 1 % (9:47: 0,94/0,95 = 1,05 % → zu weit); Alternative UBS-Puts Spread 2–5 % ungeeignet",
-   "status": "Kandidat"
+   "einstieg": "Trigger < 20,00 € am 14.12. 15:44 erfüllt → Short über SG DE000FC3Y3Z9 (Hebel 1,9, KO 30,03, Spread 0,95 %); Stop Puma 21,30, Ziel 16,50",
+   "status": "Eröffnet"
   },
   {
    "datum": "2026-12-14",
    "name": "Oracle",
    "isin": "US68389X1054",
    "these": "Q2-FY27-Zahlen Mo 14.12. nachbörslich (≈22:05 Wien): Konsens EPS ~1,88 $, Umsatz ~21,3 Mrd $; Fokus Capex > operativer Cashflow, Finanzierung; Aktie −60 % vom Hoch, 97,18 $ (LS 92,42/92,56 €)",
-   "einstieg": "Reaktion abwarten (vor Termin nur halbe Größe): Long bei Gap-up > 105 $ und Halten über Eröffnungsspanne (Stop 96 $, Ziel 120 $); Short bei Gap-down < 88 $ (Stop 97 $, Ziel 72 $); Turbo Call/Put HSBC/SG/UBS, Hebel ≤ 5, im 21:43-Lauf vorab suchen",
+   "einstieg": "Vor Zahlen +6,5 % auf 103,5 $ (14.12. 15:45) – Erwartung eingepreist; Reaktion abwarten: Long bei Gap-up > 112 $ und Halten über Eröffnungsspanne (Stop 100 $, Ziel 125 $); Short bei Gap-down < 92 $ (Stop 101 $, Ziel 78 $); Turbo Call/Put HSBC/SG/UBS, Hebel ≤ 5, im 21:43-Lauf suchen",
    "status": "Kandidat"
   }
  ]
