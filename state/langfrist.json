@@ -1,6 +1,6 @@
 {
  "beschreibung": "Langfrist-Agent: simuliertes Aktien- und ETF-Depot (flatex AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-langfrist.md",
- "stand": "2026-12-14",
+ "stand": "2026-12-15",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -185,6 +185,30 @@
    "kurs": 8.936,
    "fremdspesen": 0.85,
    "begruendung": "Satellit Indien: 3M +17,5 %, Meldefonds, TER 0,65 %, 5,4 Mrd €, physisch, thes.; Tradegate Brief 8,936, 14.12.2026 20:18, order-tauglich"
+  },
+  {
+   "datum": "2026-12-15",
+   "depot": "Aktien",
+   "typ": "Kauf",
+   "name": "Henkel Vz.",
+   "isin": "DE0006048432",
+   "handelsplatz": "Tradegate",
+   "stueck": 89.0,
+   "kurs": 87.48,
+   "fremdspesen": 0.85,
+   "begruendung": "Aufbau Lauf 4, Lücke Konsum: KGV 2026e 16,9/2027e 15,3, EPS +10 % 2027e, Nettomarge 10 %, EK-Quote 61,5 %, 17,9 % über 200-T-Linie, Q3 organisch +6,5 % (Klebstoffe). Tradegate Geld 87,34/Brief 87,48, 2026-12-15 20:18:19 (marktdaten.py, order-tauglich)"
+  },
+  {
+   "datum": "2026-12-15",
+   "depot": "Aktien",
+   "typ": "Kauf",
+   "name": "Nestlé",
+   "isin": "CH0038863350",
+   "handelsplatz": "Tradegate",
+   "stueck": 84.0,
+   "kurs": 93.58,
+   "fremdspesen": 0.85,
+   "begruendung": "Aufbau Lauf 4, Lücke Konsum Basis (defensiv bei restriktiver Fed): KGV 2026e 22,8/2027e 20,1, EPS +13 % 2027e, EK-Rendite 28 %, Div 3,6 %, über 200-T-Linie. Tradegate Geld 93,45/Brief 93,58, 2026-12-15 20:20:19 (marktdaten.py, order-tauglich)"
   }
  ],
  "positionen": [
@@ -194,8 +218,8 @@
    "name": "Alphabet Inc. Class A",
    "ticker": "GOOGL",
    "handelsplatz": "Tradegate",
-   "kurs": 250.2,
-   "kursdatum": "2026-12-14",
+   "kurs": 245.2,
+   "kursdatum": "2026-12-15",
    "kategorie": "Kommunikation/Tech",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -207,8 +231,8 @@
    "name": "Eli Lilly & Co.",
    "ticker": "LLY",
    "handelsplatz": "Tradegate",
-   "kurs": 1266.9,
-   "kursdatum": "2026-12-14",
+   "kurs": 1250.0,
+   "kursdatum": "2026-12-15",
    "kategorie": "Gesundheit",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -220,8 +244,8 @@
    "name": "Erste Group Bank AG",
    "ticker": "EBS",
    "handelsplatz": "Tradegate",
-   "kurs": 105.2,
-   "kursdatum": "2026-12-14",
+   "kurs": 101.8,
+   "kursdatum": "2026-12-15",
    "kategorie": "Finanzen",
    "region": "Europa (AT/CEE)",
    "kaufdatum": "2026-12-09",
@@ -233,8 +257,8 @@
    "name": "iShares Core MSCI World UCITS ETF (Acc)",
    "ticker": "EUNL",
    "handelsplatz": "Tradegate",
-   "kurs": 125.585,
-   "kursdatum": "2026-12-14",
+   "kurs": 124.045,
+   "kursdatum": "2026-12-15",
    "kategorie": "Kern",
    "region": "MSCI World",
    "kaufdatum": "2026-12-09",
@@ -247,8 +271,8 @@
    "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
    "ticker": "IS3N",
    "handelsplatz": "Tradegate",
-   "kurs": 43.424,
-   "kursdatum": "2026-12-14",
+   "kurs": 42.955,
+   "kursdatum": "2026-12-15",
    "kategorie": "Kern",
    "region": "MSCI EM IMI",
    "kaufdatum": "2026-12-09",
@@ -261,8 +285,8 @@
    "name": "Sanofi",
    "ticker": "SAN",
    "handelsplatz": "Tradegate",
-   "kurs": 98.32,
-   "kursdatum": "2026-12-14",
+   "kurs": 98.39,
+   "kursdatum": "2026-12-15",
    "kategorie": "Gesundheit",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -274,8 +298,8 @@
    "name": "Talanx",
    "ticker": "TLX",
    "handelsplatz": "Tradegate",
-   "kurs": 134.3,
-   "kursdatum": "2026-12-14",
+   "kurs": 133.2,
+   "kursdatum": "2026-12-15",
    "kategorie": "Finanzen",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -287,8 +311,8 @@
    "name": "Verbund",
    "ticker": "VER",
    "handelsplatz": "Tradegate",
-   "kurs": 68.4,
-   "kursdatum": "2026-12-14",
+   "kurs": 68.25,
+   "kursdatum": "2026-12-15",
    "kategorie": "Versorger",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -300,8 +324,8 @@
    "name": "Xtrackers MSCI World Health Care UCITS ETF 1C",
    "ticker": "XDWH",
    "handelsplatz": "Tradegate",
-   "kurs": 61.3,
-   "kursdatum": "2026-12-14",
+   "kurs": 60.16,
+   "kursdatum": "2026-12-15",
    "kategorie": "Satellit",
    "region": "MSCI World Health Care",
    "kaufdatum": "2026-12-11",
@@ -314,8 +338,8 @@
    "name": "iShares Core MSCI Japan IMI UCITS ETF",
    "ticker": "SJPA",
    "handelsplatz": "Tradegate",
-   "kurs": 70.3577,
-   "kursdatum": "2026-12-14",
+   "kurs": 69.3082,
+   "kursdatum": "2026-12-15",
    "kategorie": "Satellit",
    "region": "MSCI Japan IMI",
    "kaufdatum": "2026-12-11",
@@ -328,8 +352,8 @@
    "name": "Arista Networks",
    "ticker": "ANET",
    "handelsplatz": "Tradegate",
-   "kurs": 179.96,
-   "kursdatum": "2026-12-14",
+   "kurs": 178.18,
+   "kursdatum": "2026-12-15",
    "kategorie": "Technologie",
    "region": "Nordamerika",
    "kaufdatum": "2026-12-14",
@@ -341,8 +365,8 @@
    "name": "Siemens",
    "ticker": "SIE",
    "handelsplatz": "Tradegate",
-   "kurs": 258.95,
-   "kursdatum": "2026-12-14",
+   "kurs": 251.35,
+   "kursdatum": "2026-12-15",
    "kategorie": "Industrie",
    "region": "Europa",
    "kaufdatum": "2026-12-14",
@@ -354,8 +378,8 @@
    "name": "Canadian Natural Resources",
    "ticker": "CNQ",
    "handelsplatz": "Tradegate",
-   "kurs": 41.2,
-   "kursdatum": "2026-12-14",
+   "kurs": 39.735,
+   "kursdatum": "2026-12-15",
    "kategorie": "Energie",
    "region": "Nordamerika",
    "kaufdatum": "2026-12-14",
@@ -367,13 +391,39 @@
    "name": "iShares MSCI India UCITS ETF",
    "ticker": "NDIA",
    "handelsplatz": "Tradegate",
-   "kurs": 8.936,
-   "kursdatum": "2026-12-14",
+   "kurs": 8.92,
+   "kursdatum": "2026-12-15",
    "kategorie": "Satellit",
    "region": "Indien",
    "kaufdatum": "2026-12-14",
    "zielgewicht": 0.08,
    "these": "Indien-Wachstum, Rotation +17,5 % 3M"
+  },
+  {
+   "isin": "DE0006048432",
+   "depot": "Aktien",
+   "name": "Henkel Vz.",
+   "ticker": "HEN3",
+   "handelsplatz": "Tradegate",
+   "kurs": 87.3,
+   "kursdatum": "2026-12-15",
+   "kategorie": "Konsum zyklisch",
+   "region": "Europa",
+   "kaufdatum": "2026-12-15",
+   "these": "Konsumgüter/Klebstoffe mit Margenerholung: KGV 2027e 15,3, EPS 5,20→5,74 (+10 %), Nettomarge 10 %, EK-Quote 61,5 %, Div 2,4 %, Aufwärtstrend. Bruch: organisches Wachstum im Gesamtjahr 2026 < 2 % oder Ausblick 2027 mit sinkendem EPS."
+  },
+  {
+   "isin": "CH0038863350",
+   "depot": "Aktien",
+   "name": "Nestlé",
+   "ticker": "NESN",
+   "handelsplatz": "Tradegate",
+   "kurs": 93.4,
+   "kursdatum": "2026-12-15",
+   "kategorie": "Konsum Basis",
+   "region": "Europa",
+   "kaufdatum": "2026-12-15",
+   "these": "Defensiver Nahrungsmittel-Marktführer im Turnaround: KGV 2027e 20,1, EPS 4,13→4,66 (+13 %), Nettomarge 10,3 %, EK-Rendite 28 %, Div 3,6 %, über 200-T-Linie. Bruch: organisches Wachstum < 1 % in zwei Quartalen in Folge oder Senkung des Margenziels."
   }
  ],
  "verlauf": [
@@ -408,6 +458,14 @@
    "gesamt": 197576.59,
    "notiz": "Aufbau Lauf 3: Aktien +Siemens, Arista, CNR (76 %); ETF +MSCI India (90,7 %, Aufbau beendet)",
    "benchmark": 125.585
+  },
+  {
+   "datum": "2026-12-15",
+   "aktien": 97369.1,
+   "etf": 97806.92,
+   "gesamt": 195176.02,
+   "notiz": "Aufbau Lauf 4: Aktien +Henkel, Nestlé (91,7 %, Aufbau beendet); ETF halten",
+   "benchmark": 124.045
   }
  ],
  "journal": [
@@ -476,6 +534,18 @@
    "depot": "ETF",
    "entscheidung": "Kauf",
    "text": "Kein Termin-Tag. Dritter Satellit: iShares MSCI India 889 Stk à 8,936 (3M +17,5 %, Meldefonds, TER 0,65 %, 5,4 Mrd €, physisch, thes.), Tradegate Brief 20:18, order-tauglich. Investiert 90,7 %, Kern 66,6 %, Satelliten 24,1 % – Aufbauphase mit ≥ 90 % beendet; weitere Orders nur bei Bedarf (Ziel ≤ 6/Monat). Watchlist ETF: MSCI Europe, World Small Cap, VanEck Defense. Quelle: marktdaten.py etf (justETF, OeKB-Gegenprobe-Link). Offen für nächsten Lauf: EZB 17.12. Termin-Tag; Quartalsprüfung 4.1.2027; Satellitengewichte beobachten."
+  },
+  {
+   "datum": "2026-12-15",
+   "depot": "Aktien",
+   "entscheidung": "Kauf",
+   "text": "Kein Termin-Tag (FOMC 8./9.12. vorbei laut federalreserve.gov/monetarypolicy/fomccalendars.htm, CPI 10.12. vorbei, EZB 17.12. folgt). Markt schwach: DAX −0,9 %, ATX −1,5 %, Dow −1,1 %, S&P 500 −0,5 %, VIX 25, US-10J 4,83 %, Brent 82, Gold +1,2 %. Aufbau Lauf 4 zur Schließung der Konsum-Lücken: Henkel 89 Stk à 87,48 (KGV 2027e 15,3, Q3 organisch +6,5 %, EK-Quote 61,5 %) und Nestlé 84 Stk à 93,58 (KGV 2027e 20,1, EPS +13 %, Div 3,6 %) – je ~8 %, Tradegate Brief 20:18/20:20, order-tauglich; Steckbriefe und Lücken geprüft (Europa 57,4 %, kein Sektor über 17,4 %). Investiert 91,7 %, Cash 8,3 % → Aufbauphase Aktien beendet, ab jetzt ≤ 6 Orders/Monat. Kein dritter Kauf (Cash-Reserve 3–10 % halten; Asien-Kandidaten ohne KGV-Schätzung). Bewertung: Erste Group 101,50 Geld (−6,7 % seit Kauf, Banken schwach), Siemens 250,40 (−3,3 %), Alphabet 245,10 (−5,8 %); kein Review-Kurs berührt. These-Check: keine Quartalszahlen; SEC nur Form 4/144 (Alphabet, Arista), Lilly 8-K 7.12. bekannt, CNR zuletzt 6-K 16.11. → alle Thesen halten. Dividenden: keine Zahltage; CNR-Quartalsdividende (Ex-Tag vor Kauf am 14.12.) steht uns nicht zu. Scan: geprüft Henkel, Nestlé, Heidelberg Materials, Vonovia, Prosus, IONOS, Toyota, Sony, Hitachi, Dollar General, Hasbro, CTS Eventim; gekauft Henkel, Nestlé; aufgenommen Heidelberg Materials, IONOS (Kandidat), Vonovia, Sony (Beobachten); verworfen Prosus (Abwärtstrend, kein KGV), Hitachi/Dollar General (kein KGV im Steckbrief), Hasbro (EK-Quote 9,7 %, ohne Schätzung – bleibt Kandidat). Quellen: federalreserve.gov, sec.gov (marktdaten.py sec), onvista-Steckbriefe, aktiencheck.de (Henkel Q3), Tradegate. Offen für nächsten Lauf: EZB 17.12. Termin-Tag; Asien-Lücke (Toyota/Sony mit KGV aus IR-Primärquelle), Grundstoffe (Heidelberg über 200-T-Linie); Erste Group beobachten (Review 81,60)."
+  },
+  {
+   "datum": "2026-12-15",
+   "depot": "ETF",
+   "entscheidung": "Halten",
+   "text": "Kein Termin-Tag, Aufbauphase beendet (90,6 % investiert) → keine Order. Gewichte im Ziel: MSCI World 54,6/55 %, EM IMI 12,0/12 %, Gesundheit 7,9/8 %, Japan 8,0/8 %, Indien 8,1/8 %; keine Abweichung > 5 Pkt. Rotation: Biotech, Gesundheit und Indien führen weiter (eigene Satelliten), Verteidigung +4,2 Pkt., Halbleiter/IT/Clean Energy schwach. Markt: VIX 25, MSCI World 123,93 Geld (−1,3 % seit gestern). Watchlist-ETFs (MSCI Europe, World Small Cap, VanEck Defense) unverändert Kandidaten, Steckbriefe OK. Keine Ausschüttungen (alle thesaurierend). Quellen: marktdaten.py depot/scan (Tradegate, onvista), federalreserve.gov. Offen für nächsten Lauf: EZB 17.12. Termin-Tag; Quartalsprüfung 4.1.2027; ggf. 4. Satellit (Verteidigung oder Europa) bei Satelliten < 25 %."
   }
  ],
  "watchlist": [
@@ -576,7 +646,7 @@
    "isin": "CH0038863350",
    "these": "Konsum Basis/Schweiz: KGV 2027e 20,2, EPS 2027e +13 %, EK-Rendite 28 %, Div. 3,6 %, über 200-T-Linie; Defensive in Zinserhöhungsphase. PEG 2,5 grenzwertig.",
    "einstieg": "Erst bei Bestätigung Turnaround (organisches Wachstum > 3 %) oder Kurs ≤ 88 €.",
-   "status": "Beobachten"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-10",
@@ -693,7 +763,7 @@
    "isin": "DE0006048432",
    "these": "Konsum Basis (Lücke): KGV 16,9, Div 2,4 %, Aufwärtstrend 6M +25 %",
    "einstieg": "Rücksetzer Richtung 200-Tage-Linie, Steckbrief vor Kauf",
-   "status": "Kandidat"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-14",
@@ -702,6 +772,42 @@
    "isin": "AT0000908504",
    "these": "KGV 10,3, Div 2,5 %, Aufwärtstrend 6M +25 % (Finanzen schon 17,6 % – nachrangig)",
    "einstieg": "Nur bei Finanzen-Anteil < 20 %",
+   "status": "Beobachten"
+  },
+  {
+   "datum": "2026-12-15",
+   "depot": "Aktien",
+   "name": "Heidelberg Materials",
+   "isin": "DE0006047004",
+   "these": "Baustoffe (Lücke Grundstoffe/Bau): KGV 2026e 14,7/2027e 13,1, EPS +13 %/J, PEG 1,13, EK-Quote 49 %; 3M +20 % nach −54 % in 1J",
+   "einstieg": "Kurs nachhaltig über der 200-Tage-Linie (aktuell −1,2 %)",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-15",
+   "depot": "Aktien",
+   "name": "IONOS",
+   "isin": "DE000A3E00M1",
+   "these": "Web-Hosting/Cloud Europa: KGV 2027e 15,2, EPS 1,80→2,32 (+29 %), PEG 0,87, EK-Rendite 68 %, Aufwärtstrend; Umsatzrückgang 2025 (−15,6 %) klären",
+   "einstieg": "Rücksetzer Richtung 33 € oder bestätigtes Umsatzwachstum mit Q4-Zahlen",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-15",
+   "depot": "Aktien",
+   "name": "Vonovia",
+   "isin": "DE000A1ML7J1",
+   "these": "Immobilien (fehlender Sektor): Div 6 %, KGV 2027e 15,9; unter 200-T-Linie (−9,5 %), zinsabhängig bei US-10J 4,8 %",
+   "einstieg": "Trendwende über 200-Tage-Linie und sinkende Langfristzinsen",
+   "status": "Beobachten"
+  },
+  {
+   "datum": "2026-12-15",
+   "depot": "Aktien",
+   "name": "Sony",
+   "isin": "JP3435000009",
+   "these": "Asien-Lücke: Unterhaltung/Sensoren, Nettomarge 8,5 %, EK-Quote 52 %, 10 % über 200-T-Linie; Steckbrief ohne KGV-Schätzung",
+   "einstieg": "KGV-Schätzung aus Primärquelle (IR) ≤ 20 und Spread ≤ 0,5 %",
    "status": "Beobachten"
   }
  ]
