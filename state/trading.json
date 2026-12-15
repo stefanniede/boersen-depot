@@ -74,9 +74,9 @@
    "richtung": "Short",
    "hebel": 1.9,
    "kurs": 1.12,
-   "kurszeit": "2026-12-15 15:43",
+   "kurszeit": "2026-12-15 20:38",
    "basiswert": "Puma",
-   "basiswert_kurs": 18.965,
+   "basiswert_kurs": 18.98,
    "ko_schwelle": 30.03309,
    "stop": 1.05,
    "ziel": 1.35,
@@ -211,6 +211,15 @@
    "exposure_quote": 0.20132007868784138,
    "notiz": "Halten Puma-Short; Kein Trade; Oracle unter Trigger; Exposure ~19 %",
    "benchmark": 125.1325
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "21:47",
+   "trading": 98282.02,
+   "cash": 87868.26,
+   "exposure_quote": 0.20132007868784138,
+   "notiz": "Kein Trade; Puma-Short gehalten; Cloudflare/Pfizer neu auf Watchlist; Exposure ~20 %",
+   "benchmark": 123.77
   }
  ],
  "journal": [
@@ -297,6 +306,12 @@
    "zeit": "15:46",
    "entscheidung": "Halten",
    "text": "Lauf 15:43 Wien (Di, kurz nach US-Eröffnung). Risiko: Puma Turbo Short SG (Puma-Short, Hebel 1,7) Geld 1,12/Brief 1,13 (SG außerbörslich 15:43:38, ORDER-TAUGLICH), +6,7 % zum Einstand; Puma 18,96 € (−3,4 %; Hoch seit 9:43 19,28/Tief 18,65 laut spanne PUM.DE), KO 30,03 weit weg; Stop 1,05/Ziel 1,35 unverändert. Keine Warnungen, keine Stops/Knock-outs. Markt: DAX 25.149 (−0,8 %, Tief 25.117), ATX −1,5 %, Euro Stoxx 50 −1,0 %, S&P 500 +0,4 %, Nasdaq 100 +0,9 %, VIX 23,5, US-10J 4,87 %, Brent 82,5 $, Gold 3.707 $, Bitcoin 45.050 $ (41.900 €; Hoch 46.093 $ um 13:30). Oracle +9,5 % auf ~107,6 $ (Hoch 109,42 $) nach Zahlen (8-K 14.12.) – Long-Trigger > 112 $ nicht erreicht, Abwärtstrend (−57 % vom 52W-Hoch) → kein Trade, Trigger bleibt. Bitcoin berührte 46.000 $, jetzt 45.050 $: Short mit Stop 48.500/Ziel 41.000 nur C/R ~1,1 → kein Trade. DAX unter 25.400, Short-Zone 25.400–25.700 für Rückprall nicht erreicht. Caterpillar 541 $ (über 520 $), Birkenstock 22,95/23,10 € – kein Trigger. Puma-Nachrichtenlage: Gewinnwarnung 11.12. (Wertberichtigung Lizenzpartner), BNP Underperform Ziel 20,50, JPM Ziel 21, Leerverkäufer 5,4 % – These intakt. Scan: geprüft Heidelberg Materials (−6,7 %, keine Meldung gefunden), Siemens (−3,2 %, Grund nicht belegt), Rheinmetall (+4,1 %, Bundeswehr-Aufträge/Haushalt 2027, Abwärtstrend −50 % YTD), Erste Group (−3,1 %), SUSS MicroTec (−4,8 %), Tesla (+4 %, kein Auslöser belegt), Relay Therapeutics (+13 %, ASH-Daten 14.12.), Shinhan/KB (−6,5 %, Grund nicht belegt), Absci (−24,5 %), Pfizer (−3 %), Heico (Zahlen heute nachbörslich), Sportsman's Warehouse (+103 %, Pump-Gefahr); aufgenommen keine, verworfen alle (Grund unbelegt, Biotech-Binärrisiko, Pump-Gefahr bzw. kein Trend-Setup). Kein Trade, Exposure ~19 %. Quellen: SEC EDGAR ORCL 8-K (sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm), marktdaten.py spanne ORCL/TSLA/BTC-USD/^GDAXI/CAT/PUM.DE, WebSearch Puma (boerse-express BNP/JPM, aktiencheck 11.12.), Rheinmetall (aktiencheck 10./11.12., boerse-express), Relay (finviz/Relay IR 7.12.), Bitcoin (fortune 10./11.12.); ohne Tagesbeleg Heidelberg, Siemens, Oracle-Analysten, Tesla, Shinhan/KB. Offen für nächsten Lauf: Oracle Schluss > 112 $ → Long-Produkt suchen (halbe Größe); Puma-Short Stop 1,05/Ziel 1,35, bei Puma < 17,50 € Stop auf 1,15; Bitcoin Short nur bei C/R ≥ 2; Jabil (vorbörslich 16.12.) und Lennar (nachbörslich 16.12.) Event-Trades prüfen; Heico-Zahlen heute nachbörslich; Watchlist vom 9.12. (NVIDIA, Douglas, DAX, Tesla) am 16.12. verwerfen falls kein Trigger; EZB 17.12."
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "21:47",
+   "entscheidung": "Kein Trade",
+   "text": "Lauf 21:43 Wien (Di, vor US-Schluss). Risiko: Puma Turbo Short SG (Puma-Short, Hebel 1,7) Geld 1,12/Brief 1,13 (Stuttgart 20:38, nicht order-tauglich, nur Bewertung), +6,7 % zum Einstand; Puma Xetra-Schluss 18,98 € (−3,3 %; seit 15:43 Hoch 18,98/Tief 18,775 laut spanne PUM.DE), KO 30,03 weit weg; Stop 1,05/Ziel 1,35 unverändert; keine Warnungen, keine Stops/Knock-outs. Markt: DAX 25.142 (−0,85 %), ATX −1,5 %, Euro Stoxx 50 −1,1 %, S&P 500 −0,8 %, Nasdaq 100 −0,1 %, Dow −1,2 %, VIX 24,5, US-10J 4,84 %, Brent 81,8 $, Gold 3.731 $ (+1,1 %), Bitcoin 45.420 $ (42.190 €). Fed: FOMC 8./9.12. (Statement und Projektionen laut federalreserve.gov), EZB-Sitzung 17.12. (ecb.europa.eu: 14.12. Stellungnahme zur Nachfolge der Präsidentin). Oracle Schluss ~108,7 $ (Hoch 110,29) – Long-Trigger > 112 $ nicht erfüllt. Jabil 238,8 $, Lennar 72,1 $ – Event-Trades erst nach den Zahlen am 16.12. Caterpillar, Birkenstock (22,15/22,20 €) ohne Trigger. Watchlist: Bitcoin, NVIDIA, Douglas, DAX und Tesla (seit 9.12.) nach 5 Handelstagen ohne Trigger verworfen. Scan: geprüft Cloudflare (+11 %, 8-K 14.12.: Vertrag über 7,9 Mrd $ CPU-Rechenleistung mit US-KI-Firma, Aufwärtstrend), Pfizer (−5 %, 8-K 15.12. Ausblick 2027), Datadog (+6 %), ARM (+4,9 %), Virtu (−10,6 %, kein 8-K heute; SEC-Klage 10.12. nur Sekundärquelle), Warby Parker (−11 %, Grund nicht belegt), Albertsons (−10 %, kein 8-K), Heidelberg Materials (−7,1 %, Grund weiter unbelegt), Rheinmetall (+4,1 %), SCHOTT Pharma (+5,2 %), Relay (+16 %, Biotech), Heico (Zahlen nachbörslich, noch keine SEC-Meldung); aufgenommen Cloudflare (Long > 350 $) und Pfizer (Short < 26,30 $); verworfen übrige (Grund unbelegt, Biotech-Binärrisiko oder kein Trend-Setup). Cloudflare jetzt nicht gekauft: Kauf nach +11 % kurz vor Schluss ohne Bestätigung des Ausbruchs über das Tageshoch, Trigger für 16.12. gesetzt. Kein Trade, Exposure ~19 %. Quellen: SEC EDGAR NET 8-K (sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm), PFE 8-K (sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-20261215.htm), marktdaten.py sec HEI/VIRT/ACI, Fed-Feed (federalreserve.gov/feeds/press_all.xml), EZB-Feed (ecb.europa.eu/rss/press.html), marktdaten.py spanne NET/ORCL/PFE/JBL/LEN/BTC-USD/^GDAXI/PUM.DE, WebSearch Cloudflare/Datadog/ARM/Pfizer/Virtu/Warby Parker/Heidelberg (kaum Tagesbelege). Offen für nächsten Lauf: Jabil-Zahlen vorbörslich 16.12. → 15:43 Long > 245 $ / Short < 225 $; Cloudflare > 350 $ → Turbo Call suchen; Pfizer < 26,30 $ → Turbo Put suchen; Heico-Zahlen auswerten; Lennar nachbörslich 16.12. (21:43 Produkt vorbereiten); Oracle > 112 $; Puma-Short Stop 1,05/Ziel 1,35, bei Puma < 17,50 € Stop auf 1,15; EZB 17.12."
   }
  ],
  "watchlist": [
@@ -305,40 +320,40 @@
    "name": "Bitcoin",
    "isin": "XF000BTC0017",
    "these": "Post-Fed-Erholung bei 50.631 $ gescheitert, Tief 47.928 $ (10.12. 9:40), Rückfall Richtung Tief 40.787 $ möglich",
-   "einstieg": "Long bei Rückeroberung 51.100 $ (Stop 46.000 $); Short-Trigger Tagesschluss < 45.000 $: 15.12. intraday Tief 43.633 $, 44.400 $ – bei Ziel 41.000 $/Stop 48.500 $ C/R < 1 → Short nur nach Rückprall an 46.000–46.500 $ (Stop 48.500 $, Ziel 41.000 $), Produkt Vontobel/SG Short-KO, Hebel ≤ 3",
-   "status": "Beobachten"
+   "einstieg": "Verworfen 15.12. 21:43: 5 Handelstage ohne Trigger (Regel Watchlist)",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-09",
    "name": "NVIDIA",
    "isin": "US67066G1040",
    "these": "10-Q am 9.12. 22:41 Wien eingereicht (SEC EDGAR), Material Weakness 'tone at the top', kein Restatement, Sammelklagen; nachbörslich uneinheitlich, Tradegate 10.12. 9:43 flach 122,00/122,04 €",
-   "einstieg": "Long-KO nur bei US-Schluss > 128 $ (Erleichterungsrallye bestätigt), Stop < 118 $; Short bei Bruch 112 $",
-   "status": "Beobachten"
+   "einstieg": "Verworfen 15.12. 21:43: 5 Handelstage ohne Trigger (Regel Watchlist)",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-09",
    "name": "Douglas",
    "isin": "DE000BEAU1Y4",
    "these": "Prognose 2026/27 unter Konsens (EBIT-Marge 3,5–6 % vs. 6,2 %); Aktie −8 % (Tradegate 6,08/6,17 €, Tief 5,74)",
-   "einstieg": "Short nur bei Bruch 5,74 € und verfügbarem Put/Short-Produkt",
-   "status": "Beobachten"
+   "einstieg": "Verworfen 15.12. 21:43: 5 Handelstage ohne Trigger (Regel Watchlist)",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-09",
    "name": "DAX",
    "isin": "DE0008469008",
    "these": "Fed-Zinserhöhung eingepreist; milder Warsh-Ton → 26.000, mehr Erhöhungen signalisiert → 25.000",
-   "einstieg": "Gap-down 11.12. auf 25.015 (−2,3 %); Short-Trigger: Rückprall an 25.400–25.700 scheitert (Stop 25.950, Ziel 24.500); Rebound-Long erst bei Tagesschluss > 25.400 nach Kapitulationstief (Stop 24.800, Ziel 26.000)",
-   "status": "Beobachten"
+   "einstieg": "Verworfen 15.12. 21:43: 5 Handelstage ohne Trigger (Regel Watchlist)",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-09",
    "name": "Tesla",
    "isin": "US88160R1014",
    "these": "SpaceX-Fusionsgespräche geplatzt, ~200 Mrd. $ Börsenwert weg; Abwärtsmomentum",
-   "einstieg": "Short-KO bei neuem Tief nach Fed, oder Rebound-Long nach Kapitulation",
-   "status": "Beobachten"
+   "einstieg": "Verworfen 15.12. 21:43: 5 Handelstage ohne Trigger (Regel Watchlist)",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-10",
@@ -401,7 +416,7 @@
    "name": "Oracle",
    "isin": "US68389X1054",
    "these": "Q2-FY27-Zahlen Mo 14.12. nachbörslich (≈22:05 Wien): Konsens EPS ~1,88 $, Umsatz ~21,3 Mrd $; Fokus Capex > operativer Cashflow, Finanzierung; Aktie −60 % vom Hoch, 97,18 $ (LS 92,42/92,56 €)",
-   "einstieg": "Trigger Long: Schluss > 112 $ (Hoch 15.12. 109,42 $); Short nur bei Bruch < 99,50 $ (Tagestief); Stop Long 103 $; Ziel 125 $; Produkt bei Trigger suchen, halbe Größe",
+   "einstieg": "Trigger Long: Schluss > 112 $ (Hoch 15.12. 110,29 $, Schluss ~108,7 $); Short nur bei Bruch < 99,50 $; Stop Long 103 $; Ziel 125 $; Produkt bei Trigger suchen, halbe Größe",
    "status": "Kandidat"
   },
   {
@@ -418,6 +433,22 @@
    "isin": "US4663131039",
    "these": "Q1-Zahlen Mi 16.12. vorbörslich (EPS-Erwartung 3,54 $ vs. 2,30 $), KI-Hardware-Fertiger; Aktie 233,47 $ zwischen Monatshoch 244,14 und Tief 228,25 bei schwachem Tech-Umfeld (Oracle/Microsoft-KI-Sorgen)",
    "einstieg": "Event-Trade 16.12. 15:43 nach US-Eröffnung (halbe Größe): Long bei > 245 $ (Stop 232 $, Ziel 272 $); Short bei < 225 $ (Stop 236 $, Ziel 200 $); Produkt Turbo HSBC/SG/UBS, Hebel ≤ 5",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-15",
+   "name": "Cloudflare",
+   "isin": "US18915M1071",
+   "these": "8-K 14.12. (22:21 Wien): Vertrag über 7,9 Mrd $ CPU-Rechenleistung mit führendem US-KI-Unternehmen über 7 Jahre (+0,75 Mrd $ Cloud-Pool), Capex 2,3 Mrd $; Aktie 15.12. +11 % auf 345 $ (Tief 313, Hoch 349,76), Aufwärtstrend, −11 % vom 52W-Hoch",
+   "einstieg": "Trigger Long: Ausbruch > 350 $ ab 16.12. 15:43 (nach US-Eröffnung, Gap muss halten); Stop 328 $; Ziel 389 $ (52W-Hoch); Produkt Turbo Call HSBC/SG/UBS, Hebel ≤ 5, KO < 300 $ bei Trigger suchen",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-15",
+   "name": "Pfizer",
+   "isin": "US7170811035",
+   "these": "8-K 15.12.: Ausblick 2027 veröffentlicht (2026 bestätigt), Markt enttäuscht (Konsens Umsatz 2027 ~60,8 Mrd $, Patentklippe); Aktie −5 % auf 26,5 $, Tagestief 26,49 $ kurz vor Schluss",
+   "einstieg": "Trigger Short: Bruch < 26,30 $; Stop 27,40 $; Ziel 23,50 $ (C/R ~2,5); Produkt Turbo Put HSBC/SG, Hebel ≤ 5, bei Trigger suchen",
    "status": "Kandidat"
   }
  ]
