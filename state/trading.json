@@ -73,10 +73,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 1.9,
-   "kurs": 1.13,
-   "kurszeit": "2026-12-15 09:43",
+   "kurs": 1.12,
+   "kurszeit": "2026-12-15 15:43",
    "basiswert": "Puma",
-   "basiswert_kurs": 18.725,
+   "basiswert_kurs": 18.965,
    "ko_schwelle": 30.03309,
    "stop": 1.05,
    "ziel": 1.35,
@@ -202,6 +202,15 @@
    "exposure_quote": 0.20292560101651835,
    "notiz": "Halten Puma-Short (Stop auf 1,05); Kein Trade; Exposure ~17 %",
    "benchmark": 125.67
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "15:46",
+   "trading": 98282.02,
+   "cash": 87868.26,
+   "exposure_quote": 0.20132007868784138,
+   "notiz": "Halten Puma-Short; Kein Trade; Oracle unter Trigger; Exposure ~19 %",
+   "benchmark": 125.1325
   }
  ],
  "journal": [
@@ -282,6 +291,12 @@
    "zeit": "09:47",
    "entscheidung": "Halten",
    "text": "Lauf 9:43 Wien (Di, Europa-Eröffnung). Risiko: Puma Turbo Short SG (Puma-Short, Hebel 1,65) Geld 1,13/Brief 1,14 (SG außerbörslich 09:43:40, ORDER-TAUGLICH), +7,6 % zum Einstand; Puma 18,73 € (−4,6 %, Hoch seit 14.12. 21:43 19,33/Tief 18,72 laut marktdaten.py spanne), KO 30,03 weit weg. Puma < 19,00 € → Stop wie geplant von 0,87 auf 1,05 (Einstand) nachgezogen; Ziel 1,35 (Puma ≈ 16,50) bleibt. Keine Warnungen, keine Stops/Knock-outs. Markt: DAX 25.331 (−0,1 %), Euro Stoxx 50 −0,2 %, S&P 500 gestern −1,15 %, Nasdaq 100 −1,4 %, US-Futures +0,7–0,8 %, Nikkei −0,8 %, VIX 23,7, US-10J 4,86 %, Brent 82,9 $ (−2,2 %), Gold 3.727 $ (+1 %), Bitcoin 41.270 € (−3 %; 44.400 $, Tief 43.633 $). Fed-Termin 8./9.12. vorbei (nächster Januar, Presse diskutiert Zinserhöhung), US-CPI war 10.12., nächster 13.1.; EZB 17.12. Oracle-Zahlen (SEC 8-K Ex. 99.1, 14.12. 22:15): Umsatz +38 % auf 22,1 Mrd $, Non-GAAP-EPS 2,04 $ (über Konsens), RPO 638 Mrd $, aber FCF −24,4 Mrd $; nachbörslich 92,71–107,09 $, zuletzt ~100 $ → Trigger (> 112 $/< 92 $) nicht erfüllt, Entscheidung nach US-Eröffnung. Bitcoin unter 45.000 $ intraday, aber Short jetzt C/R < 1 (Ziel 41.000/Stop 48.500) → kein Trade. DAX zwischen den Marken (Short-Zone 25.400–25.700, Long > 25.400 Schluss). Caterpillar 532 $ über Short-Trigger 520 $; Birkenstock 23,05/23,20 € (≈ 24,7 $) über 24 $. Scan: geprüft Rheinmetall (+2,5 %, keine aktuelle Meldung gefunden), Ferrari (−3,1 %, keine Meldung belegt), Infineon (−2,8 %), MTU (−2,1 %), adidas (−2,1 %, wohl Puma-Sog), Nordex (+2,6 %, Repowering-Auftrag 7.12., BofA-Ziel), Deutsche Euroshop (+4,6 %, Grund nicht belegt), Verbio (+4,4 %), Boeing (−5,4 %, Grund nicht belegt), Bristol-Myers (−8,4 %, Grund nicht belegt), Datadog (+6,4 %), Take-Two (−9,4 %), Heico (Zahlen heute nachbörslich), Lennar und Jabil (Zahlen 16.12.); aufgenommen Lennar (Event-Trade Zahlen, Zinsdruck) und Jabil (Event-Trade KI-Hardware), verworfen übrige (Grund unbelegt, Bewegung gering bzw. gelaufen). Kein Trade, Exposure ~17 %. Quellen: SEC EDGAR ORCL 8-K (sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm), Fed-Kalender (federalreserve.gov/monetarypolicy/fomccalendars.htm), BLS-CPI-Termine (bls.gov/schedule/news_release/cpi.htm, via WebSearch), Krypto (cryptonomist.ch 12.12., cryptobriefing), Nordex (deraktionaer/EQS), WebSearch Rheinmetall/Euroshop/MTU/Boeing/BMY/Ferrari ohne belastbare Tagesmeldung; Kurse via marktdaten.py. Offen für nächsten Lauf: Oracle-Reaktion nach US-Eröffnung (Long > 112 $/Short < 92 $, Produkt suchen, halbe Größe); Puma-Short Stop 1,05/Ziel 1,35, bei Puma < 17,50 € Stop auf 1,15; Bitcoin Short nur nach Rückprall 46.000–46.500 $; Jabil/Lennar Zahlen 16.12.; Caterpillar/Birkenstock Produkt suchen falls Trigger; Watchlist vom 9.12. (NVIDIA, Douglas, DAX, Tesla) am 16.12. verwerfen falls kein Trigger; EZB 17.12."
+  },
+  {
+   "datum": "2026-12-15",
+   "zeit": "15:46",
+   "entscheidung": "Halten",
+   "text": "Lauf 15:43 Wien (Di, kurz nach US-Eröffnung). Risiko: Puma Turbo Short SG (Puma-Short, Hebel 1,7) Geld 1,12/Brief 1,13 (SG außerbörslich 15:43:38, ORDER-TAUGLICH), +6,7 % zum Einstand; Puma 18,96 € (−3,4 %; Hoch seit 9:43 19,28/Tief 18,65 laut spanne PUM.DE), KO 30,03 weit weg; Stop 1,05/Ziel 1,35 unverändert. Keine Warnungen, keine Stops/Knock-outs. Markt: DAX 25.149 (−0,8 %, Tief 25.117), ATX −1,5 %, Euro Stoxx 50 −1,0 %, S&P 500 +0,4 %, Nasdaq 100 +0,9 %, VIX 23,5, US-10J 4,87 %, Brent 82,5 $, Gold 3.707 $, Bitcoin 45.050 $ (41.900 €; Hoch 46.093 $ um 13:30). Oracle +9,5 % auf ~107,6 $ (Hoch 109,42 $) nach Zahlen (8-K 14.12.) – Long-Trigger > 112 $ nicht erreicht, Abwärtstrend (−57 % vom 52W-Hoch) → kein Trade, Trigger bleibt. Bitcoin berührte 46.000 $, jetzt 45.050 $: Short mit Stop 48.500/Ziel 41.000 nur C/R ~1,1 → kein Trade. DAX unter 25.400, Short-Zone 25.400–25.700 für Rückprall nicht erreicht. Caterpillar 541 $ (über 520 $), Birkenstock 22,95/23,10 € – kein Trigger. Puma-Nachrichtenlage: Gewinnwarnung 11.12. (Wertberichtigung Lizenzpartner), BNP Underperform Ziel 20,50, JPM Ziel 21, Leerverkäufer 5,4 % – These intakt. Scan: geprüft Heidelberg Materials (−6,7 %, keine Meldung gefunden), Siemens (−3,2 %, Grund nicht belegt), Rheinmetall (+4,1 %, Bundeswehr-Aufträge/Haushalt 2027, Abwärtstrend −50 % YTD), Erste Group (−3,1 %), SUSS MicroTec (−4,8 %), Tesla (+4 %, kein Auslöser belegt), Relay Therapeutics (+13 %, ASH-Daten 14.12.), Shinhan/KB (−6,5 %, Grund nicht belegt), Absci (−24,5 %), Pfizer (−3 %), Heico (Zahlen heute nachbörslich), Sportsman's Warehouse (+103 %, Pump-Gefahr); aufgenommen keine, verworfen alle (Grund unbelegt, Biotech-Binärrisiko, Pump-Gefahr bzw. kein Trend-Setup). Kein Trade, Exposure ~19 %. Quellen: SEC EDGAR ORCL 8-K (sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm), marktdaten.py spanne ORCL/TSLA/BTC-USD/^GDAXI/CAT/PUM.DE, WebSearch Puma (boerse-express BNP/JPM, aktiencheck 11.12.), Rheinmetall (aktiencheck 10./11.12., boerse-express), Relay (finviz/Relay IR 7.12.), Bitcoin (fortune 10./11.12.); ohne Tagesbeleg Heidelberg, Siemens, Oracle-Analysten, Tesla, Shinhan/KB. Offen für nächsten Lauf: Oracle Schluss > 112 $ → Long-Produkt suchen (halbe Größe); Puma-Short Stop 1,05/Ziel 1,35, bei Puma < 17,50 € Stop auf 1,15; Bitcoin Short nur bei C/R ≥ 2; Jabil (vorbörslich 16.12.) und Lennar (nachbörslich 16.12.) Event-Trades prüfen; Heico-Zahlen heute nachbörslich; Watchlist vom 9.12. (NVIDIA, Douglas, DAX, Tesla) am 16.12. verwerfen falls kein Trigger; EZB 17.12."
   }
  ],
  "watchlist": [
@@ -386,7 +401,7 @@
    "name": "Oracle",
    "isin": "US68389X1054",
    "these": "Q2-FY27-Zahlen Mo 14.12. nachbörslich (≈22:05 Wien): Konsens EPS ~1,88 $, Umsatz ~21,3 Mrd $; Fokus Capex > operativer Cashflow, Finanzierung; Aktie −60 % vom Hoch, 97,18 $ (LS 92,42/92,56 €)",
-   "einstieg": "Zahlen 14.12.: Umsatz +38 % auf 22,1 Mrd $ (über Konsens 21,3), Non-GAAP-EPS 2,04 $ (Konsens 1,88), RPO 638 Mrd $, aber FCF −24,4 Mrd $ (SEC 8-K Ex. 99.1). Nachbörslich Hoch 107,09/Tief 92,71 $, zuletzt ~100 $ – Richtung offen. Long bei > 112 $ nach US-Eröffnung (Stop 100 $, Ziel 125 $); Short < 92 $ (Stop 101 $, Ziel 78 $); halbe Größe, Produkt HSBC/SG/UBS Hebel ≤ 5 im 15:43-Lauf",
+   "einstieg": "Trigger Long: Schluss > 112 $ (Hoch 15.12. 109,42 $); Short nur bei Bruch < 99,50 $ (Tagestief); Stop Long 103 $; Ziel 125 $; Produkt bei Trigger suchen, halbe Größe",
    "status": "Kandidat"
   },
   {

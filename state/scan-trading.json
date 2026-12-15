@@ -1,5 +1,5 @@
 {
- "zeit": "2026-12-15 09:45:08",
+ "zeit": "2026-12-15 15:45:23",
  "profil": "trading",
  "min_mcap_mrd": 1.0,
  "indizes": {
@@ -8,459 +8,441 @@
     "name": "Rheinmetall",
     "isin": "DE0007030009",
     "symbol": "RHM",
-    "kurs": 813.0,
+    "kurs": 833.9,
     "waehrung": "EUR",
-    "veraenderung_pct": 1.45,
-    "zeit": "2026-12-15 09:29:39"
+    "veraenderung_pct": 4.06,
+    "zeit": "2026-12-15 15:25:51"
    },
    {
-    "name": "Deutsche Telekom",
-    "isin": "DE0005557508",
-    "symbol": "DTE",
-    "kurs": 27.4,
+    "name": "BMW",
+    "isin": "DE0005190003",
+    "symbol": "BMW",
+    "kurs": 59.68,
     "waehrung": "EUR",
-    "veraenderung_pct": 0.81,
-    "zeit": "2026-12-15 09:29:39"
+    "veraenderung_pct": 1.26,
+    "zeit": "2026-12-15 15:25:46"
    },
    {
-    "name": "Münchener Rück",
-    "isin": "DE0008430026",
-    "symbol": "MUV2",
-    "kurs": 577.4,
+    "name": "Bayer",
+    "isin": "DE000BAY0017",
+    "symbol": "BAYN",
+    "kurs": 56.28,
     "waehrung": "EUR",
-    "veraenderung_pct": 0.8,
-    "zeit": "2026-12-15 09:29:45"
+    "veraenderung_pct": 0.61,
+    "zeit": "2026-12-15 15:25:45"
    },
    {
-    "name": "Daimler Truck",
-    "isin": "DE000DTR0CK8",
-    "symbol": "DTG",
-    "kurs": 45.62,
+    "name": "Merck",
+    "isin": "DE0006599905",
+    "symbol": "MRK",
+    "kurs": 152.2,
     "waehrung": "EUR",
-    "veraenderung_pct": 0.48,
-    "zeit": "2026-12-15 09:29:04"
+    "veraenderung_pct": 0.46,
+    "zeit": "2026-12-15 15:25:41"
    },
    {
     "name": "Volkswagen (VW) Vz",
     "isin": "DE0007664039",
     "symbol": "VOW3",
-    "kurs": 66.76,
+    "kurs": 66.74,
     "waehrung": "EUR",
-    "veraenderung_pct": 0.48,
-    "zeit": "2026-12-15 09:29:32"
-   },
-   {
-    "name": "MTU Aero Engines",
-    "isin": "DE000A0D9PT0",
-    "symbol": "MTX",
-    "kurs": 338.3,
-    "waehrung": "EUR",
-    "veraenderung_pct": -2.06,
-    "zeit": "2026-12-15 09:29:37"
-   },
-   {
-    "name": "adidas",
-    "isin": "DE000A1EWWW0",
-    "symbol": "ADS",
-    "kurs": 160.05,
-    "waehrung": "EUR",
-    "veraenderung_pct": -2.05,
-    "zeit": "2026-12-15 09:29:44"
+    "veraenderung_pct": 0.45,
+    "zeit": "2026-12-15 15:25:01"
    },
    {
     "name": "Heidelberg Materials",
     "isin": "DE0006047004",
     "symbol": "HEI",
-    "kurs": 178.6,
+    "kurs": 169.9,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.87,
-    "zeit": "2026-12-15 09:29:13"
+    "veraenderung_pct": -6.65,
+    "zeit": "2026-12-15 15:25:47"
    },
    {
-    "name": "Infineon",
-    "isin": "DE0006231004",
-    "symbol": "IFX",
-    "kurs": 44.2,
+    "name": "Siemens",
+    "isin": "DE0007236101",
+    "symbol": "SIE",
+    "kurs": 251.65,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.55,
-    "zeit": "2026-12-15 09:29:44"
+    "veraenderung_pct": -3.19,
+    "zeit": "2026-12-15 15:25:47"
    },
    {
-    "name": "Beiersdorf",
-    "isin": "DE0005200000",
-    "symbol": "BEI",
-    "kurs": 79.8,
+    "name": "Deutsche Bank",
+    "isin": "DE0005140008",
+    "symbol": "DBK",
+    "kurs": 28.755,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.46,
-    "zeit": "2026-12-15 09:29:43"
+    "veraenderung_pct": -2.56,
+    "zeit": "2026-12-15 15:25:45"
+   },
+   {
+    "name": "adidas",
+    "isin": "DE000A1EWWW0",
+    "symbol": "ADS",
+    "kurs": 159.3,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.51,
+    "zeit": "2026-12-15 15:25:02"
+   },
+   {
+    "name": "Vonovia",
+    "isin": "DE000A1ML7J1",
+    "symbol": "VNA",
+    "kurs": 18.25,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.33,
+    "zeit": "2026-12-15 15:25:25"
    }
   ],
   "MDAX": [
    {
+    "name": "Bechtle",
+    "isin": "DE0005158703",
+    "symbol": "BC8",
+    "kurs": 33.62,
+    "waehrung": "EUR",
+    "veraenderung_pct": 2.19,
+    "zeit": "2026-12-15 15:22:01"
+   },
+   {
+    "name": "RENK Group",
+    "isin": "DE000RENK730",
+    "symbol": "R3NK",
+    "kurs": 37.31,
+    "waehrung": "EUR",
+    "veraenderung_pct": 1.97,
+    "zeit": "2026-12-15 15:30:03"
+   },
+   {
     "name": "Nordex",
     "isin": "DE000A0D6554",
     "symbol": "NDX1",
-    "kurs": 39.42,
+    "kurs": 39.1,
     "waehrung": "EUR",
-    "veraenderung_pct": 2.6,
-    "zeit": "2026-12-15 09:29:10"
+    "veraenderung_pct": 1.77,
+    "zeit": "2026-12-15 15:30:01"
    },
    {
-    "name": "Schaeffler",
-    "isin": "DE000SHA0100",
-    "symbol": "SHA0",
-    "kurs": 5.26,
+    "name": "Hensoldt",
+    "isin": "DE000HAG0005",
+    "symbol": "HAG",
+    "kurs": 94.22,
     "waehrung": "EUR",
-    "veraenderung_pct": 1.74,
-    "zeit": "2026-12-15 09:28:30"
+    "veraenderung_pct": 1.6,
+    "zeit": "2026-12-15 15:30:03"
    },
    {
-    "name": "Knorr-Bremse",
-    "isin": "DE000KBX1006",
-    "symbol": "KBX",
-    "kurs": 98.7,
+    "name": "Lanxess",
+    "isin": "DE0005470405",
+    "symbol": "LXS",
+    "kurs": 11.26,
     "waehrung": "EUR",
-    "veraenderung_pct": 1.54,
-    "zeit": "2026-12-15 09:26:21"
-   },
-   {
-    "name": "Salzgitter",
-    "isin": "DE0006202005",
-    "symbol": "SZG",
-    "kurs": 47.68,
-    "waehrung": "EUR",
-    "veraenderung_pct": 1.23,
-    "zeit": "2026-12-15 09:28:56"
-   },
-   {
-    "name": "Deutz",
-    "isin": "DE0006305006",
-    "symbol": "DEZ",
-    "kurs": 8.65,
-    "waehrung": "EUR",
-    "veraenderung_pct": 0.93,
-    "zeit": "2026-12-15 09:25:47"
-   },
-   {
-    "name": "Puma",
-    "isin": "DE0006969603",
-    "symbol": "PUM",
-    "kurs": 18.735,
-    "waehrung": "EUR",
-    "veraenderung_pct": -4.56,
-    "zeit": "2026-12-15 09:29:47"
-   },
-   {
-    "name": "Siltronic",
-    "isin": "DE000WAF3001",
-    "symbol": "WAF",
-    "kurs": 47.12,
-    "waehrung": "EUR",
-    "veraenderung_pct": -2.16,
-    "zeit": "2026-12-15 09:20:04"
-   },
-   {
-    "name": "Aixtron",
-    "isin": "DE000A0WMPJ6",
-    "symbol": "AIXA",
-    "kurs": 28.43,
-    "waehrung": "EUR",
-    "veraenderung_pct": -1.83,
-    "zeit": "2026-12-15 09:29:44"
+    "veraenderung_pct": 1.53,
+    "zeit": "2026-12-15 15:29:06"
    },
    {
     "name": "SUSS MicroTec",
     "isin": "DE000A1K0235",
     "symbol": "SMHN",
-    "kurs": 43.92,
+    "kurs": 42.39,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.39,
-    "zeit": "2026-12-15 09:29:28"
+    "veraenderung_pct": -4.83,
+    "zeit": "2026-12-15 15:30:01"
+   },
+   {
+    "name": "Puma",
+    "isin": "DE0006969603",
+    "symbol": "PUM",
+    "kurs": 18.955,
+    "waehrung": "EUR",
+    "veraenderung_pct": -3.44,
+    "zeit": "2026-12-15 15:30:02"
+   },
+   {
+    "name": "Jenoptik",
+    "isin": "DE000A2NB601",
+    "symbol": "JEN",
+    "kurs": 34.44,
+    "waehrung": "EUR",
+    "veraenderung_pct": -3.37,
+    "zeit": "2026-12-15 15:30:03"
    },
    {
     "name": "Aroundtown",
     "isin": "LU1673108939",
     "symbol": "AT1",
-    "kurs": 1.958,
+    "kurs": 1.926,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.01,
-    "zeit": "2026-12-15 09:26:48"
+    "veraenderung_pct": -2.63,
+    "zeit": "2026-12-15 15:28:13"
+   },
+   {
+    "name": "TAG Immobilien",
+    "isin": "DE0008303504",
+    "symbol": "TEG",
+    "kurs": 12.05,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.51,
+    "zeit": "2026-12-15 15:23:45"
    }
   ],
   "SDAX": [
    {
-    "name": "Deutsche Euroshop",
-    "isin": "DE0007480204",
-    "symbol": "DEQ",
-    "kurs": 16.94,
+    "name": "SCHOTT Pharma",
+    "isin": "DE000A3ENQ51",
+    "symbol": "1SXP",
+    "kurs": 20.8,
     "waehrung": "EUR",
-    "veraenderung_pct": 4.57,
-    "zeit": "2026-12-15 09:02:19"
+    "veraenderung_pct": 3.48,
+    "zeit": "2026-12-15 15:12:09"
    },
    {
-    "name": "Verbio",
-    "isin": "DE000A0JL9W6",
-    "symbol": "VBK",
-    "kurs": 20.94,
+    "name": "Douglas",
+    "isin": "DE000BEAU1Y4",
+    "symbol": "DOU",
+    "kurs": 6.82,
     "waehrung": "EUR",
-    "veraenderung_pct": 4.39,
-    "zeit": "2026-12-15 09:25:59"
+    "veraenderung_pct": 2.87,
+    "zeit": "2026-12-15 15:27:38"
    },
    {
-    "name": "SMA Solar",
-    "isin": "DE000A0DJ6J9",
-    "symbol": "S92",
-    "kurs": 50.85,
+    "name": "Vincorion",
+    "isin": "DE000VNC0014",
+    "symbol": "V1NC",
+    "kurs": 16.97,
     "waehrung": "EUR",
-    "veraenderung_pct": 1.6,
-    "zeit": "2026-12-15 09:27:02"
+    "veraenderung_pct": 2.01,
+    "zeit": "2026-12-15 15:25:49"
    },
    {
-    "name": "SFC Energy",
-    "isin": "DE0007568578",
-    "symbol": "F3C",
-    "kurs": 19.34,
+    "name": "secunet Security Networks",
+    "isin": "DE0007276503",
+    "symbol": "YSN",
+    "kurs": 293.0,
     "waehrung": "EUR",
-    "veraenderung_pct": 1.15,
-    "zeit": "2026-12-15 09:28:47"
+    "veraenderung_pct": 1.74,
+    "zeit": "2026-12-15 15:30:01"
    },
    {
-    "name": "INIT innovation in traffic systems",
-    "isin": "DE0005759807",
-    "symbol": "IXX",
-    "kurs": 31.15,
+    "name": "GFT Technologies",
+    "isin": "DE0005800601",
+    "symbol": "GFT",
+    "kurs": 25.3,
     "waehrung": "EUR",
-    "veraenderung_pct": 1.14,
-    "zeit": "2026-12-15 09:03:34"
-   },
-   {
-    "name": "TeamViewer",
-    "isin": "DE000A2YN900",
-    "symbol": "TMV",
-    "kurs": 4.06,
-    "waehrung": "EUR",
-    "veraenderung_pct": -2.96,
-    "zeit": "2026-12-15 09:29:03"
+    "veraenderung_pct": 1.4,
+    "zeit": "2026-12-15 15:25:37"
    },
    {
     "name": "PVA TePla",
     "isin": "DE0007461006",
     "symbol": "TPE",
-    "kurs": 24.72,
+    "kurs": 24.3,
     "waehrung": "EUR",
-    "veraenderung_pct": -2.06,
-    "zeit": "2026-12-15 09:20:04"
+    "veraenderung_pct": -3.72,
+    "zeit": "2026-12-15 15:24:03"
    },
    {
-    "name": "HelloFresh",
-    "isin": "DE000A161408",
-    "symbol": "HFG",
-    "kurs": 2.7,
+    "name": "Redcare Pharmacy",
+    "isin": "NL0012044747",
+    "symbol": "RDC",
+    "kurs": 60.6,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.46,
-    "zeit": "2026-12-15 09:27:27"
+    "veraenderung_pct": -3.5,
+    "zeit": "2026-12-15 15:30:02"
    },
    {
-    "name": "LPKF Laser",
-    "isin": "DE0006450000",
-    "symbol": "LPK",
-    "kurs": 8.14,
+    "name": "ProCredit Holding",
+    "isin": "DE0006223407",
+    "symbol": "PCZ",
+    "kurs": 10.03,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.21,
-    "zeit": "2026-12-15 09:13:12"
+    "veraenderung_pct": -3.0,
+    "zeit": "2026-12-15 15:25:59"
    },
    {
-    "name": "Vossloh",
-    "isin": "DE0007667107",
-    "symbol": "VOS",
-    "kurs": 50.35,
+    "name": "Tonies",
+    "isin": "LU2333563281",
+    "symbol": "TNIE",
+    "kurs": 12.14,
     "waehrung": "EUR",
-    "veraenderung_pct": -0.98,
-    "zeit": "2026-12-15 09:29:51"
+    "veraenderung_pct": -2.25,
+    "zeit": "2026-12-15 15:21:28"
+   },
+   {
+    "name": "INDUS Holding",
+    "isin": "DE0006200108",
+    "symbol": "INH",
+    "kurs": 32.95,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.23,
+    "zeit": "2026-12-15 15:01:36"
    }
   ],
   "TecDAX": [
    {
-    "name": "Verbio",
-    "isin": "DE000A0JL9W6",
-    "symbol": "VBK",
-    "kurs": 20.94,
+    "name": "Bechtle",
+    "isin": "DE0005158703",
+    "symbol": "BC8",
+    "kurs": 33.62,
     "waehrung": "EUR",
-    "veraenderung_pct": 4.39,
-    "zeit": "2026-12-15 09:25:59"
+    "veraenderung_pct": 2.19,
+    "zeit": "2026-12-15 15:22:01"
    },
    {
     "name": "Nordex",
     "isin": "DE000A0D6554",
     "symbol": "NDX1",
-    "kurs": 39.42,
+    "kurs": 39.09,
     "waehrung": "EUR",
-    "veraenderung_pct": 2.6,
-    "zeit": "2026-12-15 09:29:10"
+    "veraenderung_pct": 1.74,
+    "zeit": "2026-12-15 15:30:06"
    },
    {
-    "name": "SMA Solar",
-    "isin": "DE000A0DJ6J9",
-    "symbol": "S92",
-    "kurs": 50.85,
+    "name": "Hensoldt",
+    "isin": "DE000HAG0005",
+    "symbol": "HAG",
+    "kurs": 94.22,
     "waehrung": "EUR",
     "veraenderung_pct": 1.6,
-    "zeit": "2026-12-15 09:27:02"
+    "zeit": "2026-12-15 15:30:03"
    },
    {
     "name": "ATOSS Software",
     "isin": "DE0005104400",
     "symbol": "AOF",
-    "kurs": 83.8,
+    "kurs": 84.1,
     "waehrung": "EUR",
-    "veraenderung_pct": 0.96,
-    "zeit": "2026-12-15 09:29:53"
+    "veraenderung_pct": 1.33,
+    "zeit": "2026-12-15 15:30:01"
    },
    {
-    "name": "IONOS",
-    "isin": "DE000A3E00M1",
-    "symbol": "IOS",
-    "kurs": 36.72,
+    "name": "Evotec",
+    "isin": "DE0005664809",
+    "symbol": "EVT",
+    "kurs": 2.816,
     "waehrung": "EUR",
-    "veraenderung_pct": 0.82,
-    "zeit": "2026-12-15 09:27:03"
+    "veraenderung_pct": 1.08,
+    "zeit": "2026-12-15 15:28:40"
    },
    {
-    "name": "TeamViewer",
-    "isin": "DE000A2YN900",
-    "symbol": "TMV",
-    "kurs": 4.06,
+    "name": "SUSS MicroTec",
+    "isin": "DE000A1K0235",
+    "symbol": "SMHN",
+    "kurs": 42.39,
     "waehrung": "EUR",
-    "veraenderung_pct": -2.96,
-    "zeit": "2026-12-15 09:29:03"
-   },
-   {
-    "name": "Siltronic",
-    "isin": "DE000WAF3001",
-    "symbol": "WAF",
-    "kurs": 47.12,
-    "waehrung": "EUR",
-    "veraenderung_pct": -2.16,
-    "zeit": "2026-12-15 09:20:04"
+    "veraenderung_pct": -4.83,
+    "zeit": "2026-12-15 15:30:01"
    },
    {
     "name": "PVA TePla",
     "isin": "DE0007461006",
     "symbol": "TPE",
-    "kurs": 24.72,
+    "kurs": 24.3,
     "waehrung": "EUR",
-    "veraenderung_pct": -2.06,
-    "zeit": "2026-12-15 09:20:04"
+    "veraenderung_pct": -3.72,
+    "zeit": "2026-12-15 15:24:03"
+   },
+   {
+    "name": "Jenoptik",
+    "isin": "DE000A2NB601",
+    "symbol": "JEN",
+    "kurs": 34.44,
+    "waehrung": "EUR",
+    "veraenderung_pct": -3.37,
+    "zeit": "2026-12-15 15:30:03"
+   },
+   {
+    "name": "Siltronic",
+    "isin": "DE000WAF3001",
+    "symbol": "WAF",
+    "kurs": 46.98,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.45,
+    "zeit": "2026-12-15 15:30:03"
    },
    {
     "name": "Aixtron",
     "isin": "DE000A0WMPJ6",
     "symbol": "AIXA",
-    "kurs": 28.43,
+    "kurs": 28.27,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.83,
-    "zeit": "2026-12-15 09:29:44"
-   },
-   {
-    "name": "Infineon",
-    "isin": "DE0006231004",
-    "symbol": "IFX",
-    "kurs": 44.215,
-    "waehrung": "EUR",
-    "veraenderung_pct": -1.51,
-    "zeit": "2026-12-15 09:29:45"
+    "veraenderung_pct": -2.38,
+    "zeit": "2026-12-15 15:30:04"
    }
   ],
   "ATX": [
    {
-    "name": "PORR",
-    "isin": "AT0000609607",
-    "symbol": "POS",
-    "kurs": 36.7,
+    "name": "Lenzing",
+    "isin": "AT0000644505",
+    "symbol": "LNZ",
+    "kurs": 10.9,
     "waehrung": "EUR",
-    "veraenderung_pct": 1.52,
-    "zeit": "2026-12-15 09:28:58"
+    "veraenderung_pct": 0.74,
+    "zeit": "2026-12-15 15:22:35"
    },
    {
     "name": "voestalpine",
     "isin": "AT0000937503",
     "symbol": "VOE",
-    "kurs": 33.06,
+    "kurs": 32.76,
     "waehrung": "EUR",
-    "veraenderung_pct": 1.16,
-    "zeit": "2026-12-15 09:26:15"
+    "veraenderung_pct": 0.24,
+    "zeit": "2026-12-15 15:30:05"
    },
    {
-    "name": "STRABAG",
-    "isin": "AT000000STR1",
-    "symbol": "STR",
-    "kurs": 114.0,
+    "name": "Österreichische Post",
+    "isin": "AT0000APOST4",
+    "symbol": "POST",
+    "kurs": 31.65,
     "waehrung": "EUR",
-    "veraenderung_pct": 0.88,
-    "zeit": "2026-12-15 09:28:47"
-   },
-   {
-    "name": "Vienna Insurance Group",
-    "isin": "AT0000908504",
-    "symbol": "VIG",
-    "kurs": 81.6,
-    "waehrung": "EUR",
-    "veraenderung_pct": 0.49,
-    "zeit": "2026-12-15 09:23:31"
-   },
-   {
-    "name": "BAWAG",
-    "isin": "AT0000BAWAG2",
-    "symbol": "BG",
-    "kurs": 149.0,
-    "waehrung": "EUR",
-    "veraenderung_pct": 0.4,
-    "zeit": "2026-12-15 09:27:02"
-   },
-   {
-    "name": "AT&S",
-    "isin": "AT0000969985",
-    "symbol": "ATS",
-    "kurs": 101.6,
-    "waehrung": "EUR",
-    "veraenderung_pct": -1.93,
-    "zeit": "2026-12-15 09:29:52"
-   },
-   {
-    "name": "VERBUND",
-    "isin": "AT0000746409",
-    "symbol": "VER",
-    "kurs": 68.3,
-    "waehrung": "EUR",
-    "veraenderung_pct": -0.73,
-    "zeit": "2026-12-15 09:28:44"
-   },
-   {
-    "name": "Wienerberger",
-    "isin": "AT0000831706",
-    "symbol": "WIE",
-    "kurs": 14.26,
-    "waehrung": "EUR",
-    "veraenderung_pct": -0.49,
-    "zeit": "2026-12-15 09:27:38"
+    "veraenderung_pct": 0.16,
+    "zeit": "2026-12-15 15:30:08"
    },
    {
     "name": "Erste Group Bank",
     "isin": "AT0000652011",
     "symbol": "EBS",
-    "kurs": 105.3,
+    "kurs": 102.5,
     "waehrung": "EUR",
-    "veraenderung_pct": -0.47,
-    "zeit": "2026-12-15 09:26:50"
+    "veraenderung_pct": -3.12,
+    "zeit": "2026-12-15 15:30:02"
+   },
+   {
+    "name": "AT&S",
+    "isin": "AT0000969985",
+    "symbol": "ATS",
+    "kurs": 100.4,
+    "waehrung": "EUR",
+    "veraenderung_pct": -3.09,
+    "zeit": "2026-12-15 15:30:05"
    },
    {
     "name": "Mayr Melnhof",
     "isin": "AT0000938204",
     "symbol": "MMK",
-    "kurs": 70.8,
+    "kurs": 69.0,
     "waehrung": "EUR",
-    "veraenderung_pct": -0.42,
-    "zeit": "2026-12-15 09:26:10"
+    "veraenderung_pct": -2.95,
+    "zeit": "2026-12-15 15:17:48"
+   },
+   {
+    "name": "Raiffeisen Bank (RBI)",
+    "isin": "AT0000606306",
+    "symbol": "RBI",
+    "kurs": 55.75,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.71,
+    "zeit": "2026-12-15 15:28:48"
+   },
+   {
+    "name": "Wienerberger",
+    "isin": "AT0000831706",
+    "symbol": "WIE",
+    "kurs": 13.95,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.65,
+    "zeit": "2026-12-15 15:29:52"
    }
   ],
   "Euro Stoxx 50": [
@@ -468,733 +450,733 @@
     "name": "Rheinmetall",
     "isin": "DE0007030009",
     "symbol": "RHM",
-    "kurs": 818.0,
+    "kurs": 835.6,
     "waehrung": "EUR",
-    "veraenderung_pct": 2.49,
-    "zeit": "2026-12-15 09:44:31"
+    "veraenderung_pct": 4.7,
+    "zeit": "2026-12-15 15:45:01"
    },
    {
     "name": "ASML",
     "isin": "NL0010273215",
     "symbol": "ASML",
-    "kurs": 1203.4,
+    "kurs": 1205.0,
     "waehrung": "EUR",
-    "veraenderung_pct": 1.5,
-    "zeit": "2026-12-15 09:44:42"
-   },
-   {
-    "name": "Deutsche Post",
-    "isin": "DE0005552004",
-    "symbol": "DHL",
-    "kurs": 57.2,
-    "waehrung": "EUR",
-    "veraenderung_pct": 1.38,
-    "zeit": "2026-12-15 09:35:26"
-   },
-   {
-    "name": "Mercedes-Benz Group (Daimler)",
-    "isin": "DE0007100000",
-    "symbol": "MBG",
-    "kurs": 37.555,
-    "waehrung": "EUR",
-    "veraenderung_pct": 1.2,
-    "zeit": "2026-12-15 09:44:55"
-   },
-   {
-    "name": "BMW",
-    "isin": "DE0005190003",
-    "symbol": "BMW",
-    "kurs": 59.0,
-    "waehrung": "EUR",
-    "veraenderung_pct": 1.13,
-    "zeit": "2026-12-15 09:43:13"
-   },
-   {
-    "name": "Ferrari",
-    "isin": "NL0011585146",
-    "symbol": "RACE",
-    "kurs": 366.2,
-    "waehrung": "EUR",
-    "veraenderung_pct": -3.13,
-    "zeit": "2026-12-15 09:15:59"
+    "veraenderung_pct": 1.64,
+    "zeit": "2026-12-15 15:44:41"
    },
    {
     "name": "Infineon",
     "isin": "DE0006231004",
     "symbol": "IFX",
-    "kurs": 44.205,
+    "kurs": 44.61,
     "waehrung": "EUR",
-    "veraenderung_pct": -2.78,
-    "zeit": "2026-12-15 09:15:58"
+    "veraenderung_pct": 1.33,
+    "zeit": "2026-12-15 15:45:04"
+   },
+   {
+    "name": "Engie",
+    "isin": "FR0010208488",
+    "symbol": "ENGI",
+    "kurs": 26.42,
+    "waehrung": "EUR",
+    "veraenderung_pct": 1.19,
+    "zeit": "2026-12-15 15:41:07"
    },
    {
     "name": "BMW",
     "isin": "DE0005190003",
     "symbol": "BMW",
-    "kurs": 58.88,
+    "kurs": 59.42,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.64,
-    "zeit": "2026-12-15 09:15:58"
-   },
-   {
-    "name": "Inditex",
-    "isin": "ES0148396007",
-    "symbol": "ITX",
-    "kurs": 58.06,
-    "waehrung": "EUR",
-    "veraenderung_pct": -1.56,
-    "zeit": "2026-12-15 09:15:58"
+    "veraenderung_pct": 1.09,
+    "zeit": "2026-12-15 15:41:44"
    },
    {
     "name": "Siemens",
     "isin": "DE0007236101",
     "symbol": "SIE",
-    "kurs": 257.4,
+    "kurs": 251.95,
     "waehrung": "EUR",
-    "veraenderung_pct": -1.55,
-    "zeit": "2026-12-15 09:42:16"
+    "veraenderung_pct": -2.4,
+    "zeit": "2026-12-15 15:44:59"
+   },
+   {
+    "name": "TotalEnergies (ehem. Total)",
+    "isin": "FR0000120271",
+    "symbol": "TTE",
+    "kurs": 74.22,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.29,
+    "zeit": "2026-12-15 15:44:09"
+   },
+   {
+    "name": "LVMH",
+    "isin": "FR0000121014",
+    "symbol": "MC",
+    "kurs": 371.15,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.21,
+    "zeit": "2026-12-15 15:44:34"
+   },
+   {
+    "name": "Eni",
+    "isin": "IT0003132476",
+    "symbol": "ENI",
+    "kurs": 22.81,
+    "waehrung": "EUR",
+    "veraenderung_pct": -2.12,
+    "zeit": "2026-12-15 15:43:43"
+   },
+   {
+    "name": "adidas",
+    "isin": "DE000A1EWWW0",
+    "symbol": "ADS",
+    "kurs": 159.4,
+    "waehrung": "EUR",
+    "veraenderung_pct": -1.76,
+    "zeit": "2026-12-15 15:11:19"
    }
   ],
   "Dow Jones": [
    {
-    "name": "McDonald's",
-    "isin": "US5801351017",
-    "symbol": "MCD",
-    "kurs": 287.52,
+    "name": "Amazon",
+    "isin": "US0231351067",
+    "symbol": "AMZN",
+    "kurs": 259.2375,
     "waehrung": "USD",
-    "veraenderung_pct": 1.32,
-    "zeit": "2026-12-14 22:00:02"
-   },
-   {
-    "name": "Cisco Systems",
-    "isin": "US17275R1023",
-    "symbol": "CSCO",
-    "kurs": 119.01,
-    "waehrung": "USD",
-    "veraenderung_pct": 1.22,
-    "zeit": "2026-12-14 22:00:00"
-   },
-   {
-    "name": "Nike",
-    "isin": "US6541061031",
-    "symbol": "NKE",
-    "kurs": 34.52,
-    "waehrung": "USD",
-    "veraenderung_pct": 1.05,
-    "zeit": "2026-12-14 22:00:02"
-   },
-   {
-    "name": "Amgen",
-    "isin": "US0311621009",
-    "symbol": "AMGN",
-    "kurs": 474.83,
-    "waehrung": "USD",
-    "veraenderung_pct": 0.53,
-    "zeit": "2026-12-14 22:00:00"
-   },
-   {
-    "name": "Caterpillar",
-    "isin": "US1491231015",
-    "symbol": "CAT",
-    "kurs": 532.2,
-    "waehrung": "USD",
-    "veraenderung_pct": 0.42,
-    "zeit": "2026-12-14 22:00:02"
-   },
-   {
-    "name": "Boeing",
-    "isin": "US0970231058",
-    "symbol": "BA",
-    "kurs": 151.17,
-    "waehrung": "USD",
-    "veraenderung_pct": -5.44,
-    "zeit": "2026-12-14 22:00:02"
-   },
-   {
-    "name": "Nvidia",
-    "isin": "US67066G1040",
-    "symbol": "NVDA",
-    "kurs": 123.62,
-    "waehrung": "USD",
-    "veraenderung_pct": -3.07,
-    "zeit": "2026-12-14 22:00:00"
-   },
-   {
-    "name": "JP Morgan Chase",
-    "isin": "US46625H1005",
-    "symbol": "JPM",
-    "kurs": 294.09,
-    "waehrung": "USD",
-    "veraenderung_pct": -2.91,
-    "zeit": "2026-12-14 22:00:03"
-   },
-   {
-    "name": "3M",
-    "isin": "US88579Y1010",
-    "symbol": "MMM",
-    "kurs": 181.51,
-    "waehrung": "USD",
-    "veraenderung_pct": -2.7,
-    "zeit": "2026-12-14 22:01:16"
+    "veraenderung_pct": 2.35,
+    "zeit": "2026-12-15 15:30:09"
    },
    {
     "name": "Microsoft",
     "isin": "US5949181045",
     "symbol": "MSFT",
-    "kurs": 428.19,
+    "kurs": 435.56,
     "waehrung": "USD",
-    "veraenderung_pct": -2.66,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": 1.72,
+    "zeit": "2026-12-15 15:30:08"
+   },
+   {
+    "name": "Cisco Systems",
+    "isin": "US17275R1023",
+    "symbol": "CSCO",
+    "kurs": 120.845,
+    "waehrung": "USD",
+    "veraenderung_pct": 1.54,
+    "zeit": "2026-12-15 15:30:07"
+   },
+   {
+    "name": "Walt Disney",
+    "isin": "US2546871060",
+    "symbol": "DIS",
+    "kurs": 134.05,
+    "waehrung": "USD",
+    "veraenderung_pct": 1.39,
+    "zeit": "2026-12-15 15:30:03"
+   },
+   {
+    "name": "Alphabet A (Google)",
+    "isin": "US02079K3059",
+    "symbol": "GOOGL",
+    "kurs": 269.7234,
+    "waehrung": "USD",
+    "veraenderung_pct": 1.18,
+    "zeit": "2026-12-15 15:30:09"
+   },
+   {
+    "name": "JP Morgan Chase",
+    "isin": "US46625H1005",
+    "symbol": "JPM",
+    "kurs": 292.454,
+    "waehrung": "USD",
+    "veraenderung_pct": -0.56,
+    "zeit": "2026-12-15 15:30:06"
+   },
+   {
+    "name": "IBM",
+    "isin": "US4592001014",
+    "symbol": "IBM",
+    "kurs": 269.51,
+    "waehrung": "USD",
+    "veraenderung_pct": -0.46,
+    "zeit": "2026-12-15 15:30:05"
+   },
+   {
+    "name": "Nvidia",
+    "isin": "US67066G1040",
+    "symbol": "NVDA",
+    "kurs": 123.17,
+    "waehrung": "USD",
+    "veraenderung_pct": -0.36,
+    "zeit": "2026-12-15 15:30:09"
+   },
+   {
+    "name": "Amgen",
+    "isin": "US0311621009",
+    "symbol": "AMGN",
+    "kurs": 474.04,
+    "waehrung": "USD",
+    "veraenderung_pct": -0.17,
+    "zeit": "2026-12-15 15:30:05"
+   },
+   {
+    "name": "American Express",
+    "isin": "US0258161092",
+    "symbol": "AXP",
+    "kurs": 299.8,
+    "waehrung": "USD",
+    "veraenderung_pct": -0.1,
+    "zeit": "2026-12-15 15:30:06"
    }
   ],
   "Nasdaq 100": [
    {
-    "name": "Datadog",
-    "isin": "US23804L1035",
-    "symbol": "DDOG",
-    "kurs": 176.0,
+    "name": "Nebius",
+    "isin": "NL0009805522",
+    "symbol": "NBIS",
+    "kurs": 88.2,
     "waehrung": "USD",
-    "veraenderung_pct": 6.44,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": 4.5,
+    "zeit": "2026-12-15 15:30:12"
    },
    {
-    "name": "Constellation Energy",
-    "isin": "US21037T1097",
-    "symbol": "CEG",
-    "kurs": 235.7,
+    "name": "CoreWeave",
+    "isin": "US21873S1087",
+    "symbol": "CRWV",
+    "kurs": 41.23,
     "waehrung": "USD",
-    "veraenderung_pct": 4.32,
-    "zeit": "2026-12-14 22:00:00"
-   },
-   {
-    "name": "Synopsys",
-    "isin": "US8716071076",
-    "symbol": "SNPS",
-    "kurs": 453.55,
-    "waehrung": "USD",
-    "veraenderung_pct": 4.26,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": 4.25,
+    "zeit": "2026-12-15 15:30:12"
    },
    {
     "name": "Tesla",
     "isin": "US88160R1014",
     "symbol": "TSLA",
-    "kurs": 362.57,
+    "kurs": 376.85,
     "waehrung": "USD",
-    "veraenderung_pct": 3.84,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": 3.94,
+    "zeit": "2026-12-15 15:30:12"
    },
    {
-    "name": "Western Digital",
-    "isin": "US9581021055",
-    "symbol": "WDC",
-    "kurs": 315.35,
+    "name": "Astera Labs",
+    "isin": "US04626A1034",
+    "symbol": "ALAB",
+    "kurs": 190.995,
     "waehrung": "USD",
-    "veraenderung_pct": 3.77,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": 3.61,
+    "zeit": "2026-12-15 15:30:12"
+   },
+   {
+    "name": "Booking Holdings",
+    "isin": "US09857L1089",
+    "symbol": "BKNG",
+    "kurs": 156.42,
+    "waehrung": "USD",
+    "veraenderung_pct": 3.32,
+    "zeit": "2026-12-15 15:30:12"
+   },
+   {
+    "name": "Strategy (ehem. MicroStrategy)",
+    "isin": "US5949724083",
+    "symbol": "MSTR",
+    "kurs": 58.11,
+    "waehrung": "USD",
+    "veraenderung_pct": -1.59,
+    "zeit": "2026-12-15 15:30:11"
    },
    {
     "name": "Take Two Interactive Software",
     "isin": "US8740541094",
     "symbol": "TTWO",
-    "kurs": 210.15,
+    "kurs": 208.5,
     "waehrung": "USD",
-    "veraenderung_pct": -9.4,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": -0.79,
+    "zeit": "2026-12-15 15:30:12"
    },
    {
-    "name": "Pinduoduo (PDD Holdings, Temu)",
-    "isin": "US7223041028",
-    "symbol": "PDD",
-    "kurs": 86.08,
+    "name": "Diamondback Energy",
+    "isin": "US25278X1090",
+    "symbol": "FANG",
+    "kurs": 164.65,
     "waehrung": "USD",
-    "veraenderung_pct": -5.94,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": -0.71,
+    "zeit": "2026-12-15 15:30:09"
    },
    {
-    "name": "Monolithic Power Systems",
-    "isin": "US6098391054",
-    "symbol": "MPWR",
-    "kurs": 1288.3,
+    "name": "Adobe",
+    "isin": "US00724F1012",
+    "symbol": "ADBE",
+    "kurs": 203.57,
     "waehrung": "USD",
-    "veraenderung_pct": -5.36,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": -0.66,
+    "zeit": "2026-12-15 15:30:12"
    },
    {
-    "name": "Intel",
-    "isin": "US4581401001",
-    "symbol": "INTC",
-    "kurs": 51.86,
+    "name": "Baker Hughes",
+    "isin": "US05722G1004",
+    "symbol": "BKR",
+    "kurs": 44.335,
     "waehrung": "USD",
-    "veraenderung_pct": -5.11,
-    "zeit": "2026-12-14 22:00:00"
-   },
-   {
-    "name": "Texas Instruments",
-    "isin": "US8825081040",
-    "symbol": "TXN",
-    "kurs": 261.85,
-    "waehrung": "USD",
-    "veraenderung_pct": -5.08,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": -0.64,
+    "zeit": "2026-12-15 15:30:12"
    }
   ],
   "S&P 500": [
    {
-    "name": "Skydance (Paramount)",
-    "isin": "US69932A2042",
-    "symbol": "SKYD",
-    "kurs": 7.74,
+    "name": "Oracle",
+    "isin": "US68389X1054",
+    "symbol": "ORCL",
+    "kurs": 102.608,
     "waehrung": "USD",
-    "veraenderung_pct": 9.63,
-    "zeit": "2026-12-14 22:00:02"
+    "veraenderung_pct": 4.06,
+    "zeit": "2026-12-15 15:30:09"
    },
    {
-    "name": "Datadog",
-    "isin": "US23804L1035",
-    "symbol": "DDOG",
-    "kurs": 176.0,
+    "name": "Tesla",
+    "isin": "US88160R1014",
+    "symbol": "TSLA",
+    "kurs": 376.295,
     "waehrung": "USD",
-    "veraenderung_pct": 6.44,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": 3.79,
+    "zeit": "2026-12-15 15:30:14"
    },
    {
-    "name": "PG & E",
-    "isin": "US69331C1080",
-    "symbol": "PCG",
-    "kurs": 14.43,
+    "name": "Booking Holdings",
+    "isin": "US09857L1089",
+    "symbol": "BKNG",
+    "kurs": 156.02,
     "waehrung": "USD",
-    "veraenderung_pct": 6.18,
-    "zeit": "2026-12-14 22:00:02"
+    "veraenderung_pct": 3.05,
+    "zeit": "2026-12-15 15:30:14"
    },
    {
-    "name": "Incyte",
-    "isin": "US45337C1027",
-    "symbol": "INCY",
-    "kurs": 123.46,
+    "name": "Equinix",
+    "isin": "US29444U7000",
+    "symbol": "EQIX",
+    "kurs": 1005.34,
     "waehrung": "USD",
-    "veraenderung_pct": 5.9,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": 2.75,
+    "zeit": "2026-12-15 15:30:11"
    },
    {
-    "name": "PRINCIPAL FINANCIAL GROUP",
-    "isin": "US74251V1026",
-    "symbol": "PFG",
-    "kurs": 94.12,
+    "name": "Micron Technology",
+    "isin": "US5951121038",
+    "symbol": "MU",
+    "kurs": 759.015,
     "waehrung": "USD",
-    "veraenderung_pct": 5.0,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": 2.62,
+    "zeit": "2026-12-15 15:30:14"
    },
    {
-    "name": "Take Two Interactive Software",
-    "isin": "US8740541094",
-    "symbol": "TTWO",
-    "kurs": 210.15,
+    "name": "Mettler Toledo",
+    "isin": "US5926881054",
+    "symbol": "MTD",
+    "kurs": 1616.35,
     "waehrung": "USD",
-    "veraenderung_pct": -9.4,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": -2.83,
+    "zeit": "2026-12-15 15:30:06"
    },
    {
-    "name": "Bristol-Myers Squibb",
-    "isin": "US1101221083",
-    "symbol": "BMY",
-    "kurs": 54.87,
+    "name": "Reddit",
+    "isin": "US75734B1008",
+    "symbol": "RDDT",
+    "kurs": 91.82,
     "waehrung": "USD",
-    "veraenderung_pct": -8.4,
-    "zeit": "2026-12-14 22:00:02"
+    "veraenderung_pct": -2.43,
+    "zeit": "2026-12-15 15:30:05"
    },
    {
-    "name": "Expedia",
-    "isin": "US30212P3038",
-    "symbol": "EXPE",
-    "kurs": 240.74,
+    "name": "General Motors",
+    "isin": "US37045V1008",
+    "symbol": "GM",
+    "kurs": 81.645,
     "waehrung": "USD",
-    "veraenderung_pct": -6.02,
-    "zeit": "2026-12-14 22:00:00"
+    "veraenderung_pct": -1.87,
+    "zeit": "2026-12-15 15:30:14"
    },
    {
-    "name": "CHIPOTLE MEXICAN GRILL",
-    "isin": "US1696561059",
-    "symbol": "CMG",
-    "kurs": 37.69,
+    "name": "APA",
+    "isin": "US03743Q1085",
+    "symbol": "APA",
+    "kurs": 38.875,
     "waehrung": "USD",
-    "veraenderung_pct": -5.8,
-    "zeit": "2026-12-14 22:02:32"
+    "veraenderung_pct": -1.86,
+    "zeit": "2026-12-15 15:30:11"
    },
    {
-    "name": "Boeing",
-    "isin": "US0970231058",
-    "symbol": "BA",
-    "kurs": 151.17,
+    "name": "Pfizer",
+    "isin": "US7170811035",
+    "symbol": "PFE",
+    "kurs": 27.46,
     "waehrung": "USD",
-    "veraenderung_pct": -5.44,
-    "zeit": "2026-12-14 22:00:02"
+    "veraenderung_pct": -1.79,
+    "zeit": "2026-12-15 15:30:10"
    }
   ]
  },
  "day_gainers": [
   {
-   "symbol": "BRVE",
-   "name": "Braveheart Bio, Inc.",
-   "kurs": 34.26,
-   "veraenderung_pct": 24.45,
-   "rel_volumen": 2.9,
-   "mcap_mrd": 2.8,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -1.4,
-   "perf_52w_pct": -7.6
-  },
-  {
-   "symbol": "IQMX",
-   "name": "IQM Quantum Computers Oyj",
-   "kurs": 11.25,
-   "veraenderung_pct": 20.19,
-   "rel_volumen": 10.6,
-   "mcap_mrd": 2.3,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -25.5,
-   "perf_52w_pct": -8.5
-  },
-  {
-   "symbol": "ORKA",
-   "name": "Oruka Therapeutics, Inc.",
-   "kurs": 109.37,
-   "veraenderung_pct": 16.26,
-   "rel_volumen": 5.6,
-   "mcap_mrd": 7.4,
-   "zeit": "2026-12-14 22:00:00",
+   "symbol": "RLAY",
+   "name": "Relay Therapeutics, Inc.",
+   "kurs": 22.18,
+   "veraenderung_pct": 13.28,
+   "rel_volumen": 0.4,
+   "mcap_mrd": 4.9,
+   "zeit": "2026-12-15 15:45:28",
    "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -7.8,
-   "perf_52w_pct": 212.5
+   "abstand_52w_hoch_pct": -3.1,
+   "perf_52w_pct": 130.9
   },
   {
-   "symbol": "MAAS",
-   "name": "Maase Inc.",
-   "kurs": 17.13,
-   "veraenderung_pct": 12.92,
+   "symbol": "MANE",
+   "name": "Veradermics, Incorporated",
+   "kurs": 145.805,
+   "veraenderung_pct": 13.31,
+   "rel_volumen": 0.2,
+   "mcap_mrd": 6.2,
+   "zeit": "2026-12-15 15:44:48",
+   "trend": "Aufwärtstrend",
+   "abstand_52w_hoch_pct": -6.9,
+   "perf_52w_pct": 241.1
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle Corporation",
+   "kurs": 107.96,
+   "veraenderung_pct": 9.47,
    "rel_volumen": 0.7,
-   "mcap_mrd": 7.6,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -31.2,
-   "perf_52w_pct": 241.7
-  },
-  {
-   "symbol": "PRM",
-   "name": "Perimeter Group Inc.",
-   "kurs": 31.5,
-   "veraenderung_pct": 11.5,
-   "rel_volumen": 8.5,
-   "mcap_mrd": 5.2,
-   "zeit": "2026-12-14 22:00:18",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -17.5,
-   "perf_52w_pct": 0.3
-  },
-  {
-   "symbol": "XE",
-   "name": "X-Energy, Inc.",
-   "kurs": 8.57,
-   "veraenderung_pct": 10.3,
-   "rel_volumen": 1.6,
-   "mcap_mrd": 3.5,
-   "zeit": "2026-12-14 22:00:00",
+   "mcap_mrd": 336.6,
+   "zeit": "2026-12-15 15:45:30",
    "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -76.9,
-   "perf_52w_pct": -73.4
+   "abstand_52w_hoch_pct": -56.9,
+   "perf_52w_pct": -47.7
   },
   {
-   "symbol": "COAG",
-   "name": "Hemab Therapeutics Holdings, In",
-   "kurs": 46.53,
-   "veraenderung_pct": 9.66,
-   "rel_volumen": 0.9,
-   "mcap_mrd": 2.2,
-   "zeit": "2026-12-14 22:00:01",
+   "symbol": "SYM",
+   "name": "Symbotic Inc.",
+   "kurs": 32.79,
+   "veraenderung_pct": 6.7,
+   "rel_volumen": 0.3,
+   "mcap_mrd": 19.9,
+   "zeit": "2026-12-15 15:45:27",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -55.7,
+   "perf_52w_pct": -51.0
+  },
+  {
+   "symbol": "ABVX",
+   "name": "Abivax SA",
+   "kurs": 75.77,
+   "veraenderung_pct": 6.31,
+   "rel_volumen": 0.2,
+   "mcap_mrd": 6.6,
+   "zeit": "2026-12-15 15:45:18",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -49.1,
+   "perf_52w_pct": -35.8
+  },
+  {
+   "symbol": "ARM",
+   "name": "Arm Holdings plc",
+   "kurs": 161.19,
+   "veraenderung_pct": 6.12,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 172.5,
+   "zeit": "2026-12-15 15:45:29",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -64.4,
+   "perf_52w_pct": 25.4
+  },
+  {
+   "symbol": "HSAI",
+   "name": "Hesai Group",
+   "kurs": 14.4221,
+   "veraenderung_pct": 5.74,
+   "rel_volumen": 0.4,
+   "mcap_mrd": 2.3,
+   "zeit": "2026-12-15 15:45:29",
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -50.9,
+   "perf_52w_pct": -37.0
+  },
+  {
+   "symbol": "CBRS",
+   "name": "Cerebras Systems Inc.",
+   "kurs": 107.675,
+   "veraenderung_pct": 5.53,
+   "rel_volumen": 0.2,
+   "mcap_mrd": 26.2,
+   "zeit": "2026-12-15 15:45:30",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -72.1,
+   "perf_52w_pct": -67.2
+  },
+  {
+   "symbol": "LFTO",
+   "name": "Liftoff Mobile, Inc.",
+   "kurs": 29.345,
+   "veraenderung_pct": 5.14,
+   "rel_volumen": 0.3,
+   "mcap_mrd": 5.0,
+   "zeit": "2026-12-15 15:45:29",
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -2.5,
+   "perf_52w_pct": -1.9
+  },
+  {
+   "symbol": "NET",
+   "name": "Cloudflare, Inc.",
+   "kurs": 324.99,
+   "veraenderung_pct": 4.34,
+   "rel_volumen": 0.6,
+   "mcap_mrd": 116.5,
+   "zeit": "2026-12-15 15:45:29",
    "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -16.0,
-   "perf_52w_pct": 24.8
-  },
-  {
-   "symbol": "SKYD",
-   "name": "Skydance Corporation",
-   "kurs": 7.74,
-   "veraenderung_pct": 9.63,
-   "rel_volumen": 1.5,
-   "mcap_mrd": 39.0,
-   "zeit": "2026-12-14 22:00:02",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -45.1,
-   "perf_52w_pct": -49.5
-  },
-  {
-   "symbol": "LQDA",
-   "name": "Liquidia Corporation",
-   "kurs": 65.99,
-   "veraenderung_pct": 8.22,
-   "rel_volumen": 0.7,
-   "mcap_mrd": 5.9,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -29.5,
-   "perf_52w_pct": 78.4
-  },
-  {
-   "symbol": "LNC",
-   "name": "Lincoln National Corporation",
-   "kurs": 36.74,
-   "veraenderung_pct": 7.36,
-   "rel_volumen": 2.4,
-   "mcap_mrd": 7.0,
-   "zeit": "2026-12-14 22:00:02",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -22.9,
-   "perf_52w_pct": -24.3
+   "abstand_52w_hoch_pct": -16.5,
+   "perf_52w_pct": 57.7
   }
  ],
  "day_losers": [
   {
-   "symbol": "USAR",
-   "name": "USA Rare Earth, Inc.",
-   "kurs": 5.41,
-   "veraenderung_pct": -15.2,
-   "rel_volumen": 3.4,
-   "mcap_mrd": 2.0,
-   "zeit": "2026-12-14 22:00:01",
+   "symbol": "SHG",
+   "name": "Shinhan Financial Group Co Ltd",
+   "kurs": 59.96,
+   "veraenderung_pct": -6.56,
+   "rel_volumen": 0.2,
+   "mcap_mrd": 27.8,
+   "zeit": "2026-12-15 15:45:01",
    "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -83.5,
-   "perf_52w_pct": -57.1
+   "abstand_52w_hoch_pct": -29.9,
+   "perf_52w_pct": 22.9
+  },
+  {
+   "symbol": "KB",
+   "name": "KB Financial Group Inc",
+   "kurs": 100.68,
+   "veraenderung_pct": -6.52,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 35.0,
+   "zeit": "2026-12-15 15:45:28",
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -24.5,
+   "perf_52w_pct": 28.1
+  },
+  {
+   "symbol": "RCUS",
+   "name": "Arcus Biosciences, Inc.",
+   "kurs": 16.14,
+   "veraenderung_pct": -4.89,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 2.3,
+   "zeit": "2026-12-15 15:45:29",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -49.1,
+   "perf_52w_pct": -23.6
+  },
+  {
+   "symbol": "ACI",
+   "name": "Albertsons Companies, Inc.",
+   "kurs": 11.225,
+   "veraenderung_pct": -5.79,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 5.3,
+   "zeit": "2026-12-15 15:45:30",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -40.4,
+   "perf_52w_pct": -31.8
   },
   {
    "symbol": "SLS",
    "name": "SELLAS Life Sciences Group, Inc",
-   "kurs": 14.155,
-   "veraenderung_pct": -14.52,
-   "rel_volumen": 1.6,
-   "mcap_mrd": 3.1,
-   "zeit": "2026-12-14 22:00:00",
-   "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -43.1,
-   "perf_52w_pct": 711.8
-  },
-  {
-   "symbol": "TTWO",
-   "name": "Take-Two Interactive Software, ",
-   "kurs": 210.15,
-   "veraenderung_pct": -9.4,
-   "rel_volumen": 1.4,
-   "mcap_mrd": 39.3,
-   "zeit": "2026-12-14 22:00:00",
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -21.0,
-   "perf_52w_pct": -5.2
-  },
-  {
-   "symbol": "LKFT",
-   "name": "Lakefront Biotherapeutics",
-   "kurs": 31.98,
-   "veraenderung_pct": -9.3,
-   "rel_volumen": 4.7,
-   "mcap_mrd": 2.0,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -18.6,
-   "perf_52w_pct": 13.3
-  },
-  {
-   "symbol": "BMY",
-   "name": "Bristol-Myers Squibb Company",
-   "kurs": 54.87,
-   "veraenderung_pct": -8.4,
-   "rel_volumen": 3.9,
-   "mcap_mrd": 112.2,
-   "zeit": "2026-12-14 22:00:02",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -20.1,
-   "perf_52w_pct": 10.3
-  },
-  {
-   "symbol": "CRSP",
-   "name": "CRISPR Therapeutics AG",
-   "kurs": 39.43,
-   "veraenderung_pct": -8.26,
-   "rel_volumen": 2.5,
-   "mcap_mrd": 3.8,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -37.9,
-   "perf_52w_pct": -23.6
-  },
-  {
-   "symbol": "USLM",
-   "name": "United States Lime & Minerals, ",
-   "kurs": 103.0,
-   "veraenderung_pct": -7.82,
-   "rel_volumen": 3.0,
-   "mcap_mrd": 3.0,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -27.2,
-   "perf_52w_pct": -10.7
-  },
-  {
-   "symbol": "NWL",
-   "name": "Newell Brands Inc.",
-   "kurs": 5.17,
-   "veraenderung_pct": -7.6,
-   "rel_volumen": 1.3,
-   "mcap_mrd": 2.2,
-   "zeit": "2026-12-14 22:00:00",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -27.9,
-   "perf_52w_pct": 48.5
-  },
-  {
-   "symbol": "ECO",
-   "name": "Okeanis Eco Tankers Corp.",
-   "kurs": 73.43,
-   "veraenderung_pct": -7.58,
-   "rel_volumen": 1.3,
+   "kurs": 13.4,
+   "veraenderung_pct": -5.34,
+   "rel_volumen": 0.1,
    "mcap_mrd": 2.9,
-   "zeit": "2026-12-14 22:00:02",
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -28.4,
-   "perf_52w_pct": 122.6
+   "zeit": "2026-12-15 15:45:29",
+   "trend": "Aufwärtstrend",
+   "abstand_52w_hoch_pct": -46.2,
+   "perf_52w_pct": 543.6
   },
   {
-   "symbol": "FRO",
-   "name": "Frontline Plc",
-   "kurs": 41.56,
-   "veraenderung_pct": -7.11,
-   "rel_volumen": 1.0,
-   "mcap_mrd": 9.3,
-   "zeit": "2026-12-14 22:00:02",
+   "symbol": "VIRT",
+   "name": "Virtu Financial, Inc.",
+   "kurs": 52.38,
+   "veraenderung_pct": -5.62,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 11.4,
+   "zeit": "2026-12-15 15:45:30",
    "trend": "gemischt",
-   "abstand_52w_hoch_pct": -30.4,
-   "perf_52w_pct": 96.7
+   "abstand_52w_hoch_pct": -23.8,
+   "perf_52w_pct": 64.0
+  },
+  {
+   "symbol": "PARR",
+   "name": "Par Pacific Holdings, Inc. Comm",
+   "kurs": 57.46,
+   "veraenderung_pct": -4.69,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 2.9,
+   "zeit": "2026-12-15 15:45:06",
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -36.7,
+   "perf_52w_pct": 54.7
+  },
+  {
+   "symbol": "RDDT",
+   "name": "Reddit, Inc.",
+   "kurs": 89.7,
+   "veraenderung_pct": -4.66,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 17.3,
+   "zeit": "2026-12-15 15:45:28",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -66.0,
+   "perf_52w_pct": -58.0
+  },
+  {
+   "symbol": "TTAN",
+   "name": "ServiceTitan, Inc.",
+   "kurs": 69.195,
+   "veraenderung_pct": -4.49,
+   "rel_volumen": 0.0,
+   "mcap_mrd": 6.7,
+   "zeit": "2026-12-15 15:45:22",
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -37.9,
+   "perf_52w_pct": -31.1
+  },
+  {
+   "symbol": "OKLO",
+   "name": "Oklo Inc.",
+   "kurs": 17.91,
+   "veraenderung_pct": -2.61,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 3.5,
+   "zeit": "2026-12-15 15:45:27",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -84.5,
+   "perf_52w_pct": -78.0
   }
  ],
  "most_actives": [
   {
-   "symbol": "NVDA",
-   "name": "NVIDIA Corporation",
-   "kurs": 123.62,
-   "veraenderung_pct": -3.07,
-   "rel_volumen": 1.0,
-   "mcap_mrd": 2966.9,
-   "zeit": "2026-12-14 22:00:00",
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -49.2,
-   "perf_52w_pct": -27.7
-  },
-  {
    "symbol": "ANT",
    "name": "Anthropic, PBC",
-   "kurs": 123.21,
-   "veraenderung_pct": 1.29,
-   "rel_volumen": 0.6,
-   "mcap_mrd": 1646.9,
-   "zeit": "2026-12-14 22:00:01",
+   "kurs": 128.4144,
+   "veraenderung_pct": 4.22,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 1716.5,
+   "zeit": "2026-12-15 15:45:31",
    "trend": "gemischt",
-   "abstand_52w_hoch_pct": -6.1,
-   "perf_52w_pct": 25.2
+   "abstand_52w_hoch_pct": -2.1,
+   "perf_52w_pct": 26.8
   },
   {
-   "symbol": "SPCX",
-   "name": "Space Exploration Technologies ",
-   "kurs": 146.95,
-   "veraenderung_pct": 1.51,
-   "rel_volumen": 1.1,
-   "mcap_mrd": 1995.7,
-   "zeit": "2026-12-14 22:00:00",
-   "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -34.9,
-   "perf_52w_pct": -10.1
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "kurs": 123.279,
+   "veraenderung_pct": -0.28,
+   "rel_volumen": 0.2,
+   "mcap_mrd": 2958.7,
+   "zeit": "2026-12-15 15:45:31",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -49.3,
+   "perf_52w_pct": -30.4
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle Corporation",
+   "kurs": 107.9837,
+   "veraenderung_pct": 9.49,
+   "rel_volumen": 0.7,
+   "mcap_mrd": 336.7,
+   "zeit": "2026-12-15 15:45:31",
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -56.8,
+   "perf_52w_pct": -47.7
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk Corporation",
-   "kurs": 86.2,
-   "veraenderung_pct": 0.71,
-   "rel_volumen": 1.1,
-   "mcap_mrd": 98.1,
-   "zeit": "2026-12-14 22:00:00",
+   "kurs": 86.82,
+   "veraenderung_pct": 0.72,
+   "rel_volumen": 0.2,
+   "mcap_mrd": 98.8,
+   "zeit": "2026-12-15 15:45:31",
    "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -70.7,
-   "perf_52w_pct": 239.2
+   "abstand_52w_hoch_pct": -70.5,
+   "perf_52w_pct": 229.5
   },
   {
-   "symbol": "NIO",
-   "name": "NIO Inc.",
-   "kurs": 2.76,
-   "veraenderung_pct": 4.94,
-   "rel_volumen": 2.3,
-   "mcap_mrd": 6.9,
-   "zeit": "2026-12-14 22:01:56",
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -60.6,
-   "perf_52w_pct": -47.3
+   "symbol": "SPCX",
+   "name": "Space Exploration Technologies ",
+   "kurs": 149.4,
+   "veraenderung_pct": 1.67,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 2029.0,
+   "zeit": "2026-12-15 15:45:32",
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -33.8,
+   "perf_52w_pct": -8.7
   },
   {
-   "symbol": "INTC",
-   "name": "Intel Corporation",
-   "kurs": 51.86,
-   "veraenderung_pct": -5.11,
-   "rel_volumen": 0.7,
-   "mcap_mrd": 275.6,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -63.6,
-   "perf_52w_pct": 45.7
+   "symbol": "PFE",
+   "name": "Pfizer, Inc.",
+   "kurs": 27.045,
+   "veraenderung_pct": -3.2,
+   "rel_volumen": 0.4,
+   "mcap_mrd": 154.2,
+   "zeit": "2026-12-15 15:45:31",
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -14.0,
+   "perf_52w_pct": 9.5
   },
   {
    "symbol": "IREN",
    "name": "IREN LIMITED",
-   "kurs": 11.54,
-   "veraenderung_pct": -4.31,
-   "rel_volumen": 1.3,
-   "mcap_mrd": 4.9,
-   "zeit": "2026-12-14 22:00:01",
+   "kurs": 11.995,
+   "veraenderung_pct": 3.94,
+   "rel_volumen": 0.2,
+   "mcap_mrd": 5.1,
+   "zeit": "2026-12-15 15:45:31",
    "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -83.7,
-   "perf_52w_pct": -66.0
+   "abstand_52w_hoch_pct": -83.0,
+   "perf_52w_pct": -68.5
   },
   {
-   "symbol": "STLA",
-   "name": "Stellantis N.V.",
-   "kurs": 3.07,
-   "veraenderung_pct": -8.08,
-   "rel_volumen": 2.0,
-   "mcap_mrd": 8.9,
-   "zeit": "2026-12-14 22:00:03",
+   "symbol": "CRWV",
+   "name": "CoreWeave, Inc.",
+   "kurs": 41.3172,
+   "veraenderung_pct": 4.47,
+   "rel_volumen": 0.2,
+   "mcap_mrd": 23.3,
+   "zeit": "2026-12-15 15:45:32",
    "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -74.4,
-   "perf_52w_pct": -72.0
+   "abstand_52w_hoch_pct": -70.1,
+   "perf_52w_pct": -43.1
   },
   {
-   "symbol": "GRAB",
-   "name": "Grab Holdings Limited",
-   "kurs": 2.8,
-   "veraenderung_pct": 0.36,
-   "rel_volumen": 0.9,
-   "mcap_mrd": 11.3,
-   "zeit": "2026-12-14 22:00:01",
+   "symbol": "INTC",
+   "name": "Intel Corporation",
+   "kurs": 52.84,
+   "veraenderung_pct": 1.89,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 280.8,
+   "zeit": "2026-12-15 15:45:31",
    "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -47.8,
-   "perf_52w_pct": -44.4
+   "abstand_52w_hoch_pct": -62.9,
+   "perf_52w_pct": 39.0
   },
   {
-   "symbol": "WULF",
-   "name": "TeraWulf Inc.",
-   "kurs": 8.71,
-   "veraenderung_pct": -5.74,
-   "rel_volumen": 1.5,
-   "mcap_mrd": 4.4,
-   "zeit": "2026-12-14 22:00:00",
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -70.8,
+   "symbol": "TSLA",
+   "name": "Tesla, Inc.",
+   "kurs": 377.3874,
+   "veraenderung_pct": 4.09,
+   "rel_volumen": 0.2,
+   "mcap_mrd": 1491.7,
+   "zeit": "2026-12-15 15:45:31",
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -24.3,
    "perf_52w_pct": -26.0
   }
  ],
@@ -1202,287 +1184,277 @@
   {
    "symbol": "ORCL",
    "name": "Oracle Corporation",
-   "kurs": 98.6,
+   "kurs": 107.924,
    "waehrung": "USD",
-   "veraenderung_pct": 1.46,
+   "veraenderung_pct": 9.46,
    "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -60.3,
-   "perf_1m_pct": -22.4,
-   "perf_3m_pct": -29.7,
-   "perf_52w_pct": -46.7,
-   "zeit": "2026-12-14 22:04:46",
-   "quelle": "viel gesucht"
-  },
-  {
-   "symbol": "CMG",
-   "name": "Chipotle Mexican Grill, Inc.",
-   "kurs": 37.69,
-   "waehrung": "USD",
-   "veraenderung_pct": -5.8,
-   "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -7.8,
-   "perf_1m_pct": 7.2,
-   "perf_3m_pct": 8.2,
-   "perf_52w_pct": 4.9,
-   "zeit": "2026-12-14 22:02:32",
-   "quelle": "viel gesucht"
-  },
-  {
-   "symbol": "BMY",
-   "name": "Bristol-Myers Squibb Company",
-   "kurs": 54.87,
-   "waehrung": "USD",
-   "veraenderung_pct": -8.4,
-   "trend": "gemischt",
-   "abstand_52w_hoch_pct": -19.4,
-   "perf_1m_pct": -12.0,
-   "perf_3m_pct": -13.9,
-   "perf_52w_pct": 1.1,
-   "zeit": "2026-12-14 22:00:02",
+   "abstand_52w_hoch_pct": -56.5,
+   "perf_1m_pct": -13.9,
+   "perf_3m_pct": -24.6,
+   "perf_52w_pct": -41.6,
+   "zeit": "2026-12-15 15:45:32",
    "quelle": "viel gesucht"
   },
   {
    "symbol": "NET",
    "name": "Cloudflare, Inc.",
-   "kurs": 311.54,
+   "kurs": 325.0,
    "waehrung": "USD",
-   "veraenderung_pct": 0.68,
+   "veraenderung_pct": 4.32,
+   "trend": "Aufwärtstrend",
+   "abstand_52w_hoch_pct": -15.4,
+   "perf_1m_pct": 6.3,
+   "perf_3m_pct": 0.1,
+   "perf_52w_pct": 65.2,
+   "zeit": "2026-12-15 15:45:32",
+   "quelle": "viel gesucht"
+  },
+  {
+   "symbol": "CMG",
+   "name": "Chipotle Mexican Grill, Inc.",
+   "kurs": 38.04,
+   "waehrung": "USD",
+   "veraenderung_pct": 0.93,
+   "trend": "Aufwärtstrend",
+   "abstand_52w_hoch_pct": -6.9,
+   "perf_1m_pct": 7.8,
+   "perf_3m_pct": 12.9,
+   "perf_52w_pct": 5.8,
+   "zeit": "2026-12-15 15:45:33",
+   "quelle": "viel gesucht"
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla, Inc.",
+   "kurs": 377.4,
+   "waehrung": "USD",
+   "veraenderung_pct": 4.09,
    "trend": "gemischt",
-   "abstand_52w_hoch_pct": -18.9,
-   "perf_1m_pct": -2.2,
-   "perf_3m_pct": -4.8,
-   "perf_52w_pct": 58.4,
-   "zeit": "2026-12-14 22:02:46",
+   "abstand_52w_hoch_pct": -23.0,
+   "perf_1m_pct": -3.3,
+   "perf_3m_pct": 5.4,
+   "perf_52w_pct": -20.6,
+   "zeit": "2026-12-15 15:45:35",
    "quelle": "viel gesucht"
   },
   {
-   "symbol": "MSTR",
-   "name": "Strategy Inc",
-   "kurs": 59.05,
+   "symbol": "ABSI",
+   "name": "Absci Corporation",
+   "kurs": 7.76,
    "waehrung": "USD",
-   "veraenderung_pct": -1.85,
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -69.9,
-   "perf_1m_pct": -48.4,
-   "perf_3m_pct": -54.4,
-   "perf_52w_pct": -63.6,
-   "zeit": "2026-12-14 22:00:01",
+   "veraenderung_pct": -24.51,
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -35.9,
+   "perf_1m_pct": -8.2,
+   "perf_3m_pct": -3.5,
+   "perf_52w_pct": 128.9,
+   "zeit": "2026-12-15 15:45:36",
    "quelle": "viel gesucht"
   },
   {
-   "symbol": "BA",
-   "name": "The Boeing Company",
-   "kurs": 151.17,
+   "symbol": "KOD",
+   "name": "Kodiak Sciences Inc.",
+   "kurs": 124.27,
    "waehrung": "USD",
-   "veraenderung_pct": -5.44,
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -40.0,
-   "perf_1m_pct": -11.9,
-   "perf_3m_pct": -27.9,
-   "perf_52w_pct": -26.4,
-   "zeit": "2026-12-14 22:00:02",
+   "veraenderung_pct": 4.39,
+   "trend": "Aufwärtstrend",
+   "abstand_52w_hoch_pct": 0.0,
+   "perf_1m_pct": 11.8,
+   "perf_3m_pct": 279.2,
+   "perf_52w_pct": 439.8,
+   "zeit": "2026-12-15 15:45:36",
+   "quelle": "viel gesucht"
+  },
+  {
+   "symbol": "SPWH",
+   "name": "Sportsman's Warehouse Holdings, Inc.",
+   "kurs": 2.825,
+   "waehrung": "USD",
+   "veraenderung_pct": 103.24,
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -0.0,
+   "perf_1m_pct": 139.4,
+   "perf_3m_pct": 156.8,
+   "perf_52w_pct": 88.3,
+   "zeit": "2026-12-15 15:45:32",
+   "quelle": "viel gesucht"
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "kurs": 256.738,
+   "waehrung": "USD",
+   "veraenderung_pct": 1.37,
+   "trend": "Aufwärtstrend",
+   "abstand_52w_hoch_pct": -9.6,
+   "perf_1m_pct": -3.7,
+   "perf_3m_pct": 4.4,
+   "perf_52w_pct": 15.4,
+   "zeit": "2026-12-15 15:45:38",
    "quelle": "viel gesucht"
   },
   {
    "symbol": "USAR",
    "name": "USA Rare Earth, Inc.",
-   "kurs": 5.41,
+   "kurs": 5.13,
    "waehrung": "USD",
-   "veraenderung_pct": -15.2,
+   "veraenderung_pct": -5.18,
    "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -82.4,
-   "perf_1m_pct": -33.0,
-   "perf_3m_pct": -64.9,
-   "perf_52w_pct": -63.6,
-   "zeit": "2026-12-14 22:00:01",
+   "abstand_52w_hoch_pct": -83.3,
+   "perf_1m_pct": -37.1,
+   "perf_3m_pct": -66.0,
+   "perf_52w_pct": -65.5,
+   "zeit": "2026-12-15 15:45:38",
    "quelle": "viel gesucht"
   },
   {
-   "symbol": "ORKA",
-   "name": "Oruka Therapeutics, Inc.",
-   "kurs": 109.37,
+   "symbol": "PFE",
+   "name": "Pfizer Inc.",
+   "kurs": 27.005,
    "waehrung": "USD",
-   "veraenderung_pct": 16.26,
-   "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -3.3,
-   "perf_1m_pct": 4.2,
-   "perf_3m_pct": 18.6,
-   "perf_52w_pct": 263.4,
-   "zeit": "2026-12-14 22:00:00",
-   "quelle": "viel gesucht"
-  },
-  {
-   "symbol": "KODK",
-   "name": "Eastman Kodak Company",
-   "kurs": 9.17,
-   "waehrung": "USD",
-   "veraenderung_pct": 11.42,
+   "veraenderung_pct": -3.42,
    "trend": "gemischt",
-   "abstand_52w_hoch_pct": -36.8,
-   "perf_1m_pct": 7.9,
-   "perf_3m_pct": -0.2,
-   "perf_52w_pct": 8.8,
-   "zeit": "2026-12-14 22:00:03",
+   "abstand_52w_hoch_pct": -12.3,
+   "perf_1m_pct": -6.5,
+   "perf_3m_pct": -1.7,
+   "perf_52w_pct": 2.2,
+   "zeit": "2026-12-15 15:45:37",
    "quelle": "viel gesucht"
   },
   {
-   "symbol": "DJT",
-   "name": "Trump Media & Technology Group Corp.",
-   "kurs": 3.05,
+   "symbol": "RLAY",
+   "name": "Relay Therapeutics, Inc.",
+   "kurs": 22.12,
    "waehrung": "USD",
-   "veraenderung_pct": -4.09,
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -81.0,
-   "perf_1m_pct": -38.6,
-   "perf_3m_pct": -64.5,
-   "perf_52w_pct": -70.8,
-   "zeit": "2026-12-14 22:00:01",
-   "quelle": "viel gesucht"
-  },
-  {
-   "symbol": "TTWO",
-   "name": "Take-Two Interactive Software, Inc.",
-   "kurs": 210.15,
-   "waehrung": "USD",
-   "veraenderung_pct": -9.4,
-   "trend": "Abwärtstrend",
-   "abstand_52w_hoch_pct": -18.7,
-   "perf_1m_pct": -7.4,
-   "perf_3m_pct": -0.8,
-   "perf_52w_pct": -14.1,
-   "zeit": "2026-12-14 22:00:00",
-   "quelle": "viel gesucht"
-  },
-  {
-   "symbol": "CSCO",
-   "name": "Cisco Systems, Inc.",
-   "kurs": 119.01,
-   "waehrung": "USD",
-   "veraenderung_pct": 1.22,
+   "veraenderung_pct": 12.97,
    "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -8.5,
-   "perf_1m_pct": 16.7,
-   "perf_3m_pct": 8.1,
-   "perf_52w_pct": 52.1,
-   "zeit": "2026-12-14 22:00:01",
+   "abstand_52w_hoch_pct": -0.0,
+   "perf_1m_pct": 22.3,
+   "perf_3m_pct": 17.4,
+   "perf_52w_pct": 160.8,
+   "zeit": "2026-12-15 15:45:38",
+   "quelle": "viel gesucht"
+  },
+  {
+   "symbol": "PLAY",
+   "name": "Dave & Buster's Entertainment, Inc.",
+   "kurs": 5.3,
+   "waehrung": "USD",
+   "veraenderung_pct": 3.92,
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -75.0,
+   "perf_1m_pct": -33.9,
+   "perf_3m_pct": -22.7,
+   "perf_52w_pct": -72.9,
+   "zeit": "2026-12-15 15:45:27",
+   "quelle": "viel gesucht"
+  },
+  {
+   "symbol": "SNOW",
+   "name": "Snowflake Inc.",
+   "kurs": 282.22,
+   "waehrung": "USD",
+   "veraenderung_pct": 1.48,
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -23.5,
+   "perf_1m_pct": -3.0,
+   "perf_3m_pct": -14.7,
+   "perf_52w_pct": 31.1,
+   "zeit": "2026-12-15 15:45:40",
+   "quelle": "viel gesucht"
+  },
+  {
+   "symbol": "RDDT",
+   "name": "Reddit, Inc.",
+   "kurs": 89.86,
+   "waehrung": "USD",
+   "veraenderung_pct": -4.52,
+   "trend": "Abwärtstrend",
+   "abstand_52w_hoch_pct": -65.3,
+   "perf_1m_pct": -8.7,
+   "perf_3m_pct": -43.0,
+   "perf_52w_pct": -58.9,
+   "zeit": "2026-12-15 15:45:40",
+   "quelle": "viel gesucht"
+  },
+  {
+   "symbol": "DDOG",
+   "name": "Datadog, Inc.",
+   "kurs": 176.875,
+   "waehrung": "USD",
+   "veraenderung_pct": 0.5,
+   "trend": "gemischt",
+   "abstand_52w_hoch_pct": -39.7,
+   "perf_1m_pct": -4.0,
+   "perf_3m_pct": -23.4,
+   "perf_52w_pct": 24.5,
+   "zeit": "2026-12-15 15:45:37",
    "quelle": "viel gesucht"
   },
   {
    "symbol": "ANET",
    "name": "Arista Networks, Inc.",
-   "kurs": 189.23,
-   "veraenderung_pct": -0.17,
-   "rel_volumen": 0.9,
-   "mcap_mrd": 239.1,
-   "zeit": "2026-12-14 22:00:02",
+   "kurs": 190.845,
+   "veraenderung_pct": 0.89,
+   "rel_volumen": 0.1,
+   "mcap_mrd": 241.1,
+   "zeit": "2026-12-15 15:45:41",
    "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -13.0,
-   "perf_52w_pct": 50.6,
+   "abstand_52w_hoch_pct": -12.2,
+   "perf_52w_pct": 50.0,
    "quelle": "Wachstums-Tech"
-  },
-  {
-   "symbol": "UPBD",
-   "name": "Upbound Group, Inc.",
-   "kurs": 30.27,
-   "veraenderung_pct": -4.75,
-   "rel_volumen": 1.4,
-   "mcap_mrd": 1.8,
-   "zeit": "2026-12-14 22:00:00",
-   "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -7.5,
-   "perf_52w_pct": 76.0,
-   "quelle": "Aggressive Nebenwerte"
   },
   {
    "symbol": "BMBL",
    "name": "Bumble Inc.",
    "kurs": 6.0,
    "veraenderung_pct": 0,
-   "rel_volumen": 0.2,
+   "rel_volumen": 0.0,
    "mcap_mrd": 0.9,
-   "zeit": "2026-12-14 22:00:01",
+   "zeit": "2026-12-15 15:44:04",
    "trend": "Aufwärtstrend",
    "abstand_52w_hoch_pct": -0.7,
-   "perf_52w_pct": 73.4,
+   "perf_52w_pct": 70.0,
+   "quelle": "Aggressive Nebenwerte"
+  },
+  {
+   "symbol": "UPBD",
+   "name": "Upbound Group, Inc.",
+   "kurs": 30.456,
+   "veraenderung_pct": 0.61,
+   "rel_volumen": 0.0,
+   "mcap_mrd": 1.8,
+   "zeit": "2026-12-15 15:45:16",
+   "trend": "Aufwärtstrend",
+   "abstand_52w_hoch_pct": -7.0,
+   "perf_52w_pct": 68.9,
    "quelle": "Aggressive Nebenwerte"
   },
   {
    "symbol": "IRWD",
    "name": "Ironwood Pharmaceuticals, Inc.",
-   "kurs": 5.93,
-   "veraenderung_pct": 1.37,
-   "rel_volumen": 0.8,
+   "kurs": 6.07,
+   "veraenderung_pct": 2.36,
+   "rel_volumen": 0.2,
    "mcap_mrd": 1.0,
-   "zeit": "2026-12-14 22:00:01",
+   "zeit": "2026-12-15 15:45:36",
    "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -7.9,
-   "perf_52w_pct": 63.0,
-   "quelle": "Aggressive Nebenwerte"
-  },
-  {
-   "symbol": "ULCC",
-   "name": "Frontier Group Holdings, Inc.",
-   "kurs": 8.65,
-   "veraenderung_pct": -5.67,
-   "rel_volumen": 1.1,
-   "mcap_mrd": 2.0,
-   "zeit": "2026-12-14 22:00:00",
-   "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -9.9,
-   "perf_52w_pct": 59.2,
+   "abstand_52w_hoch_pct": -5.7,
+   "perf_52w_pct": 67.5,
    "quelle": "Aggressive Nebenwerte"
   },
   {
    "symbol": "PERI",
    "name": "Perion Network Ltd",
-   "kurs": 11.68,
-   "veraenderung_pct": 3.36,
-   "rel_volumen": 8.1,
+   "kurs": 11.65,
+   "veraenderung_pct": -0.26,
+   "rel_volumen": 0.1,
    "mcap_mrd": 0.4,
-   "zeit": "2026-12-14 22:00:00",
+   "zeit": "2026-12-15 15:45:37",
    "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -0.8,
-   "perf_52w_pct": 15.3,
+   "abstand_52w_hoch_pct": -1.1,
+   "perf_52w_pct": 19.3,
    "quelle": "Aggressive Nebenwerte"
-  },
-  {
-   "symbol": "FNKO",
-   "name": "Funko, Inc.",
-   "kurs": 7.1,
-   "veraenderung_pct": 8.07,
-   "rel_volumen": 1.4,
-   "mcap_mrd": 0.4,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -5.0,
-   "perf_52w_pct": 114.7,
-   "quelle": "Small-Cap-Gewinner"
-  },
-  {
-   "symbol": "TMCI",
-   "name": "Treace Medical Concepts, Inc.",
-   "kurs": 5.47,
-   "veraenderung_pct": 28.71,
-   "rel_volumen": 3.0,
-   "mcap_mrd": 0.4,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -2.8,
-   "perf_52w_pct": 53.4,
-   "quelle": "Small-Cap-Gewinner"
-  },
-  {
-   "symbol": "KMTS",
-   "name": "Kestra Medical Technologies, Lt",
-   "kurs": 28.61,
-   "veraenderung_pct": 5.18,
-   "rel_volumen": 2.8,
-   "mcap_mrd": 1.7,
-   "zeit": "2026-12-14 22:00:01",
-   "trend": "Aufwärtstrend",
-   "abstand_52w_hoch_pct": -10.6,
-   "perf_52w_pct": 2.7,
-   "quelle": "Small-Cap-Gewinner"
   }
  ],
  "earnings": {
@@ -1540,7 +1512,7 @@
    {
     "symbol": "JBL",
     "name": "Jabil Inc.",
-    "mcap_mrd": 23.9,
+    "mcap_mrd": 24.0,
     "zeit": "vorbörslich",
     "eps_erwartung": "$3.54",
     "eps_vorjahr": "$2.30"
@@ -1548,7 +1520,7 @@
    {
     "symbol": "LEN",
     "name": "Lennar Corporation",
-    "mcap_mrd": 18.1,
+    "mcap_mrd": 17.3,
     "zeit": "nachbörslich",
     "eps_erwartung": "$1.44",
     "eps_vorjahr": "$2.03"
@@ -1556,7 +1528,7 @@
    {
     "symbol": "LEN.B",
     "name": "Lennar Corporation",
-    "mcap_mrd": 18.1,
+    "mcap_mrd": 17.3,
     "zeit": "nachbörslich",
     "eps_erwartung": "",
     "eps_vorjahr": "$2.03"
@@ -1564,7 +1536,7 @@
    {
     "symbol": "TTC",
     "name": "Toro Company (The)",
-    "mcap_mrd": 9.6,
+    "mcap_mrd": 9.5,
     "zeit": "vorbörslich",
     "eps_erwartung": "$0.97",
     "eps_vorjahr": "$0.91"
@@ -1578,17 +1550,9 @@
     "eps_vorjahr": "$0.88"
    },
    {
-    "symbol": "EPAC",
-    "name": "Enerpac Tool Group Corp.",
-    "mcap_mrd": 1.8,
-    "zeit": "Zeit offen",
-    "eps_erwartung": "$0.34",
-    "eps_vorjahr": "$0.36"
-   },
-   {
     "symbol": "MLKN",
     "name": "MillerKnoll, Inc.",
-    "mcap_mrd": 1.3,
+    "mcap_mrd": 1.2,
     "zeit": "nachbörslich",
     "eps_erwartung": "$0.45",
     "eps_vorjahr": "$0.43"
@@ -1598,43 +1562,43 @@
  "krypto": [
   {
    "symbol": "BTC-EUR",
-   "kurs": 41291.82,
-   "veraenderung_pct": -2.93
+   "kurs": 41933.95,
+   "veraenderung_pct": -1.42
   },
   {
    "symbol": "ETH-EUR",
-   "kurs": 1270.03,
-   "veraenderung_pct": -1.37
+   "kurs": 1292.55,
+   "veraenderung_pct": 0.38
   },
   {
    "symbol": "SOL-EUR",
-   "kurs": 51.26,
-   "veraenderung_pct": -1.3
+   "kurs": 51.94,
+   "veraenderung_pct": 0.01
   },
   {
    "symbol": "XRP-EUR",
-   "kurs": 0.6831,
-   "veraenderung_pct": -1.5
+   "kurs": 0.6983,
+   "veraenderung_pct": 0.7
   },
   {
    "symbol": "ADA-EUR",
-   "kurs": 0.1095,
-   "veraenderung_pct": 0.03
+   "kurs": 0.11242,
+   "veraenderung_pct": 2.7
   },
   {
    "symbol": "DOGE-EUR",
-   "kurs": 0.0413,
-   "veraenderung_pct": -3.01
+   "kurs": 0.04198,
+   "veraenderung_pct": -1.41
   },
   {
    "symbol": "AVAX-EUR",
-   "kurs": 5.072,
-   "veraenderung_pct": -1.97
+   "kurs": 5.134,
+   "veraenderung_pct": -0.78
   },
   {
    "symbol": "LINK-EUR",
-   "kurs": 6.34865,
-   "veraenderung_pct": -0.92
+   "kurs": 6.4715,
+   "veraenderung_pct": 1.0
   }
  ]
 }
