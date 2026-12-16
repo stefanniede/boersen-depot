@@ -1,6 +1,6 @@
 {
  "beschreibung": "Trading-Agent: simuliertes Trading-Depot (Trade Republic AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-trading.md",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -73,10 +73,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 1.9,
-   "kurs": 1.12,
-   "kurszeit": "2026-12-15 20:38",
+   "kurs": 1.16,
+   "kurszeit": "2026-12-16 09:38",
    "basiswert": "Puma",
-   "basiswert_kurs": 18.98,
+   "basiswert_kurs": 18.605,
    "ko_schwelle": 30.03309,
    "stop": 1.05,
    "ziel": 1.35,
@@ -220,6 +220,15 @@
    "exposure_quote": 0.20132007868784138,
    "notiz": "Kein Trade; Puma-Short gehalten; Cloudflare/Pfizer neu auf Watchlist; Exposure ~20 %",
    "benchmark": 123.77
+  },
+  {
+   "datum": "2026-12-16",
+   "zeit": "09:47",
+   "trading": 98653.94,
+   "cash": 87868.26,
+   "exposure_quote": 0.2077240098064,
+   "notiz": "Kein Trade; Puma-Short +10 % gehalten; Birkenstock-Trigger ohne handelbares Produkt; Micron/Nike neu auf Watchlist",
+   "benchmark": 124.2925
   }
  ],
  "journal": [
@@ -312,6 +321,12 @@
    "zeit": "21:47",
    "entscheidung": "Kein Trade",
    "text": "Lauf 21:43 Wien (Di, vor US-Schluss). Risiko: Puma Turbo Short SG (Puma-Short, Hebel 1,7) Geld 1,12/Brief 1,13 (Stuttgart 20:38, nicht order-tauglich, nur Bewertung), +6,7 % zum Einstand; Puma Xetra-Schluss 18,98 € (−3,3 %; seit 15:43 Hoch 18,98/Tief 18,775 laut spanne PUM.DE), KO 30,03 weit weg; Stop 1,05/Ziel 1,35 unverändert; keine Warnungen, keine Stops/Knock-outs. Markt: DAX 25.142 (−0,85 %), ATX −1,5 %, Euro Stoxx 50 −1,1 %, S&P 500 −0,8 %, Nasdaq 100 −0,1 %, Dow −1,2 %, VIX 24,5, US-10J 4,84 %, Brent 81,8 $, Gold 3.731 $ (+1,1 %), Bitcoin 45.420 $ (42.190 €). Fed: FOMC 8./9.12. (Statement und Projektionen laut federalreserve.gov), EZB-Sitzung 17.12. (ecb.europa.eu: 14.12. Stellungnahme zur Nachfolge der Präsidentin). Oracle Schluss ~108,7 $ (Hoch 110,29) – Long-Trigger > 112 $ nicht erfüllt. Jabil 238,8 $, Lennar 72,1 $ – Event-Trades erst nach den Zahlen am 16.12. Caterpillar, Birkenstock (22,15/22,20 €) ohne Trigger. Watchlist: Bitcoin, NVIDIA, Douglas, DAX und Tesla (seit 9.12.) nach 5 Handelstagen ohne Trigger verworfen. Scan: geprüft Cloudflare (+11 %, 8-K 14.12.: Vertrag über 7,9 Mrd $ CPU-Rechenleistung mit US-KI-Firma, Aufwärtstrend), Pfizer (−5 %, 8-K 15.12. Ausblick 2027), Datadog (+6 %), ARM (+4,9 %), Virtu (−10,6 %, kein 8-K heute; SEC-Klage 10.12. nur Sekundärquelle), Warby Parker (−11 %, Grund nicht belegt), Albertsons (−10 %, kein 8-K), Heidelberg Materials (−7,1 %, Grund weiter unbelegt), Rheinmetall (+4,1 %), SCHOTT Pharma (+5,2 %), Relay (+16 %, Biotech), Heico (Zahlen nachbörslich, noch keine SEC-Meldung); aufgenommen Cloudflare (Long > 350 $) und Pfizer (Short < 26,30 $); verworfen übrige (Grund unbelegt, Biotech-Binärrisiko oder kein Trend-Setup). Cloudflare jetzt nicht gekauft: Kauf nach +11 % kurz vor Schluss ohne Bestätigung des Ausbruchs über das Tageshoch, Trigger für 16.12. gesetzt. Kein Trade, Exposure ~19 %. Quellen: SEC EDGAR NET 8-K (sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm), PFE 8-K (sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-20261215.htm), marktdaten.py sec HEI/VIRT/ACI, Fed-Feed (federalreserve.gov/feeds/press_all.xml), EZB-Feed (ecb.europa.eu/rss/press.html), marktdaten.py spanne NET/ORCL/PFE/JBL/LEN/BTC-USD/^GDAXI/PUM.DE, WebSearch Cloudflare/Datadog/ARM/Pfizer/Virtu/Warby Parker/Heidelberg (kaum Tagesbelege). Offen für nächsten Lauf: Jabil-Zahlen vorbörslich 16.12. → 15:43 Long > 245 $ / Short < 225 $; Cloudflare > 350 $ → Turbo Call suchen; Pfizer < 26,30 $ → Turbo Put suchen; Heico-Zahlen auswerten; Lennar nachbörslich 16.12. (21:43 Produkt vorbereiten); Oracle > 112 $; Puma-Short Stop 1,05/Ziel 1,35, bei Puma < 17,50 € Stop auf 1,15; EZB 17.12."
+  },
+  {
+   "datum": "2026-12-16",
+   "zeit": "09:47",
+   "entscheidung": "Kein Trade",
+   "text": "Lauf 9:43 Wien (Mi, Europa-Eröffnung). Risiko: Puma Turbo Short SG (Puma-Short, Hebel 1,62) Geld 1,16/Brief 1,17 (SG außerbörslich 09:38, ORDER-TAUGLICH), +10,5 % zum Einstand; Puma 18,61 € (−1,8 %; seit 15.12. 21:43 Hoch 18,775/Tief 18,555 laut spanne PUM.DE), KO 30,03 weit weg; Stop 1,05/Ziel 1,35 unverändert; keine Warnungen, keine Stops/Knock-outs. Markt: DAX 25.023 (−0,5 %, Tief 24.993), ATX −0,2 %, Euro Stoxx 50 −0,4 %, S&P 500 gestern −1,3 %, Dow −1,6 %, Nasdaq 100 −0,9 %, Futures S&P +0,7 %/Nasdaq +1,0 %, Nikkei −0,3 %, VIX 24,4, US-10J 4,84 %, Brent 82,4 $, Gold 3.691 $ (−1,3 %), Bitcoin 44.360 $ (41.430 €, Tief 43.863 $). Notenbanken: Fed-Feed ohne neue Zinsmeldung (FOMC 8./9.12. vorbei), EZB-Feed: Banknoten-Design, Stellungnahme zur Präsidenten-Nachfolge; EZB-Sitzung morgen 17.12. Offene Punkte: Heico-Zahlen (8-K Ex. 99.1, 15.12. 22:50): Q4 Umsatz +21 % auf 1,46 Mrd $, EPS 1,77 $ (+33 %), Rekordmarge 25,8 % – Aktie nachbörslich trotzdem bis 336 $ (Schluss 357,5) → uneinheitlich, kein Setup. Jabil: Zahlen erst heute vorbörslich (keine 8-K bisher), LS 224,7/226,9 € ≈ 242 $ → Entscheidung 15:43 (Long > 245 $/Short < 225 $). Pfizer LS 24,76 € ≈ 26,49 $ – Short-Trigger < 26,30 $ nicht erfüllt. Cloudflare LS 325,4 € ≈ 348 $ < 350 $ – kein Trigger. Oracle unter 112 $. Lennar Zahlen heute nachbörslich. Birkenstock: Trigger erfüllt (US-Schluss 23,85 $ < 24 $), aber SG-Puts FH05984 (Hebel 1,41, Geld 1,56/Brief 1,59) und FG877F8 (1,72/1,75) Spread ~1,9 % > 1 % und kaum Hebel; Morgan-Stanley-Shorts nicht bei TR → kein Trade, 15:43 erneut prüfen. Caterpillar nach 5 Handelstagen ohne Trigger verworfen. Scan: geprüft Hella (−6,4 %, keine Meldung, Anleihe-Rückzahlung 500 Mio € heute, illiquide), Infineon (+2,4 %)/ASML (+2,6 %)/Siltronic (+3,7 %)/Aixtron (Chip-Erholung vor Micron-Zahlen 17.12., kein eigener Katalysator), Saint-Gobain (−2,1 %, kein Tagesbeleg), Symrise (−1,9 %)/Beiersdorf (−1,8 %, Abstufungen Bernstein 8.12./MWB 10.12. bereits verarbeitet), OHB (+3,6 %), Heico (Zahlen, s. o.), NVIDIA (−3,6 %, Abwärtstrend −50 %, kein neuer Auslöser belegt), Beyond Meat (+36 %, Meme ohne Nachricht → Pump-Gefahr), Okta (+5,7 %, Aufwärtstrend, Grund nicht belegt), SanDisk (−4,6 %), Micron (Zahlen 17.12.), Nike (Zahlen 17.12.); aufgenommen Micron (Event-Trade nach Zahlen) und Nike (Event-Trade, zugleich Risiko für Puma-Short); verworfen übrige (Grund unbelegt, Pump-Gefahr oder kein Trend-Setup). Kein Trade, Exposure ~19 %. Quellen: SEC EDGAR HEI 8-K Ex. 99.1 (sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm), marktdaten.py sec JBL/PFE/NET (keine neuen 8-K), EZB-Feed (ecb.europa.eu/rss/press.html), Fed-Feed (federalreserve.gov/feeds/press_all.xml), onvista Knock-out-Liste Birkenstock Put (onvista.de/derivate/Knock-Outs/Knock-Outs-auf-Birkenstock?idExerciseRight=1), marktdaten.py kurse FH05984/FG877F8, spanne PUM.DE/HEI/NVDA/PFE/NET/JBL/BIRK/MU/NKE/BTC-USD/^GDAXI, WebSearch Hella (aktiencheck 11.12.), Micron-Vorschau (S&P Global 8.12., fool.com), Nike-Vorschau (finviz/barchart), Beiersdorf/Symrise (aktiencheck, goldesel), Saint-Gobain (ideal-investisseur 11.12.), Beyond Meat, NVIDIA, Bitcoin (fortune 14.12.). Offen für nächsten Lauf: Jabil-Zahlen → 15:43 Long > 245 $/Short < 225 $ (Turbo HSBC/SG/UBS Hebel ≤ 5, halbe Größe nicht nötig, da Zahlen vorbei); Birkenstock-Put mit Spread ≤ 1 % suchen; Cloudflare > 350 $; Pfizer < 26,30 $; Oracle > 112 $; Lennar 21:43 Produkt vorbereiten; Puma-Short Stop 1,05/Ziel 1,35, bei Puma < 17,50 € Stop auf 1,15, Nike-Zahlen 17.12. beachten; EZB 17.12.; Micron 17.12."
   }
  ],
  "watchlist": [
@@ -384,15 +399,15 @@
    "name": "Caterpillar",
    "isin": "US1491231015",
    "these": "−7,4 % auf 532 $ nach Nscale-Pause für West-Virginia-Campus (Finanzierung; CAT liefert 2 GW Gasgeneratoren), Abwärtstrend −50 % vom Hoch, AI-Infrastruktur-Abkühlung",
-   "einstieg": "Short-KO bei Bruch 520 $ (Stop 560 $, Ziel 460 $); Produkt noch suchen (HSBC/UBS Turbo Put, Hebel ≤ 5)",
-   "status": "Kandidat"
+   "einstieg": "Verworfen 16.12. 9:43: 5 Handelstage ohne Short-Trigger (CAT 532–541 $, über 520 $), Regel Watchlist",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-11",
    "name": "Birkenstock",
    "isin": "JE00BS44BN30",
    "these": "Q4 10.12. Beat, aber FY27-Ausblick Wachstum nur 5–6 %, EPS 2,15–2,30 € unter Konsens 2,46, USA flach, Lagerüberhang; Aktie −23 % auf 25 $, 200-Mio-Rückkauf",
-   "einstieg": "Tief 11.12. 24,25 $ gehalten, Erholung auf 25,60 $; Short bei Schlusskurs < 24 $ (Stop 27 $, Ziel 20 $); Gegenbewegung-Long nur über 28 $; Produkt (Turbo Put HSBC/SG) noch suchen",
+   "einstieg": "Trigger erfüllt: US-Schluss 15.12. 23,85 $ < 24 $ (Tief nachbörslich 23,75). Short nur mit Spread ≤ 1 %: SG-Puts FH05984 (Hebel 1,41, 1,56/1,59) und FG877F8 (1,72/1,75) 16.12. 9:47 Spread ~1,9 % → nicht handelbar; 15:43 erneut prüfen. Stop neu Basis 25,30 $ (über Hoch 15.12. 25,05), Ziel 20 $ (C/R ~2,6)",
    "status": "Beobachten"
   },
   {
@@ -449,6 +464,22 @@
    "isin": "US7170811035",
    "these": "8-K 15.12.: Ausblick 2027 veröffentlicht (2026 bestätigt), Markt enttäuscht (Konsens Umsatz 2027 ~60,8 Mrd $, Patentklippe); Aktie −5 % auf 26,5 $, Tagestief 26,49 $ kurz vor Schluss",
    "einstieg": "Trigger Short: Bruch < 26,30 $; Stop 27,40 $; Ziel 23,50 $ (C/R ~2,5); Produkt Turbo Put HSBC/SG, Hebel ≤ 5, bei Trigger suchen",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-16",
+   "name": "Micron",
+   "isin": "US5951121038",
+   "these": "Q1-FY27-Zahlen Do 17.12. nachbörslich (Konsens EPS ~38,3 $, Umsatz ~62 Mrd $, Bruttomarge-Guidance 86,25 % als 'Boden', Backlog ~150 Mrd $, erste Guidance mit 2027-Preisen); Aktie ~743 $ rund ein Drittel unter Hoch, Leitwert für Chips (Infineon/ASML/Siltronic heute +2–4 %)",
+   "einstieg": "Event-Trade nach Zahlen Fr 18.12. 9:43/15:43: Long bei Gap-up > 800 $ (Stop 760 $, Ziel 900 $); Short bei Gap-down < 690 $ (Stop 730 $, Ziel 610 $); Turbo HSBC/SG/UBS Hebel ≤ 5, Spread ≤ 1 %; vor den Zahlen nur halbe Größe",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-16",
+   "name": "Nike",
+   "isin": "US6541061031",
+   "these": "Q2-FY27-Zahlen Do 17.12. nachbörslich (Konsens EPS 0,36 $, Umsatz 11,1 Mrd $, China −26 % im Q1, Optionen implizieren ±7,4 %); Aktie 33,8 $ unter 200-Tage-Linie 42,4 $; Folgewirkung auf Puma-Short (adidas/Puma)",
+   "einstieg": "Event-Trade Fr 18.12.: Short bei Bruch < 31 $ (Stop 33,5 $, Ziel 26 $); Long nur > 37,5 $ (Stop 35 $, Ziel 43 $); Produkt Turbo HSBC/SG Hebel ≤ 5 suchen; zugleich Puma-Short-Stop prüfen",
    "status": "Kandidat"
   }
  ]
