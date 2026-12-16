@@ -212,6 +212,8 @@ def ls_exchange(isin):
     h = hole(url)
     f = dict(re.findall(r'field="(bid|ask|mid|midTime)"[^>]*>([^<]*)<', h))
     t = f.get("midTime")
+    if zahl(f.get("bid")) is None and zahl(f.get("ask")) is None:
+        raise RuntimeError("LS Exchange: kein Geld/Brief")
     if not t:
         raise RuntimeError("LS Exchange: kein Zeitstempel")
     hh, mm, ss = (int(x) for x in t.split(":"))
@@ -366,7 +368,7 @@ def cmd_depot(profil, uebernehmen):
         st = ledger.load(profil)
         n = 0
         for k in ergebnisse:
-            if k["rolle"] != "Position" or k.get("fehler"):
+            if k["rolle"] != "Position" or k.get("fehler") or k.get("geld") is None:
                 continue
             p = next((x for x in st.get("positionen", []) if x["isin"] == k["isin"]), None)
             if not p:
