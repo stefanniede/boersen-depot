@@ -1,18 +1,18 @@
 {
-  "stand": "2026-12-16",
-  "stand_zeit": "21:43",
+  "stand": "2026-12-17",
+  "stand_zeit": "09:43",
   "uebersicht": {
     "trading": {
       "startkapital": 100000.0,
       "cash": 63258.79,
-      "marktwert": 36008.17,
-      "depotwert": 99266.96,
-      "perf_eur": -733.04,
-      "perf_pct": -0.007330399999999936,
-      "invest_quote": 0.3627407346815093,
-      "exposure": 81395.99,
-      "exposure_quote": 0.8199705934381389,
-      "drawdown": -0.007330399999999959,
+      "marktwert": 35527.41,
+      "depotwert": 98786.2,
+      "perf_eur": -1213.8,
+      "perf_pct": -0.012137999999999883,
+      "invest_quote": 0.3596394030745184,
+      "exposure": 79777.99,
+      "exposure_quote": 0.8075823414606492,
+      "drawdown": -0.012137999999999871,
       "gebuehren": 7.0,
       "kest": 0.0,
       "realisiert": -2363.84,
@@ -32,15 +32,15 @@
         "hebel": 1.9,
         "stueck": 9298.0,
         "kaufkurs": 1.05,
-        "kurs": 1.17,
-        "kurszeit": "2026-12-16 20:00",
-        "marktwert": 10878.66,
-        "exposure": 20669.45,
-        "gv_eur": 1115.76,
-        "gv_pct": 0.11428571428571431,
-        "gewicht": 0.10958993808211714,
+        "kurs": 1.13,
+        "kurszeit": "2026-12-17 09:42",
+        "marktwert": 10506.74,
+        "exposure": 19962.81,
+        "gv_eur": 743.84,
+        "gv_pct": 0.07619047619047621,
+        "gewicht": 0.10635837799206771,
         "basiswert": "Puma",
-        "basiswert_kurs": 18.3,
+        "basiswert_kurs": 18.72,
         "ko_schwelle": 30.03309,
         "stop": 1.05,
         "ziel": 1.35,
@@ -56,15 +56,15 @@
         "hebel": 4.41,
         "stueck": 1681.0,
         "kaufkurs": 5.87,
-        "kurs": 6.21,
-        "kurszeit": "2026-12-16 21:44",
-        "marktwert": 10439.01,
-        "exposure": 46036.03,
-        "gv_eur": 571.54,
-        "gv_pct": 0.05792163543441236,
-        "gewicht": 0.10516097198906867,
+        "kurs": 6.07,
+        "kurszeit": "2026-12-17 09:43",
+        "marktwert": 10203.67,
+        "exposure": 44998.18,
+        "gv_eur": 336.2,
+        "gv_pct": 0.0340715502555367,
+        "gewicht": 0.10329043935286507,
         "basiswert": "Pfizer",
-        "basiswert_kurs": 25.521,
+        "basiswert_kurs": 25.5,
         "ko_schwelle": 31.09,
         "stop": 5.05,
         "ziel": 8.1,
@@ -80,13 +80,13 @@
         "hebel": 1.0,
         "stueck": 55.0,
         "kaufkurs": 268.0,
-        "kurs": 267.1,
-        "kurszeit": "2026-12-16 21:48",
-        "marktwert": 14690.5,
-        "exposure": 14690.5,
-        "gv_eur": -49.5,
-        "gv_pct": -0.003358208955223757,
-        "gewicht": 0.14798982461032353,
+        "kurs": 269.4,
+        "kurszeit": "2026-12-17 09:44",
+        "marktwert": 14817.0,
+        "exposure": 14817.0,
+        "gv_eur": 77.0,
+        "gv_pct": 0.005223880597014802,
+        "gewicht": 0.14999058572958568,
         "basiswert": "Jabil",
         "basiswert_kurs": 285.36,
         "ko_schwelle": null,
@@ -352,6 +352,12 @@
       "zeit": "21:49",
       "trading": 99266.96,
       "benchmark": 125.325
+    },
+    {
+      "datum": "2026-12-17",
+      "zeit": "09:48",
+      "trading": 98786.2,
+      "benchmark": 126.015
     }
   ],
   "journal": [
@@ -480,6 +486,13 @@
       "depot": "Trading",
       "entscheidung": "Kauf",
       "text": "Lauf 21:43 Wien (Mi, vor US-Schluss). Risiko: Puma-Short (SG DE000FC3Y3Z9) Geld 1,17/Brief 1,18 (Stuttgart 20:00, nicht order-tauglich, nur Bewertung), +11 %; Puma Xetra 18,30 € (−3,6 %; seit 15:43 Hoch 18,425/Tief 18,13 laut spanne PUM.DE), KO 30,03 weit weg. Pfizer-Short (SG DE000SU7VGU9, Hebel 3,9) Geld 6,21/Brief 6,22 (SG 21:44:19, ORDER-TAUGLICH), +5,8 %; Pfizer 25,43 $ = Tagestief (Hoch seit 15:43 25,98), KO 31,09 weit weg; Nachzieh-Marke < 24,80 $ noch nicht erreicht, Stop 5,05/Ziel 8,10 unverändert. Keine Warnungen, keine Stops/Knock-outs. Markt: DAX Schluss 24.823 (−2,1 %, Rheinmetall −5 %, Siemens/VW/Bayer −2,5–3 %), ATX −2,1 %, Euro Stoxx 50 −1,0 %; USA fest: S&P 500 +1,2 %, Nasdaq 100 +2,2 % (Chip-/Speicher-Rally vor Micron-Zahlen: SanDisk/Seagate/WDC +11–12 %, AMD +10 %, Micron +8,8 % auf 808 $, CoreWeave +14 %, Ciena +13 %), VIX 23,3 (−5 %), US-10J 4,89 %, Brent 85,0 $ (+3,9 %), Gold 3.671 $ (−1,8 %), EUR/USD 1,07 (−0,9 %), Bitcoin 41.000 €. Notenbanken: Fed-Feed ohne neue Zinsmeldung (Kapitalregeln, Enforcement), EZB-Feed zuletzt 14.12. – EZB-Sitzung morgen 17.12. KAUF: Jabil – Watchlist-Trigger > 275 $ um 21:43 erfüllt (285,4 $, Tageshoch 286,67 $ um 21:35, +20 %); Gap-Fade vom Vormittag (Tief 266,7 $) vollständig zurückgeholt, Schluss am Hoch nach Beat + FY27-Anhebung (8-K Ex. 99.1). 55 Stk Aktie zu 268,00 € (LS Exchange Geld 267,10/Brief 268,00, 21:46:57, ORDER-TAUGLICH); Aktie statt HSBC-Turbo DE000HM0SC50 (0,98/0,99 = Spread 1,01 % > 1 %, Hebel nur 2,75), weitere HSBC-Jabil-Turbos von onvista ohne Kurs (vermutlich ausgeknockt). Einsatz 14.741 € (14,8 %), Stop 258 € (≈ 276 $) → Risiko ~550 € (0,6 %), Ziel 289 € (≈ 310 $), C/R ~2,1. Oracle: 112,3 $ knapp über 112, aber Tag 114,6/106,6 sehr volatil und C/R mit Stop 103 nur 1,4 → kein Kauf, neuer Trigger > 115 $. Lennar: Zahlen erst nach 22:00 Wien, Aktie 69,9 $ vorher → Marken angepasst (Short < 66 $/Long > 75 $). Cloudflare 347,8 $ (Hoch 353,7 nicht gehalten). Birkenstock 25,24 $ (Hoch 25,36 > Stop-Marke 25,30) → verworfen. Micron 808 $ vor Zahlen 17.12. – Event-Trade erst nach Zahlen. Nike 33,65 $ vor Zahlen 17.12. Scan: geprüft Rheinmetall (−5,2 %)/TKMS (−6,7 %)/secunet (−6,4 %)/Hensoldt (−2,8 %) (Rüstung schwach, kein Tagesbeleg gefunden), SanDisk/Seagate/WDC (+11–12 %, Speicher-Rally ohne eigene Meldung, keine 8-K bei STX, Abwärtstrend), Ciena (+13 %, nur Form 4/144, kein 8-K – Analysten-/Sektor-Bewegung, Abwärtstrend −55 % vom Hoch), CoreWeave (+14 %, Abwärtstrend), Las Vegas Sands (−6 %, kein 8-K seit 3.11., Grund nicht belegt), Accenture (−3,6 % vor Zahlen 17.12.), Alkermes/Xenon (Biotech-Daten vom Vormittag), Fervo (+23 %), Cerebras (+18 %), Stellantis (< 3 $), AT&S (+3 %), Skillsoft (+99 %, Pump-Gefahr); aufgenommen Accenture (Event-Trade nach Zahlen 17.12.); verworfen übrige (kein belegter Katalysator, Abwärtstrend, Biotech-Binär, Pump-Gefahr). Technik: marktdaten.py lieferte bei LS Exchange zeitweise Zeitstempel ohne Geld/Brief und überschrieb so den Kurs mit leer → repariert (Fallback auf Tradegate, keine Übernahme leerer Kurse). Quellen: SEC EDGAR (marktdaten.py sec LEN/CIEN/STX/LVS; CIEN Form 4 sec.gov/Archives/edgar/data/936395/000103255326000054), JBL 8-K Ex. 99.1 (sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm), Fed-Feed (federalreserve.gov/feeds/press_all.xml), EZB-Feed (ecb.europa.eu/rss/press.html), marktdaten.py kurse DE000HM0SC50 + 7 HSBC-Jabil-ISINs, spanne PUM.DE/PFE/ORCL/LEN/JBL/NET/MU/NKE/BIRK, WebSearch Rheinmetall, Speicherwerte, Ciena, Las Vegas Sands, Jabil-Analysten, Jabil-Turbos (onvista; kaum Tagesbelege). Offen für nächsten Lauf: Jabil Stop 258 €/Ziel 289 €, bei Jabil > 300 $ Stop auf 268 €; Pfizer-Short Stop 5,05/Ziel 8,10, bei Pfizer < 24,80 $ Stop auf 5,87; Puma-Short Stop 1,05/Ziel 1,35, bei Puma < 17,50 € Stop 1,15, Nike-Zahlen 17.12. nachbörslich; Lennar-Zahlen auswerten (Short < 66 $/Long > 75 $); Accenture vorbörslich 17.12. (Short < 205 $/Long > 235 $); EZB 17.12. 14:15; Micron 17.12. nachbörslich; Oracle > 115 $; Cloudflare > 355 $."
+    },
+    {
+      "datum": "2026-12-17",
+      "zeit": "09:48",
+      "depot": "Trading",
+      "entscheidung": "Kein Trade",
+      "text": "Lauf 9:43 Wien (Do, Europa-Eröffnung). Risiko: keine Warnungen. Puma-Short (SG DE000FC3Y3Z9) Geld 1,13/Brief 1,14 (Emittent 09:42:51, ORDER-TAUGLICH), +7,6 %; Puma 18,72 € (seit 21:43 Hoch 18,81/Tief 18,28, spanne PUM.DE), KO 30,03 weit weg, Stop 1,05/Ziel 1,35 unverändert. Pfizer-Short (SG DE000SU7VGU9, Hebel 3,89) Geld 6,07/Brief 6,13 (Emittent 09:43:38), +3,4 %; Pfizer nachbörslich Hoch 26,68 $/Tief 25,42 $, KO 31,09 weit weg. Jabil-Aktie Geld 269,40/Brief 272,90 € (Tradegate 09:44), nachbörslich Hoch 289,56 $; Stop 258 €/Ziel 289 €. Keine Stops/Knock-outs. Markt: DAX 25.131 (+1,2 %, Erholung nach −2,1 %), ATX +1,8 %, Euro Stoxx 50 +1,2 %, Nikkei +3,0 %, S&P-Future +0,8 %, Nasdaq-Future +1,3 %, VIX 22,5, US-10J 4,89 %, Brent 86,1 $ (+1,8 %), Gold 3.691 $, EUR/USD 1,07, Bitcoin 42.270 € (+2,6 %). Chipwerte führen (Siltronic +7,6 %, Aixtron +6,1 %, Süss +5,5 %, Infineon +4,7 %, AT&S +5,8 %, ASML +2,5 %) – Sog der US-Speicher-Rally vor Micron-Zahlen heute nachbörslich; Siemens Energy +5 %, Siemens +3,4 %; Autos schwach (Mercedes −2,3 %, BMW −1,5 %). Notenbanken: EZB-Sitzung heute (Entscheid 14:15), EZB-Feed ohne neue Meldung seit 14.12.; Fed-Feed ohne neue Zinsmeldung. Lennar: Watchlist-Trigger (Short < 66 $) erfüllt – Q4 adj. EPS 0,79 $ vs. Erw. 1,44 $, Aufträge −20 %, Bruttomarge 12,2 % (8-K 16.12. 22:34); nachbörslich Tief 62,62 $, zuletzt ~64,6–65 $, Tradegate 60,20/61,00 €. Aber onvista-Liste der Lennar-Puts zeigt nur J.P. Morgan, Goldman Sachs, Morgan Stanley – kein bei TR handelbarer Emittent (HSBC/SG/UBS/Citi/Vontobel); Aktien-Short nicht erlaubt → verworfen. Oracle Tradegate 106,86 € ≈ 114 $ (nachbörslich Hoch 118,5) – Trigger > 115 $ erst im US-Handel prüfen. Cloudflare Tradegate 333,3 € ≈ 356 $ vorbörslich indikativ – Trigger > 355 $ zum US-Schluss prüfen. Accenture 205,5 € ≈ 220 $ vor Zahlen (vorbörslich ~12:30 Wien, Konsens EPS 3,90–3,95 $, Umsatz ~19,4 Mrd $; Fokus organisches Wachstum 1–3,5 %). Micron 763,7 € vor Zahlen, Nike 31,46 € ≈ 33,7 $ vor Zahlen (beide nachbörslich). Kein Trade: kein Setup mit erfülltem Trigger und handelbarem Produkt; Chip-Rally ohne eigenen Katalysator ist Verfolgungsjagd vor dem Micron-Termin. Scan: geprüft Siltronic (+7,6 %)/Aixtron (+6,1 %)/Süss (+5,5 %)/Infineon (+4,7 %) (Micron-/Speicher-Sympathie, kein eigener Tagesbeleg), Siemens Energy (+5,2 %, kein Tagesbeleg gefunden), AT&S (+5,8 %, zuletzt Hyperscaler-Auftrag 10.12., Abwärtstrend vom Hoch), Mercedes (−2,3 %, CFO-Abgang 10.12., kein neuer Tagesbeleg), Hochtief (+3,6 %), ProCredit (+5,1 %), EVN (−2,4 %), Alkermes (+27 %, Biotech-Daten), Worthington (+19,6 %), First Majestic (−11 %, Silber), Las Vegas Sands (−6 %), Chipotle (−4,4 %), Carnival (Zahlen 18.12.), Darden (Zahlen 18.12.); aufgenommen Carnival (Event-Trade nach Zahlen 18.12.); verworfen übrige (kein belegter Katalysator, Verfolgungsjagd, Biotech-Binär, Rohstoff-Beta). Quellen: SEC EDGAR LEN 8-K Ex. 99.1 (sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm), marktdaten.py sec ACN/MU, EZB-Feed (ecb.europa.eu/rss/press.html), Fed-Feed (federalreserve.gov/feeds/press_all.xml), onvista Lennar-Knock-outs (onvista.de/derivate/Knock-Outs/Knock-Outs-auf-LENNAR-CORP?idExerciseRight=1/2), spanne PUM.DE/PFE/JBL/LEN/ACN/MU/NKE/ORCL/NET/CCL/SIE.DE/^GDAXI, WebSearch Chipwerte, Siemens Energy, AT&S (aktiencheck 10.12.), Mercedes (aktiencheck 10.12.), Accenture-Vorschau (finviz), Pfizer (fool.com 15.12.), Lennar-Puts/Zahlen (kaum Tagesbelege). Offen für nächsten Lauf: Accenture-Zahlen 15:43 (Short < 205 $/Long > 235 $, Produkt suchen); EZB 14:15 aus Primärquelle lesen; Oracle > 115 $ im US-Handel → Turbo Call suchen; Cloudflare > 355 $; Micron/Nike-Zahlen nachbörslich (21:43 ggf. halbe Größe); Jabil Stop 258 €/Ziel 289 €, bei > 300 $ Stop 268 €; Pfizer-Short Stop 5,05/Ziel 8,10, bei Pfizer < 24,80 $ Stop 5,87; Puma-Short Stop 1,05/Ziel 1,35, bei Puma < 17,50 € Stop 1,15; Carnival-Produkt vorbereiten."
     }
   ],
   "watchlist": [
@@ -597,7 +610,7 @@
       "name": "Oracle",
       "isin": "US68389X1054",
       "these": "Q2-FY27-Zahlen Mo 14.12. nachbörslich (≈22:05 Wien): Konsens EPS ~1,88 $, Umsatz ~21,3 Mrd $; Fokus Capex > operativer Cashflow, Finanzierung; Aktie −60 % vom Hoch, 97,18 $ (LS 92,42/92,56 €)",
-      "einstieg": "16.12.: Hoch 114,59 $, Tief 106,61 $, ~112,3 $ kurz vor Schluss – Trigger Schluss > 112 knapp, aber C/R mit Stop 103 nur 1,4 → neu: Long > 115 $ (über Tageshoch 16.12.), Stop 108 $, Ziel 130 $ (C/R ~2,1); Produkt bei Trigger suchen (Turbo Call HSBC/SG, Hebel ≤ 5, Spread ≤ 1 %)",
+      "einstieg": "Long > 115 $ im US-Handel (nachbörslich 16.12. Hoch 118,5/Tief 106,5; Tradegate 17.12. 9:44 106,86 € ≈ 114 $), Stop 108 $, Ziel 130 $; Produkt (Turbo Call HSBC/SG, Hebel ≤ 5, Spread ≤ 1 %) bei Trigger 15:43 suchen",
       "status": "Beobachten"
     },
     {
@@ -606,8 +619,8 @@
       "name": "Lennar",
       "isin": "US5260571048",
       "these": "Q4-Zahlen Mi 16.12. nachbörslich (EPS-Erwartung 1,44 $ vs. 2,03 $ Vorjahr); US-10J 4,86 %, Zinserhöhungserwartung Fed Januar belastet Hausbau; Aktie am Monatstief 72,88 $ (Hoch 79,33 am 10.12.)",
-      "einstieg": "Zahlen 16.12. nachbörslich (nach 22:00 Wien). Aktie vorher 69,9 $ (Tief 68,74). Neu: Short bei Gap-down < 66 $ (Stop 70 $, Ziel 58 $); Long bei Gap-up > 75 $ (Stop 71 $, Ziel 83 $); Turbo HSBC/SG Hebel ≤ 5, Spread ≤ 1 %; Prüfung 17.12. 15:43",
-      "status": "Kandidat"
+      "einstieg": "17.12. 9:43: Trigger erfüllt (Q4 adj. EPS 0,79 $ vs. Erw. 1,44 $, Aufträge −20 %, 8-K Ex. 99.1; nachbörslich Tief 62,62 $, ~64,6–65 $; Tradegate 60,20/61,00 €), aber kein Put eines TR-Emittenten (onvista: nur JPM/Goldman/Morgan Stanley) und Aktien-Short nicht möglich → verworfen",
+      "status": "Verworfen"
     },
     {
       "datum": "2026-12-15",
@@ -661,6 +674,15 @@
       "isin": "IE00B4BNMY34",
       "these": "Q1-FY27-Zahlen Do 17.12. vorbörslich (EPS-Erwartung 3,90 $ vs. 3,94 Vorjahr); Aktie 16.12. −3,6 % auf 219,5 $ vor Zahlen, IT-Dienstleister unter KI-Disruptionsdruck, Abwärtstrend",
       "einstieg": "Event-Trade 17.12. 15:43: Short bei Gap-down < 205 $ (Stop 214 $, Ziel 185 $); Long bei Gap-up > 235 $ (Stop 226 $, Ziel 255 $); Turbo HSBC/SG Hebel ≤ 5, Spread ≤ 1 %",
+      "status": "Kandidat"
+    },
+    {
+      "datum": "2026-12-17",
+      "depot": "Trading",
+      "name": "Carnival",
+      "isin": "BMG2004J1036",
+      "these": "Q4-Zahlen Fr 18.12. vorbörslich (EPS-Erw. 0,23 $ vs. 0,34 $ Vorjahr); Kreuzfahrt bei Brent 86 $ (Treibstoffkosten) und schwachem Konsum unter Druck; Aktie 28,68 $ nahe Monatstief 28,02 (Hoch 30,51 am 11.12.)",
+      "einstieg": "Event-Trade 18.12. 15:43: Short bei Gap-down < 27 $ (Stop 28,6 $, Ziel 24 $); Long bei Gap-up > 31 $ (Stop 29,5 $, Ziel 34 $); Produkt Turbo HSBC/SG Hebel ≤ 5, Spread ≤ 1 % – vorher suchen",
       "status": "Kandidat"
     }
   ]
