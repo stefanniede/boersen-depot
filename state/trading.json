@@ -1,6 +1,6 @@
 {
  "beschreibung": "Trading-Agent: simuliertes Trading-Depot (Trade Republic AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-trading.md",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -106,10 +106,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 1.9,
-   "kurs": 1.14,
-   "kurszeit": "2026-12-17 20:45",
+   "kurs": 1.12,
+   "kurszeit": "2026-12-18 09:44",
    "basiswert": "Puma",
-   "basiswert_kurs": 18.565,
+   "basiswert_kurs": 18.67,
    "ko_schwelle": 30.03309,
    "stop": 1.05,
    "ziel": 1.35,
@@ -123,10 +123,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 4.41,
-   "kurs": 5.67,
-   "kurszeit": "2026-12-17 21:44",
+   "kurs": 5.5,
+   "kurszeit": "2026-12-18 09:42",
    "basiswert": "Pfizer",
-   "basiswert_kurs": 25.99,
+   "basiswert_kurs": 26.01,
    "ko_schwelle": 31.09,
    "stop": 5.05,
    "ziel": 8.1,
@@ -140,8 +140,8 @@
    "typ": "Aktie",
    "richtung": "Long",
    "hebel": 1.0,
-   "kurs": 288.6,
-   "kurszeit": "2026-12-17 21:48",
+   "kurs": 278.6,
+   "kurszeit": "2026-12-18 09:44",
    "basiswert": "Jabil",
    "basiswert_kurs": 285.36,
    "stop": 275.0,
@@ -156,10 +156,10 @@
    "typ": "Knock-out",
    "richtung": "Long",
    "hebel": 2.62,
-   "kurs": 1.3,
-   "kurszeit": "2026-12-17 21:46",
+   "kurs": 1.27,
+   "kurszeit": "2026-12-18 09:44",
    "basiswert": "Cloudflare",
-   "basiswert_kurs": 366.35,
+   "basiswert_kurs": 366.05,
    "ko_schwelle": 228.984,
    "stop": 1.17,
    "ziel": 1.63,
@@ -357,6 +357,15 @@
    "exposure_quote": 1.0466702871329174,
    "notiz": "21:43: Kauf Cloudflare-Turbo (HSBC, Hebel 2,6); Jabil-Stop 275 €; Risk-on Nasdaq +4 %",
    "benchmark": 127.845
+  },
+  {
+   "datum": "2026-12-18",
+   "zeit": "09:49",
+   "trading": 97937.41,
+   "cash": 53346.33,
+   "exposure_quote": 1.0318519491172984,
+   "notiz": "9:43: Kein Trade; Micron Sell-the-News trotz starker Guidance, Futures leicht schwächer",
+   "benchmark": 127.87
   }
  ],
  "journal": [
@@ -485,6 +494,12 @@
    "zeit": "21:48",
    "entscheidung": "Kauf",
    "text": "Lauf 21:43 Wien (Do, vor US-Schluss). Risiko: keine Warnungen, keine Stops/Knock-outs. Puma-Short (SG DE000FC3Y3Z9) Geld 1,14 (Stuttgart 20:45, nur Bewertung), Puma 18,57 € (seit 15:43 Hoch 18,74/Tief 18,57), KO 30,03 weit weg. Pfizer-Short (SG DE000SU7VGU9) Geld 5,67/Brief 5,68 (Emittent 21:44), Pfizer 25,99 $ (Hoch 26,01/Tief 25,48) – gegen uns im breiten Risk-on, Stop 5,05 (≈ 26,80 $) intakt, These (Ausblick-Enttäuschung) nicht gebrochen → halten. Jabil Geld 288,6/Brief 289,7 € (Tradegate 21:48), Jabil 309,6 $ (Hoch 311,4) – Ziel 289 € knapp verfehlt; Stop wie geplant (> 300 $) nachgezogen, statt 268 auf 275 € (≈ 294 $, Tagestief-Zone). KAUF Cloudflare: Trigger Schluss > 355 $ erfüllt (366,7 $, Hoch 366,9, Tief seit 15:43 354,8), Katalysator 7,9-Mrd-$-KI-Rechenvertrag (8-K 14.12.) → HSBC Turbo Long DE000HM7C5X6 7566 Stk zu 1,31 (Emittent 21:46:12, Geld 1,30/Brief 1,31, Hebel 2,62, KO 228,98), Stop 1,17 (≈ 352 $, unter Tagestief), Ziel 1,63 (≈ 400 $), C/R 2,3; Einsatz 9,9 k€ (10 %), Risiko bis Stop ~1,06 k€ (1,1 %). Markt: starker Risk-on – Nasdaq 100 +4,1 %, S&P 500 +3,0 %, Dow +2,1 %, NVIDIA +12 %, AMD +10 %, ARM +11 %, Seagate +11 %, Astera +15 %; DAX 25.176 (+1,4 %), ATX +2,1 %; VIX 20,2 (−15 %), US-10J 4,97 %, Brent 87,4 $ (+3,3 %), Gold 3.729 $ (+2,5 %), Bitcoin 42.950 € (+4,3 %), Ether +9 %. Tagesauslöser im Suchindex nicht belegt (WebSearch ohne Treffer vom 17.12.); Fed-Feed ohne geldpolitische Meldung. Micron (841 $, Hoch 849,7) und Nike (33,9 $) melden nachbörslich. Oracle 119,9 $ (Hoch 121,1) – Schluss > 120 $ noch nicht bestätigt, kein Kauf. Accenture 215,3 $ > 210 $ – kein Short. Scan: geprüft Moderna (+12,5 %, Grund nicht belegt), Wolfspeed (+35,7 %, nur ältere Citrini-Belege, Pump-Gefahr), Astera Labs (+14,7 %, Abwärtstrend), Seagate (+11,3 %), Coherent (+11,5 %), Bloom Energy (+11,4 %), CarMax (+13,8 %, Q3-Zahlen 8-K 17.12.), Spotify (−5 %, kein Beleg), Lennar (−4,5 %, bereits verworfen), Arista (+7,4 % nahe 52W-Hoch), AT&S (+8,3 %), Siltronic/Aixtron (+7/+6 %), Beiersdorf (−3,1 %), argenx (6-K 16.12.); aufgenommen Arista Networks (Ausbruch > 222 $); verworfen übrige (Verfolgungsjagd nach +10–35 %-Tagen, Abwärtstrend-Erholung, kein belegter Katalysator). Quellen: marktdaten.py depot/markt/scan/spanne (PUM.DE, PFE, JBL, NET, ORCL, ACN, MU, NKE, CCL), Fed-Feed federalreserve.gov/feeds/press_all.xml, SEC KMX 8-K (sec.gov/Archives/edgar/data/1170010/000117001026000114/kmx-20261217.htm), marktdaten.py sec MU/NKE/NET/KMX/ALAB/ARGX, WebSearch Markt 17.12., Moderna, Wolfspeed, Spotify. Offen für nächsten Lauf: Micron-Zahlen (Gap > 800 $ Long/< 690 $ Short, Stop/Ziel laut Watchlist); Nike-Zahlen (< 31 $ Short/> 37,5 $ Long, Puma-Short-Stop 1,05 prüfen); Cloudflare Stop 1,17/Ziel 1,63, bei > 380 $ Stop auf 1,31; Jabil Stop 275 €/Ziel 289 € (bei Erreichen Hälfte verkaufen); Pfizer-Short Stop 5,05/Ziel 8,10; Oracle Schluss > 120 $ bzw. Rücksetzer 113–115 $ – Turbo suchen; Accenture < 210 $ Put suchen; Carnival-Zahlen 18.12. vorbörslich (Gap < 27 $ Short/> 31 $ Long), Produkt suchen; Arista > 222 $; Freitag 21:43 Exposure ≤ 200 %."
+  },
+  {
+   "datum": "2026-12-18",
+   "zeit": "09:49",
+   "entscheidung": "Kein Trade",
+   "text": "Lauf 9:43 Wien (Fr, Europa-Eröffnung, großer Verfall). Risiko: keine Warnungen, keine Stops/Knock-outs. Puma-Short (SG DE000FC3Y3Z9) Geld 1,12/Brief 1,13 (Emittent 09:44), Puma 18,83 € (seit 21:48 Hoch 18,93/Tief 18,55), KO 30,03 weit weg, Stop 1,05 intakt. Pfizer-Short (SG DE000SU7VGU9) Geld 5,50/Brief 5,55 (Emittent 09:42), Pfizer 26,01 $ (Hoch 26,12), Stop 5,05 intakt. Jabil Geld 278,6/Brief 280,0 € (Tradegate 09:44) ≈ 298 $, Stop 275 € intakt. Cloudflare-Long (HSBC DE000HM7C5X6) Geld 1,27/Brief 1,29 (Emittent 09:44), Cloudflare 366,05 $ (Hoch 368,45), Stop 1,17 intakt → alle halten. Nachrichten: Micron (8-K 17.12. 22:02) Rekordquartal Umsatz 63,6 Mrd $, Non-GAAP-EPS 39,93 $, Q2-Guidance 68 Mrd $/EPS 43,50 $, Rückkauf +36 Mrd $ – dennoch Sell-the-News nach +7 % am Tag (nachbörslich Tief 781,5 $, jetzt ≈ 808 $) → kein Watchlist-Trigger, Marken neu (> 845 $ Long/< 770 $ Short). Nike (8-K 17.12. 22:15) Umsatz 11,0 Mrd $ (−11 %), EPS 0,37 $ ≈ Konsens, ≈ 33,1 $ unverändert – kein Trigger, Puma-Short unberührt. EZB hat am 17.12. erhöht (Einlagesatz 2,75 %, Regeln bereits angepasst). Markt: nach Nasdaq-100 +4,4 %/S&P +3,2 % Gewinnmitnahmen in Futures (Nasdaq-Future −0,6 %, S&P-Future −0,3 %), DAX 25.209 (+0,1 %), ATX −0,2 %, VIX 21,1, US-10J 4,97 %, EUR/USD 1,07, Brent 87,1 $, Gold 3.686 $ (−1,3 %), Bitcoin 41.570 € (−0,4 %). US-Trigger (Carnival-Zahlen vorbörslich, Micron, Accenture ≈ 214,7 $, Arista ≈ 215 $, Oracle ≈ 117,4 $) erst ab 15:30 handelbar bewertet → Kein Trade um 9:43 (europäische Eröffnung ohne Setup mit C/R ≥ 2). Scan: geprüft TKMS (+4,5 %, kein Beleg für Auslöser), Auto1 (−3,3 %, Leerverkaufsquote 10 %, Abwärtstrend, kein neuer Auslöser), Zalando (−1,8 %), Siemens Energy (+1,6 %), Prosus (+1,6 %), Astera Labs (+14,7 %, Abwärtstrend), Credo (+15,7 %, Abwärtstrend), Robinhood (+12,1 %), Moderna (+9,6 %, Aufwärtstrend, Grund nicht belegt), CarMax (+13,9 %, Zahlen), GRAIL (−8,5 %), Spotify (−5 %), TKO (−4,9 %), Wolfspeed (+36,7 %, Pump-Gefahr); aufgenommen keiner; verworfen alle (Verfolgung nach Tagesrallye im Abwärtstrend, kein belegter Katalysator, Europa-Bewegungen < 5 %). Quartalszahlen-Kalender (Nasdaq-API) Timeout. Quellen: marktdaten.py depot/markt/scan/spanne (PUM.DE, PFE, NET, MU, NKE), SEC MU 8-K Ex. 99.1 (sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm), SEC NKE 8-K Ex. 99.1 (sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm), marktdaten.py sec MU/NKE/CCL, EZB-RSS ecb.europa.eu/rss/press.html (Monetary policy decisions 17.12. 14:15), Fed-Feed federalreserve.gov/feeds/press_all.xml (keine neue geldpolitische Meldung), WebSearch Micron, Markt 17.12., Nike, TKMS, Auto1, Carnival-Vorschau (IG/finviz). Offen für nächsten Lauf: Carnival-Zahlen (Gap < 27 $ Short/> 31 $ Long, Turbo suchen); Micron > 845 $ Long/< 770 $ Short; Nike < 31 $; Cloudflare Stop 1,17/Ziel 1,63, > 380 $ Stop auf 1,31; Jabil Stop 275 €/Ziel 289 €; Pfizer Stop 5,05/Ziel 8,10; Puma Stop 1,05/Ziel 1,35; Oracle > 120 $ bzw. 113–115 $; Accenture < 210 $; Arista > 222 $; Freitag 21:43 Exposure ≤ 200 % (aktuell ~105 %)."
   }
  ],
  "watchlist": [
@@ -629,16 +644,16 @@
    "name": "Micron",
    "isin": "US5951121038",
    "these": "Q1-FY27-Zahlen Do 17.12. nachbörslich (Konsens EPS ~38,3 $, Umsatz ~62 Mrd $, Bruttomarge-Guidance 86,25 % als 'Boden', Backlog ~150 Mrd $, erste Guidance mit 2027-Preisen); Aktie ~743 $ rund ein Drittel unter Hoch, Leitwert für Chips (Infineon/ASML/Siltronic heute +2–4 %)",
-   "einstieg": "Event-Trade nach Zahlen Fr 18.12. 9:43/15:43: Long bei Gap-up > 800 $ (Stop 760 $, Ziel 900 $); Short bei Gap-down < 690 $ (Stop 730 $, Ziel 610 $); Turbo HSBC/SG/UBS Hebel ≤ 5, Spread ≤ 1 %; vor den Zahlen nur halbe Größe",
-   "status": "Kandidat"
+   "einstieg": "18.12. 9:43: Zahlen stark (Q1 Umsatz 63,6 Mrd $, Non-GAAP-EPS 39,93 $; Q2-Guidance 68 Mrd $/EPS 43,50 $, Rückkauf +36 Mrd $), Aktie trotzdem Sell-the-News: Schluss 859,8 $, nachbörslich Tief 781,5 $, Tradegate 755,4 € ≈ 808 $ – kein Trigger (weder Gap > 800 $ nach oben noch < 690 $). Neu: Long bei Rückeroberung > 845 $ (Stop 790 $, Ziel 960 $) oder Short bei < 770 $ (Stop 815 $, Ziel 680 $); Turbo HSBC/SG Hebel ≤ 5 suchen",
+   "status": "Beobachten"
   },
   {
    "datum": "2026-12-16",
    "name": "Nike",
    "isin": "US6541061031",
    "these": "Q2-FY27-Zahlen Do 17.12. nachbörslich (Konsens EPS 0,36 $, Umsatz 11,1 Mrd $, China −26 % im Q1, Optionen implizieren ±7,4 %); Aktie 33,8 $ unter 200-Tage-Linie 42,4 $; Folgewirkung auf Puma-Short (adidas/Puma)",
-   "einstieg": "Event-Trade Fr 18.12.: Short bei Bruch < 31 $ (Stop 33,5 $, Ziel 26 $); Long nur > 37,5 $ (Stop 35 $, Ziel 43 $); Produkt Turbo HSBC/SG Hebel ≤ 5 suchen; zugleich Puma-Short-Stop prüfen",
-   "status": "Kandidat"
+   "einstieg": "18.12. 9:43: Q2 Umsatz 11,0 Mrd $ (−11 %), EPS 0,37 $ (≈ Konsens), China/Nordamerika rückläufig; nachbörslich 32,55–34,66 $, LS 30,95 € ≈ 33,1 $ – kein Trigger. Short < 31 $ (Stop 33,5/Ziel 26), Long > 37,5 $; ohne Trigger bis 21.12. verwerfen",
+   "status": "Beobachten"
   },
   {
    "datum": "2026-12-16",
@@ -653,7 +668,7 @@
    "name": "Carnival",
    "isin": "BMG2004J1036",
    "these": "Q4-Zahlen Fr 18.12. vorbörslich (EPS-Erw. 0,23 $ vs. 0,34 $ Vorjahr); Kreuzfahrt bei Brent 86 $ (Treibstoffkosten) und schwachem Konsum unter Druck; Aktie 28,68 $ nahe Monatstief 28,02 (Hoch 30,51 am 11.12.)",
-   "einstieg": "Event-Trade 18.12. 15:43: Short bei Gap-down < 27 $ (Stop 28,6 $, Ziel 24 $); Long bei Gap-up > 31 $ (Stop 29,5 $, Ziel 34 $); Produkt Turbo HSBC/SG Hebel ≤ 5, Spread ≤ 1 % – vorher suchen",
+   "einstieg": "Event-Trade 18.12. 15:43 (Zahlen vorbörslich, Konsens EPS 0,23 $, Umsatz 6,45 Mrd $, Fokus 2027-Yield-Guidance, Treibstoff ungesichert): Short bei Gap-down < 27 $ (Stop 28,6 $, Ziel 24 $); Long bei Gap-up > 31 $ (Stop 29,5 $, Ziel 34 $); 9:43 Tradegate 27,33 € ≈ 29,2 $; Produkt Turbo HSBC/SG Hebel ≤ 5 suchen",
    "status": "Kandidat"
   },
   {
