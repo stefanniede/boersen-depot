@@ -1,6 +1,6 @@
 {
  "beschreibung": "Langfrist-Agent: simuliertes Aktien- und ETF-Depot (flatex AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-langfrist.md",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -209,6 +209,18 @@
    "kurs": 93.58,
    "fremdspesen": 0.85,
    "begruendung": "Aufbau Lauf 4, Lücke Konsum Basis (defensiv bei restriktiver Fed): KGV 2026e 22,8/2027e 20,1, EPS +13 % 2027e, EK-Rendite 28 %, Div 3,6 %, über 200-T-Linie. Tradegate Geld 93,45/Brief 93,58, 2026-12-15 20:20:19 (marktdaten.py, order-tauglich)"
+  },
+  {
+   "datum": "2026-12-18",
+   "depot": "ETF",
+   "typ": "Kauf",
+   "name": "VanEck Defense UCITS ETF",
+   "isin": "IE000YYE6WK5",
+   "handelsplatz": "Tradegate",
+   "stueck": 90.0,
+   "kurs": 55.76,
+   "fremdspesen": 0.85,
+   "begruendung": "4. Satellit, da Satelliten 23,7 % < 25 % Untergrenze: europäische/westliche Verteidigungsausgaben steigen mehrjährig (NATO-Ziele), Rotation 1M +9,8 %, 3M +5,1 Pkt. vor MSCI World; Meldefonds, TER 0,55 %, 5,8 Mrd €, physisch, thes. (marktdaten.py etf). Tradegate Geld 55,32 / Brief 55,76, 18.12.2026 20:23:15 (marktdaten.py kurse), order-tauglich"
   }
  ],
  "positionen": [
@@ -218,8 +230,8 @@
    "name": "Alphabet Inc. Class A",
    "ticker": "GOOGL",
    "handelsplatz": "Tradegate",
-   "kurs": 260.9,
-   "kursdatum": "2026-12-17",
+   "kurs": 264.75,
+   "kursdatum": "2026-12-18",
    "kategorie": "Kommunikation/Tech",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -231,8 +243,8 @@
    "name": "Eli Lilly & Co.",
    "ticker": "LLY",
    "handelsplatz": "Tradegate",
-   "kurs": 1233.4,
-   "kursdatum": "2026-12-17",
+   "kurs": 1229.8,
+   "kursdatum": "2026-12-18",
    "kategorie": "Gesundheit",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -244,8 +256,8 @@
    "name": "Erste Group Bank AG",
    "ticker": "EBS",
    "handelsplatz": "Tradegate",
-   "kurs": 102.2,
-   "kursdatum": "2026-12-17",
+   "kurs": 103.3,
+   "kursdatum": "2026-12-18",
    "kategorie": "Finanzen",
    "region": "Europa (AT/CEE)",
    "kaufdatum": "2026-12-09",
@@ -257,8 +269,8 @@
    "name": "iShares Core MSCI World UCITS ETF (Acc)",
    "ticker": "EUNL",
    "handelsplatz": "Tradegate",
-   "kurs": 127.895,
-   "kursdatum": "2026-12-17",
+   "kurs": 129.965,
+   "kursdatum": "2026-12-18",
    "kategorie": "Kern",
    "region": "MSCI World",
    "kaufdatum": "2026-12-09",
@@ -271,8 +283,8 @@
    "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
    "ticker": "IS3N",
    "handelsplatz": "Tradegate",
-   "kurs": 44.87,
-   "kursdatum": "2026-12-17",
+   "kurs": 44.802,
+   "kursdatum": "2026-12-18",
    "kategorie": "Kern",
    "region": "MSCI EM IMI",
    "kaufdatum": "2026-12-09",
@@ -285,8 +297,8 @@
    "name": "Sanofi",
    "ticker": "SAN",
    "handelsplatz": "Tradegate",
-   "kurs": 96.39,
-   "kursdatum": "2026-12-17",
+   "kurs": 97.35,
+   "kursdatum": "2026-12-18",
    "kategorie": "Gesundheit",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -298,8 +310,8 @@
    "name": "Talanx",
    "ticker": "TLX",
    "handelsplatz": "Tradegate",
-   "kurs": 134.6,
-   "kursdatum": "2026-12-17",
+   "kurs": 136.3,
+   "kursdatum": "2026-12-18",
    "kategorie": "Finanzen",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -311,8 +323,8 @@
    "name": "Verbund",
    "ticker": "VER",
    "handelsplatz": "Tradegate",
-   "kurs": 68.4,
-   "kursdatum": "2026-12-17",
+   "kurs": 66.45,
+   "kursdatum": "2026-12-18",
    "kategorie": "Versorger",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -324,8 +336,8 @@
    "name": "Xtrackers MSCI World Health Care UCITS ETF 1C",
    "ticker": "XDWH",
    "handelsplatz": "Tradegate",
-   "kurs": 60.86,
-   "kursdatum": "2026-12-17",
+   "kurs": 61.3,
+   "kursdatum": "2026-12-18",
    "kategorie": "Satellit",
    "region": "MSCI World Health Care",
    "kaufdatum": "2026-12-11",
@@ -338,8 +350,8 @@
    "name": "iShares Core MSCI Japan IMI UCITS ETF",
    "ticker": "SJPA",
    "handelsplatz": "Tradegate",
-   "kurs": 71.5698,
-   "kursdatum": "2026-12-17",
+   "kurs": 72.3515,
+   "kursdatum": "2026-12-18",
    "kategorie": "Satellit",
    "region": "MSCI Japan IMI",
    "kaufdatum": "2026-12-11",
@@ -352,8 +364,8 @@
    "name": "Arista Networks",
    "ticker": "ANET",
    "handelsplatz": "Tradegate",
-   "kurs": 202.75,
-   "kursdatum": "2026-12-17",
+   "kurs": 210.55,
+   "kursdatum": "2026-12-18",
    "kategorie": "Technologie",
    "region": "Nordamerika",
    "kaufdatum": "2026-12-14",
@@ -365,8 +377,8 @@
    "name": "Siemens",
    "ticker": "SIE",
    "handelsplatz": "Tradegate",
-   "kurs": 255.8,
-   "kursdatum": "2026-12-17",
+   "kurs": 255.45,
+   "kursdatum": "2026-12-18",
    "kategorie": "Industrie",
    "region": "Europa",
    "kaufdatum": "2026-12-14",
@@ -378,8 +390,8 @@
    "name": "Canadian Natural Resources",
    "ticker": "CNQ",
    "handelsplatz": "Tradegate",
-   "kurs": 40.565,
-   "kursdatum": "2026-12-17",
+   "kurs": 41.34,
+   "kursdatum": "2026-12-18",
    "kategorie": "Energie",
    "region": "Nordamerika",
    "kaufdatum": "2026-12-14",
@@ -391,8 +403,8 @@
    "name": "iShares MSCI India UCITS ETF",
    "ticker": "NDIA",
    "handelsplatz": "Tradegate",
-   "kurs": 8.9,
-   "kursdatum": "2026-12-17",
+   "kurs": 8.883,
+   "kursdatum": "2026-12-18",
    "kategorie": "Satellit",
    "region": "Indien",
    "kaufdatum": "2026-12-14",
@@ -405,8 +417,8 @@
    "name": "Henkel Vz.",
    "ticker": "HEN3",
    "handelsplatz": "Tradegate",
-   "kurs": 85.6,
-   "kursdatum": "2026-12-17",
+   "kurs": 85.94,
+   "kursdatum": "2026-12-18",
    "kategorie": "Konsum zyklisch",
    "region": "Europa",
    "kaufdatum": "2026-12-15",
@@ -418,12 +430,26 @@
    "name": "Nestlé",
    "ticker": "NESN",
    "handelsplatz": "Tradegate",
-   "kurs": 91.06,
-   "kursdatum": "2026-12-17",
+   "kurs": 91.55,
+   "kursdatum": "2026-12-18",
    "kategorie": "Konsum Basis",
    "region": "Europa",
    "kaufdatum": "2026-12-15",
    "these": "Defensiver Nahrungsmittel-Marktführer im Turnaround: KGV 2027e 20,1, EPS 4,13→4,66 (+13 %), Nettomarge 10,3 %, EK-Rendite 28 %, Div 3,6 %, über 200-T-Linie. Bruch: organisches Wachstum < 1 % in zwei Quartalen in Folge oder Senkung des Margenziels."
+  },
+  {
+   "isin": "IE000YYE6WK5",
+   "depot": "ETF",
+   "name": "VanEck Defense UCITS ETF",
+   "ticker": "DFNS",
+   "handelsplatz": "Tradegate",
+   "kurs": 55.33,
+   "kursdatum": "2026-12-18",
+   "kategorie": "Satellit",
+   "region": "Verteidigung",
+   "kaufdatum": "2026-12-18",
+   "zielgewicht": 0.05,
+   "these": "Satellit Verteidigung: mehrjähriger Anstieg der Rüstungsbudgets in Europa/NATO; Bruch, wenn Rotation 3M deutlich unter MSCI World (< −10 Pkt.) oder Budgets gekürzt werden."
   }
  ],
  "verlauf": [
@@ -482,6 +508,14 @@
    "gesamt": 199162.06,
    "notiz": "Halten – Termin-Tag: EZB +25 Bp. (Einlage 2,75 %); Nasdaq +3,9 %, DAX +1,4 %",
    "benchmark": 127.895
+  },
+  {
+   "datum": "2026-12-18",
+   "aktien": 99572.49,
+   "etf": 101265.36,
+   "gesamt": 200837.85,
+   "notiz": "ETF: Kauf VanEck Defense (4. Satellit); Aktien halten; großer Verfall, VIX 17,8, S&P 500 +1,3 %",
+   "benchmark": 129.965
   }
  ],
  "journal": [
@@ -586,6 +620,18 @@
    "depot": "ETF",
    "entscheidung": "Halten – Termin-Tag",
    "text": "Termin-Tag: EZB-Zinserhöhung um 25 Bp. auf 2,75 % Einlagesatz → keine Order. Gewichte im Ziel (keine Abweichung > 5 Pkt.): MSCI World 54,8/55 %, EM IMI 12,2/12 %, Gesundheit 7,8/8 %, Japan 8,1/8 %, Indien 7,9/8 %; Kern 67,0 %, Satelliten 23,8 %. MSCI World 127,775 Geld (+1,9 % ggü. gestern), Depot erstmals im Plus. Watchlist-ETFs: MSCI Europe 103,92, World Small Cap 9,13, VanEck Defense 54,06, Nasdaq Biotech 10,09 – Kandidaten unverändert. Keine Ausschüttungen (alle thesaurierend). Quellen: ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html (Monetary policy decisions 17.12.), sec.gov (marktdaten.py sec), marktdaten.py depot/markt/luecken (Tradegate, LS Exchange, Yahoo). Offen für nächsten Lauf: 4. Satellit prüfen (Satelliten 23,8 % < 25 %; Verteidigung/Europa/Biotech), Satelliten-Wechsel max. 1×/Monat; Quartalsprüfung 4.1.2027."
+  },
+  {
+   "datum": "2026-12-18",
+   "depot": "Aktien",
+   "entscheidung": "Halten",
+   "text": "Kein Termin-Tag (FOMC 8./9.12. und US-CPI 10.12. vorbei, EZB gestern; Primärquellen federalreserve.gov/monetarypolicy/fomccalendars.htm, bls.gov/schedule/news_release/cpi.htm). Großer Verfall, Markt fest: DAX +1,2 %, ATX +0,4 %, S&P 500 +1,3 %, Nasdaq 100 +1,3 %; VIX 17,8 (−12,5 %), US-10J 4,98 %, Brent 88, Gold −1,7 %, EUR/USD 1,07. Keine Order: Aufbauphase beendet, kein Review-Kurs berührt, keine Position über 15 %, Einstiegsbedingungen der Lücken-Kandidaten nicht erfüllt (Heidelberg Materials 4 % unter 200-T-Linie; Toyota/Sony ohne KGV-Schätzung im Steckbrief). Bewertung: Arista 210,50 Geld (+17,8 % seit Kauf), Alphabet 264,60 (+1,7 %), Erste Group 102,80 (−5,5 %), Verbund 66,15 (−4,0 %), Lilly 1.229,20 (−6,6 %). These-Check: keine Quartalszahlen; SEC nur Form 4/144 (Alphabet, Arista), Lilly 8-K 7.12. und CNR 6-K 16.11. bekannt → alle Thesen halten. Dividenden: keine Zahltage. Scan: geprüft Heidelberg Materials, Toyota, Sony, Aurubis, Wacker Chemie, Uniqa, Micron, Amphenol, AMD, Texas Instruments, Mercedes-Benz, BMW; aufgenommen Amphenol (Kandidat, KGV 2027e 20, PEG 1,0), Uniqa (Beobachten, Finanzen schon 17 %); verworfen Aurubis (−28 % unter 200-T-Linie, keine Schätzung), Wacker Chemie (EPS 2027e fällt auf 2,40), Micron (Steckbrief ohne KGV, Daten unplausibel), Mercedes/BMW (Abwärtstrend), AMD/TXN (Technologie über Arista/Alphabet vertreten). Quellen: federalreserve.gov, bls.gov, sec.gov (marktdaten.py sec), onvista-Steckbriefe, marktdaten.py depot/markt/luecken/scan (Tradegate, LS Exchange, Yahoo). Offen für nächsten Lauf: Asien-Lücke (Toyota/Sony: KGV aus IR-Primärquelle), Heidelberg über 200-T-Linie; Erste Group beobachten (Review 81,60); Orders Dezember nach Aufbauphase: 0."
+  },
+  {
+   "datum": "2026-12-18",
+   "depot": "ETF",
+   "entscheidung": "Kauf",
+   "text": "Kein Termin-Tag. Satelliten lagen mit 23,7 % unter der Untergrenze 25 % → 4. Satellit gekauft: VanEck Defense 90 Stk à 55,76 Brief (Tradegate 20:23:15, Geld 55,32, order-tauglich), ~5 % Zielgewicht. Steckbrief: Meldefonds (OeKB-Link geprüft), TER 0,55 %, 5,8 Mrd €, physisch, thes.; Rotation 1M +9,8 %, 3M +5,1 Pkt. vor MSCI World; These: mehrjährig steigende NATO-/EU-Verteidigungsbudgets. Watchlist-Einstieg (Rücksetzer ≥ 5 %) nicht abgewartet, weil die Satelliten-Untergrenze laut Regel Vorrang hat. Danach Kern ~66 %, Satelliten ~29 %, Cash 4,1 %. Übrige Gewichte im Ziel (MSCI World 55,2/55 %, EM IMI 12,0/12 %, Gesundheit 7,8/8 %, Japan 8,1/8 %, Indien 7,8/8 %). MSCI World 129,955 Geld (+1,7 %). Watchlist-Breite: neu VanEck Semiconductor (Kandidat, Meldefonds, TER 0,35 %, 7,3 Mrd €) als Ersatz für den gekauften Defense-ETF. Keine Ausschüttungen (alle thesaurierend). Quellen: marktdaten.py depot/kurse/etf/scan (Tradegate, justETF, onvista, my.oekb.at …?isin=IE000YYE6WK5), federalreserve.gov, bls.gov. Offen für nächsten Lauf: Quartalsprüfung 4.1.2027; Orders Dezember: 1 (nächster Satelliten-Wechsel frühestens Jänner)."
   }
  ],
  "watchlist": [
@@ -794,7 +840,7 @@
    "isin": "IE000YYE6WK5",
    "these": "Satellit Verteidigung: Meldefonds, TER 0,55 %, 6,0 Mrd €, physisch, thes.; Rotation +2,6, 1M +9 %, NATO-Budgets.",
    "einstieg": "Rücksetzer ≥ 5 % vom 1M-Hoch; max. 5 %.",
-   "status": "Kandidat"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-14",
@@ -819,7 +865,7 @@
    "depot": "Aktien",
    "name": "Heidelberg Materials",
    "isin": "DE0006047004",
-   "these": "Baustoffe (Lücke Grundstoffe/Bau): KGV 2026e 14,7/2027e 13,1, EPS +13 %/J, PEG 1,13, EK-Quote 49 %; 3M +20 % nach −54 % in 1J",
+   "these": "Zement/Baustoffe: KGV 2027e 11,6, PEG 0,99, EPS 2026e 12,70→2027e 14,34, Marge 10,1 %, EK-Quote 48,8 %; 4 % unter 200-T-Linie (Stand 18.12.).",
    "einstieg": "Kurs nachhaltig über der 200-Tage-Linie (aktuell −1,2 %)",
    "status": "Kandidat"
   },
@@ -867,6 +913,33 @@
    "these": "Bau Österreich/CEE: KGV 2027e 13,2, EPS 2025→2028e +5 %/J, PEG 1,51, Umsatz 18,7 Mrd (+7,4 %), EK-Rendite 16,3 %, EK-Quote 34,8 %, 19 % über 200-T-Linie, Div 2,6 %",
    "einstieg": "Rücksetzer Richtung 200-Tage-Linie bzw. < 105 € oder Infrastruktur-Katalysator; nur wenn Industrie < 15 %",
    "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-18",
+   "depot": "ETF",
+   "name": "VanEck Semiconductor UCITS ETF",
+   "isin": "IE00BMC38736",
+   "these": "Satellit Halbleiter antizyklisch: Meldefonds, TER 0,35 %, 7,3 Mrd €, physisch, thes.; 1J +41 %, aber 3M −17 % (Rotation −6,4) nach KI-Korrektur.",
+   "einstieg": "Rotation 3M wieder ≥ 0 Pkt. ggü. MSCI World; nur als Ersatz/Wechsel eines Satelliten (max. 1×/Monat).",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-18",
+   "depot": "Aktien",
+   "name": "Amphenol",
+   "isin": "US0320951017",
+   "these": "Steckverbinder/KI-Rechenzentren: KGV 2027e 20,2, PEG 1,04, EPS 2025→2027e 1,56→3,41, Nettomarge 18,6 %, EK-Rendite 32 %, über 200-T-Linie (+11 %).",
+   "einstieg": "Nur bei Technologie < 15 % und Cash > 6 %; Rücksetzer unter 75 € (Tradegate).",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-18",
+   "depot": "Aktien",
+   "name": "Uniqa",
+   "isin": "AT0000821103",
+   "these": "Österr. Versicherer: KGV 2027e 12,3, PEG 1,6, Div 4,1 %, EK-Rendite 13,8 %, 24 % über 200-T-Linie.",
+   "einstieg": "Nur wenn Finanzen < 15 % (derzeit 17,4 %) oder als Ersatz für Talanx/Erste Group.",
+   "status": "Beobachten"
   }
  ]
 }
