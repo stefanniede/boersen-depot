@@ -1,6 +1,6 @@
 {
  "beschreibung": "Trading-Agent: simuliertes Trading-Depot (Trade Republic AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-trading.md",
- "stand": "2026-12-18",
+ "stand": "2026-12-21",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -139,10 +139,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 1.9,
-   "kurs": 1.12,
-   "kurszeit": "2026-12-18 21:22",
+   "kurs": 1.15,
+   "kurszeit": "2026-12-21 09:35",
    "basiswert": "Puma",
-   "basiswert_kurs": 18.725,
+   "basiswert_kurs": 18.485,
    "ko_schwelle": 30.03309,
    "stop": 1.05,
    "ziel": 1.35,
@@ -156,10 +156,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 4.41,
-   "kurs": 5.77,
-   "kurszeit": "2026-12-18 21:43",
+   "kurs": 5.9,
+   "kurszeit": "2026-12-21 09:43",
    "basiswert": "Pfizer",
-   "basiswert_kurs": 25.86,
+   "basiswert_kurs": 25.79,
    "ko_schwelle": 31.09,
    "stop": 5.05,
    "ziel": 8.1,
@@ -173,8 +173,8 @@
    "typ": "Aktie",
    "richtung": "Long",
    "hebel": 1.0,
-   "kurs": 293.0,
-   "kurszeit": "2026-12-18 21:50",
+   "kurs": 294.1,
+   "kurszeit": "2026-12-21 09:44",
    "basiswert": "Jabil",
    "basiswert_kurs": 285.36,
    "stop": 282.0,
@@ -189,10 +189,10 @@
    "typ": "Knock-out",
    "richtung": "Long",
    "hebel": 2.62,
-   "kurs": 1.37,
-   "kurszeit": "2026-12-18 21:43",
+   "kurs": 1.49,
+   "kurszeit": "2026-12-21 09:43",
    "basiswert": "Cloudflare",
-   "basiswert_kurs": 373.82,
+   "basiswert_kurs": 374.83,
    "ko_schwelle": 228.984,
    "stop": 1.31,
    "ziel": 1.63,
@@ -206,10 +206,10 @@
    "typ": "Knock-out",
    "richtung": "Call",
    "hebel": 2.64,
-   "kurs": 8.06,
-   "kurszeit": "2026-12-18 21:47",
+   "kurs": 8.35,
+   "kurszeit": "2026-12-21 09:43",
    "basiswert": "Arista",
-   "basiswert_kurs": 225.18,
+   "basiswert_kurs": 226.2,
    "ko_schwelle": 140.59,
    "stop": 6.85,
    "ziel": 10.2,
@@ -223,10 +223,10 @@
    "typ": "Knock-out",
    "richtung": "Call",
    "hebel": 2.46,
-   "kurs": 1.21,
-   "kurszeit": "2026-12-18 21:48",
+   "kurs": 1.16,
+   "kurszeit": "2026-12-21 09:43",
    "basiswert": "Carnival",
-   "basiswert_kurs": 31.695,
+   "basiswert_kurs": 31.25,
    "ko_schwelle": 18.9368,
    "stop": 1.05,
    "ziel": 1.5,
@@ -451,6 +451,15 @@
    "exposure_quote": 1.492271966228228,
    "notiz": "21:43: Arista-Ausbruch (Call 1.245 Stk) und Carnival-Q4-Call (8.327 Stk) eröffnet; Exposure 149 %; keine Stops/KO ausgelöst; Cisco auf Watchlist",
    "benchmark": 130.265
+  },
+  {
+   "datum": "2026-12-21",
+   "zeit": "09:49",
+   "trading": 101164.9,
+   "cash": 41285.19,
+   "exposure_quote": 1.5097887409565969,
+   "notiz": "09:43 Mo: keine Orders; Stops und Ziele unberührt, keine KO-Schwelle berührt; Watchlist-Trigger nur vorbörslich nicht erfüllt; AppLovin als Kandidat aufgenommen",
+   "benchmark": 130.77
   }
  ],
  "journal": [
@@ -597,6 +606,12 @@
    "zeit": "21:51",
    "entscheidung": "Kauf",
    "text": "Lauf 21:43 Wien (Fr, letzter Lauf vor Wochenende; US-Börse bis 22:00 offen, Entscheidung auf Kurse 21:44 bis 21:48). RISIKO ZUERST: keine Warnungen, keine KO-Schwelle berührt (Spannen seit 15:49: Puma 18,55 bis 18,74 EUR, KO 30,03; Pfizer 25,59 bis 25,95 $, KO 31,09; Cloudflare 370,3 bis 387,5 $, KO 228,98), keine Stops ausgelöst (Puma Geld 1,12 vs Stop 1,05; Pfizer 5,77 vs 5,05; Jabil 293,0 vs 282 €; Cloudflare 1,37 vs 1,31). Marktlage: S&P 500 +1,5 %, Nasdaq 100 +1,4 %, Dow +1,4 %, VIX 17,5 (-14 %), US-Rendite 10J 4,98 %, Brent 88 $, Gold -1,7 %, EUR/USD 1,07, Bitcoin 42.600 € (+2,1 %). Treiber: Chip-/KI-Erholung nach Micron-Sell-the-News (Infineon, ASML, NVIDIA +1,5 %) und Cyber-Rotation (CRWD +6 %, FTNT +5 %, PANW +5 %). ENTSCHEIDUNGEN: (1) KAUF ARISTA NETWORKS Turbo Call HSBC DE000HM49BS2 (KO 140,59, Hebel 2,64): Trigger Schluss > 222 $ erfüllt (226,01 $ Yahoo 21:45), 1.245 Stk zu 8,16 € Brief (Tradegate/Emittent, HSBC außerbörslich 21:47:51, ORDER-TAUGLICH), Einsatz 10.159 € = 10 % Depotwert, Stop Arista 214 $ (Produkt 6,85), Ziel 250 $ (Produkt 10,20), C/R 2,0 auf Basiswert; Spread 1,2 % (Vorzug 1 % knapp verfehlt, Regeln: bevorzugt). (2) KAUF CARNIVAL Turbo Call HSBC DE000HT4GR33 (KO 18,94, Hebel 2,46): Trigger Schluss > 31,3 $ erfüllt (31,7 $), Q4-Zahlen 8-K 18.12. 15:16 Wien (adj. EPS 0,24 $, Guidance +20 %, Rekordumsatz 6,5 Mrd $, Dividende +33 %), 8.327 Stk zu 1,22 € Brief (HSBC außerbörslich 21:48:19, ORDER-TAUGLICH, Spread 0,8 %), Einsatz 10.159 € = 10 %, Stop Carnival 30,2 $ (Produkt 1,05; Plan 29,4 $ auf 30,2 $ angehoben, damit C/R 2,2 statt 1,4), Ziel 35 $ (Produkt 1,50). KEIN TRADE: Micron (802 $ über Short-Trigger 770 $), Oracle (ca. 120,5 $ knapp über 120 $, aber keine Produkte mit Kurs: DE000HM7YBA9 und DE000HM8DVV5 ohne Kurs), Darden (248,5 $ knapp über 248 $, aber HSBC-Produkte zu breit: DE000HS8RZ95 Spread 2,7 %, DE000HT03P00 Spread 2,3 %), Palo Alto (489 $ unter 500 $), Nike (32 $ über Short 31 $), Accenture (ca. 224 $ über Short 210 $). SCAN: geprüft ca. 25 (APP, CRWV, AXON, CRWD, FTNT, CSCO, PLTR, IBM, MSFT, BB, TXN, NCLH, SEALSQ, IRWD, ULCC, Infineon, ASML, SAP, Ferrari, adidas, TKMS, Aixtron, Wienerberger, Nemetschek, Energiekontor, Dürr, SMA Solar); aufgenommen Cisco (Momentum-Ausbruch über 131,5 $ auf Watchlist, Stop 127 $, Ziel 142 $); verworfen Palantir (1M +30 %, aber keine belegte Nachricht), BlackBerry (+9 %, 1M +49 %, Grund nicht belegt, Pump-Gefahr), APP (gemischter Trend, -33 % vom Hoch, ohne Nachricht), Quantum-Werte RGTI/QNT/IONQ/QBTS (Abwärts- bzw. gemischter Trend, Kurssprünge ohne Nachricht), Infineon/ASML (DAX-Daten vom 17:39 veraltet, kein Katalysator). QUELLEN: marktdaten.py depot/markt/scan/spanne (PUM.DE, PFE, NET); kurse DE000HM49BS2, DE000HT4GR33, DE000HS8RZ95, DE000HT03P00, DE000HM7YBA9, DE000HM8DVV5; SEC: Carnival 8-K 18.12. 15:16 Wien (sec.gov/Archives/edgar/data/815097/000081509726000121/ccl-20261218.htm), Arista nur Form 4/144 (keine Unternehmensmeldung), Cisco und Palantir keine Unternehmensmeldung 18.12.; WebSearch zu Arista, Carnival, Micron, Palantir, Cisco und Produktsuche (keine verlässlichen Meldungen zum 18.12. gefunden, Tagesgründe bei Arista und Palantir nicht belegt); EZB-Seite per curl nicht abrufbar (leere Antwort). BESTAND: Cash 41.285 €, Exposure 149 % (Freitag-Grenze 200 % eingehalten), Drawdown -1,8 %, Drawdown-Bremse nicht aktiv. OFFEN FÜR NÄCHSTEN LAUF: MO 21.12. 9:43: Arista Stop 6,85 (Geld 8,06) / Ziel 10,20; Carnival Stop 1,05 / Ziel 1,50; Cloudflare Stop 1,31 (Geld 1,37, nur 4,6 % Abstand); Puma Stop 1,05 / Ziel 1,35; Pfizer Stop 5,05 / Ziel 8,10; Jabil Stop 282 € / Ziel 310 €; Oracle Schluss > 120 $ neu prüfen (Produkt suchen, Stop 115,5, Ziel 135); Darden Produkt mit Spread unter 1 % suchen (Trigger 248 $); Cisco Trigger Schluss > 131,5 $; Palo Alto Schluss > 500 $; Micron Short < 770 $ (verwerfen bis 23.12.); Accenture Short < 210 $ (verwerfen bis 23.12.); Nike Short < 31 $ (verwerfen bis 21.12.); MO: Watchlist Arista/Carnival in Position überführt."
+  },
+  {
+   "datum": "2026-12-21",
+   "zeit": "09:49",
+   "entscheidung": "Kein Trade",
+   "text": "Lauf 9:43 Wien (Mo 21.12., Europa-Eröffnung, US-Vorbörse). RISIKO ZUERST: keine Warnungen. Stops unberührt (Geld vs Stop): Puma 1,15 vs 1,05; Pfizer 5,90 vs 5,05; Jabil 294,1 vs 282 €; Cloudflare 1,49 vs 1,31; Arista 8,35 vs 6,85; Carnival 1,16 vs 1,05. Kursziele nicht erreicht (Puma 1,35, Pfizer 8,10, Jabil 310 €, Cloudflare 1,63, Arista 10,20, Carnival 1,50). KO-Schwellen nicht berührt (Spannen seit 18.12. 21:51): Puma 18,45 bis 18,75 €, KO 30,03; Pfizer 25,74 bis 26,83 $, KO 31,09; Cloudflare 373,6 bis 380,5 $, KO 228,98; Arista 225,1 bis 228,0 $, KO 140,59; Carnival 29,6 bis 31,5 $, KO 18,94. Drawdown-Bremse nicht aktiv (Drawdown -0,4 %).\nMarktlage: S&P-500-Future +0,3 %, Nasdaq-Future +0,6 %, DAX +0,6 % (9:29), VIX 17,8, US-Rendite 10J 4,98 %, Brent 87,5 $, Gold -0,5 %, EUR/USD 1,07, Bitcoin 42.786 € (-1,5 %).\nNachrichtenlage Positionen: Pfizer Guidance-Release 15.12. (2027-Umsatz 58–61 Mrd. $ nach 62–64 Mrd. 2026) stützt die Put-Position. Jabil Q4 16.12.: Guidance-Anhebung (FY27 EPS 22,25 $ statt 17,55), Aktie +20 %; Long bleibt bis Ziel 310 €, Stop 282 €. Cyber-Rally (PANW, CRWD, FTNT) seit Wochen parabolisch, Gewinnmitnahmen gemeldet, Burry-Shorts. Carnival/NCLH: Q4 18.12. (Rekordumsatz 27,7 Mrd. $, Dividende +33 %).\nENTSCHEIDUNG: KEIN TRADE. Watchlist-Trigger sind nur vorbörslich, nicht per Schluss erfüllt: Oracle (Vorbörse ca. 125 $ über 120 $, kein Produkt mit Kurs), Palo Alto (Vorbörse ca. 504 $ über 500 $), Darden (Vorbörse 244–249 $ um 248 $, Produkt-Spread zu breit), Cisco (ca. 131 $ unter 131,5 $). Short-Trigger nicht erfüllt: Micron (ca. 816 $ über 770 $), Accenture (ca. 223 $ über 210 $). Nike Short < 31 $ nicht erfüllt (Fr-Schluss 31,75 $), verworfen.\nSCAN: geprüft ca. 50 Treffer (DAX, MDAX, SDAX, ATX, Euro Stoxx 50, Dow, Nasdaq 100, S&P 500, Trend-Aktien, Krypto). Aufgenommen: AppLovin (Criteo-Übernahmeangebot ca. 1,5 Mrd. $, Mizuho Outperform 550 $; Trigger Schluss > 500 $, Stop 475 $, Ziel 550 $; Trend gemischt, daher Kandidat). Verworfen: MTU (+5,9 % Vorbörse, kein belegter Auslöser), Salzgitter (Kurssprung ohne belegte Nachricht), CrowdStrike (parabolische Cyber-Rally, Gewinnmitnahmen, Burry-Short), Texas Instruments (Goldman-Hochstufung 3.12., Katalysator zu alt, Q4-Zahlen erst Ende Januar), Norwegian Cruise (Korrelation zur Carnival-Position), Radware, ChargePoint, Quantum-Werte (Pump-Gefahr, keine Nachricht), Fortinet (keine belegte Nachricht). Quartalszahlen-Kalender (nasdaq.com) im Scan nicht abrufbar (Timeout).\nQUELLEN: marktdaten.py depot/markt/scan/spanne (PUM.DE, PFE, NET, ANET, CCL, ORCL, MU, NKE, ACN, PANW, DRI, CSCO); Fed-Pressemitteilungen per curl (federalreserve.gov/newsevents/pressreleases.htm, Ausschnitt ohne auswertbare neue Mitteilung); EZB-Seite per curl (ecb.europa.eu/press/pr/html/index.en.html) leer, nicht abrufbar; SEC Carnival 8-K 18.12. (sec.gov/Archives/edgar/data/815097/000081509726000121/ccl-20261218.htm); WebSearch zu Pfizer, Jabil, Cyber-Rally, CRWD, PANW/FTNT, MTU, Salzgitter, TXN, NCLH, APP, ANET, Oracle, Wochenausblick (kein Wochenausblick für 21.12. gefunden; Oracle-Vorbörse nicht verifiziert).\nBESTAND: Depotwert 101.164,90 €, Cash 41.285 €, Exposure 151 % (Freitag-Grenze 200 % eingehalten), 6 Positionen, Benchmark MSCI World 130,77 (Freitag 21:51: 130,27).\nOFFEN FÜR NÄCHSTEN LAUF: 15:43 (kurz nach US-Eröffnung): Oracle Schluss > 120 $ prüfen (Produkt suchen, Stop 115,5 $, Ziel 135 $); Palo Alto Schluss > 500 $ (nur halbe Größe, Stop 470 $, Ziel 540 $, Produktsuche); Cisco Schluss > 131,5 $ (Stop 127 $, Ziel 142 $); Darden Schluss > 248 $ (Produkt mit Spread unter 1 % suchen); AppLovin Schluss > 500 $ (Produkt suchen). Micron und Accenture Short-Trigger bis 23.12. prüfen. Stops der Positionen unverändert (siehe oben). 21:43: Exposure ≤ 200 % für Freitag-Wochenende beachten. Dezember-Zinsen werden im ersten Lauf im Januar gebucht (Cash-Satz 2,50 % bis 22.12., ab 23.12. 2,75 %)."
   }
  ],
  "watchlist": [
@@ -701,7 +716,7 @@
    "name": "Oracle",
    "isin": "US68389X1054",
    "these": "Q2-FY27-Zahlen Mo 14.12. nachbörslich (≈22:05 Wien): Konsens EPS ~1,88 $, Umsatz ~21,3 Mrd $; Fokus Capex > operativer Cashflow, Finanzierung; Aktie −60 % vom Hoch, 97,18 $ (LS 92,42/92,56 €)",
-   "einstieg": "18.12. 21:45: Oracle ≈ 120,5 $ (Tradegate 112,58 € × 1,07) → Schluss > 120 $ knapp erfüllt, aber keine Produkte mit Kurs (DE000HM7YBA9, DE000HM8DVV5 ohne Kurs) → keine Order; Stop 115,5 $, Ziel 135 $; HSBC/SG-Call mit Hebel ≤ 5 neu suchen; Entscheidung Mo 21.12. 21:43",
+   "einstieg": "Trigger Schluss > 120 $ (Fr-Schluss 120,46 $, faktisch knapp erfüllt, aber kein Produkt mit Kurs gefunden); Mo-Vorbörse Tradegate 116,8 € ≈ 125 $, nicht Schluss; Stop 115,5 $; Ziel 135 $; nächster Lauf Schluss prüfen, Produktsuche",
    "status": "Beobachten"
   },
   {
@@ -741,7 +756,7 @@
    "name": "Micron",
    "isin": "US5951121038",
    "these": "Q1-FY27-Zahlen Do 17.12. nachbörslich (Konsens EPS ~38,3 $, Umsatz ~62 Mrd $, Bruttomarge-Guidance 86,25 % als 'Boden', Backlog ~150 Mrd $, erste Guidance mit 2027-Preisen); Aktie ~743 $ rund ein Drittel unter Hoch, Leitwert für Chips (Infineon/ASML/Siltronic heute +2–4 %)",
-   "einstieg": "18.12. 21:45: Micron ≈ 802 $ (Yahoo, -6,7 % nach Q1-Zahlen, Sell-the-News), Short-Trigger < 770 $ nicht erfüllt; Stop 815 $, Ziel 680 $; Put HSBC/SG Hebel ≤ 5 suchen; bis 23.12. sonst verwerfen",
+   "einstieg": "Short Trigger Schluss < 770 $ (Fr-Schluss 806,37 $; Mo-Vorbörse Tradegate 763 € ≈ 816 $, nicht erfüllt); Stop 830 $; Ziel 720 $; verwerfen bis 23.12.",
    "status": "Beobachten"
   },
   {
@@ -749,16 +764,16 @@
    "name": "Nike",
    "isin": "US6541061031",
    "these": "Q2-FY27-Zahlen Do 17.12. nachbörslich (Konsens EPS 0,36 $, Umsatz 11,1 Mrd $, China −26 % im Q1, Optionen implizieren ±7,4 %); Aktie 33,8 $ unter 200-Tage-Linie 42,4 $; Folgewirkung auf Puma-Short (adidas/Puma)",
-   "einstieg": "18.12. 9:43: Q2 Umsatz 11,0 Mrd $ (−11 %), EPS 0,37 $ (≈ Konsens), China/Nordamerika rückläufig; nachbörslich 32,55–34,66 $, LS 30,95 € ≈ 33,1 $ – kein Trigger. Short < 31 $ (Stop 33,5/Ziel 26), Long > 37,5 $; ohne Trigger bis 21.12. verwerfen",
-   "status": "Beobachten"
+   "einstieg": "Short < 31 $ bis 21.12. nicht erfüllt (Fr-Schluss 31,75 $; Mo-Vorbörse Tradegate ca. 31,6 $); verworfen",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-16",
    "name": "Accenture",
    "isin": "IE00B4BNMY34",
    "these": "Q1-FY27-Zahlen Do 17.12. vorbörslich (EPS-Erwartung 3,90 $ vs. 3,94 Vorjahr); Aktie 16.12. −3,6 % auf 219,5 $ vor Zahlen, IT-Dienstleister unter KI-Disruptionsdruck, Abwärtstrend",
-   "einstieg": "Zahlen 17.12. (8-K Ex. 99): Umsatz 19,4 Mrd $ (+5 % lokal), GAAP-EPS 4,06 $, Bookings 21,5 Mrd $ (+2 %), EPS-Guidance FX-bedingt gesenkt auf 14,11–14,53 $; Aktie vorbörslich Hoch 240,3 $ → 214,3 $ (Umkehr). Short bei < 210 $ (Stop 222 $, Ziel 186 $), Produkt Turbo Put HSBC/SG Hebel ≤ 5 suchen; bis 23.12. sonst verwerfen",
-   "status": "Kandidat"
+   "einstieg": "Short Trigger Schluss < 210 $ (Fr-Schluss 222,15 $; Mo-Vorbörse 208–210 € ≈ 223–225 $, nicht erfüllt); Katalysator fehlt (kein Unternehmensnews gefunden); verwerfen bis 23.12.",
+   "status": "Beobachten"
   },
   {
    "datum": "2026-12-17",
@@ -781,7 +796,7 @@
    "name": "Palo Alto Networks",
    "isin": "US6974351057",
    "these": "Cyber-Rally (PANW +6 % auf 494 $, 52W-Hoch, CrowdStrike/Fortinet/Okta/Rubrik/Netskope +3–9 %), intakter Aufwärtstrend, 1M +45 %; Katalysator Sektor-Rotation aus Chips (Micron/SanDisk −7 %) in Software-Security; Einzelnachricht nicht belegt",
-   "einstieg": "18.12. 21:45: Kurs 489 $ (Yahoo 488,9), Trigger Schluss > 500 $ nicht erfüllt; Ausbruchsniveau bleibt; Stop 470 $; Ziel 560 $; Turbo Call HSBC/SG Hebel ≤ 5 suchen",
+   "einstieg": "Trigger Schluss > 500 $ (Fr-Schluss 487,45 $; Mo-Vorbörse Tradegate ca. 504 $, nicht Schluss); Cyber-Rally parabolisch (1M +43 %, Burry-Short-Meldung, Gewinnmitnahmen), daher nur mit halber Größe; Stop 470 $; Ziel 540 $",
    "status": "Beobachten"
   },
   {
@@ -789,7 +804,7 @@
    "name": "Darden Restaurants",
    "isin": "US2371941053",
    "these": "Q2-FY27 (8-K Ex. 99.1, 18.12. 13:04 Wien): Umsatz +6 % auf 3,29 Mrd $, SSS +3,0 % (Olive Garden +3,7 %), EPS 2,21 $, Ausblick aktualisiert; Aktie +5 % auf ~244 $ am 52W-Hoch, Aufwärtstrend",
-   "einstieg": "18.12. 21:45: Trigger Schluss > 248 $ knapp erfüllt (248,5 $ Yahoo), aber keine ordertauglichen Produkte mit Spread ≤ 1 %: DE000HS8RZ95 (HSBC, Geld 0,72/Brief 0,74, Spread 2,7 %, Hebel 3,18, KO 171,56), DE000HT03P00 (HSBC, 6,89/7,05, Spread 2,3 %, Hebel 3,37, KO 174,74) → keine Order; Stop 236 $, Ziel 272 $; Produkt bis 21.12. neu suchen",
+   "einstieg": "Trigger Schluss > 248 $ (Fr-Schluss 245,37 $; Mo-Vorbörse Tradegate 228–233 € breit, nicht erfüllt); Produkt Spread zu breit (DE000HS8RZ95 2,7 %, DE000HT03P00 2,3 %)",
    "status": "Beobachten"
   },
   {
@@ -797,7 +812,15 @@
    "name": "Cisco",
    "isin": "US17275R1023",
    "these": "Momentum-Ausbruch KI-Netzwerk: 18.12. +4,4 % auf ~130,7 $ (Dow-Führer), Aufwärtstrend, am 52W-Hoch (Juni-Schlusshoch 130 $), 1M +35 %, 1J +70 %; Katalysator: Rekordumsatz/KI-Infrastruktur-Nachfrage (Q1-Beat, siehe Trend-Analysen), keine neue Einzelnachricht belegt",
-   "einstieg": "Trigger Schluss > 131,5 $ (Ausbruch über Hoch); Stop 127 $; Ziel 142 $ (C/R ≈ 2,3); Produkt HSBC/SG Turbo Call Hebel ≤ 5 vorwählen; bis 28.12. ohne Trigger verwerfen",
+   "einstieg": "Trigger Schluss > 131,5 $ (Fr-Schluss 130,97 $, Mo-Vorbörse ca. 131 $, nicht erfüllt); Stop 127 $; Ziel 142 $; Produkt noch offen",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-21",
+   "name": "AppLovin",
+   "isin": "US03831W1080",
+   "these": "Übernahmeangebot Criteo (ca. 1,5 Mrd. $, unverbindlich/unbestätigt laut TIKR), Mizuho Outperform Ziel 550 $ (16.12.), Kurssprung 18.12. +7 bis 9 %; Trend gemischt, ca. -33 % vom Hoch",
+   "einstieg": "Trigger Schluss > 500 $; Stop 475 $; Ziel 550 $ (C/R ca. 2:1); Produkt noch nicht gesucht (Hebel-Setup erst nach Trigger)",
    "status": "Kandidat"
   }
  ]
