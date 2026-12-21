@@ -1,6 +1,6 @@
 {
  "beschreibung": "Langfrist-Agent: simuliertes Aktien- und ETF-Depot (flatex AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-langfrist.md",
- "stand": "2026-12-18",
+ "stand": "2026-12-21",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -221,6 +221,18 @@
    "kurs": 55.76,
    "fremdspesen": 0.85,
    "begruendung": "4. Satellit, da Satelliten 23,7 % < 25 % Untergrenze: europäische/westliche Verteidigungsausgaben steigen mehrjährig (NATO-Ziele), Rotation 1M +9,8 %, 3M +5,1 Pkt. vor MSCI World; Meldefonds, TER 0,55 %, 5,8 Mrd €, physisch, thes. (marktdaten.py etf). Tradegate Geld 55,32 / Brief 55,76, 18.12.2026 20:23:15 (marktdaten.py kurse), order-tauglich"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "typ": "Kauf",
+   "name": "Phillips 66",
+   "isin": "US7185461040",
+   "handelsplatz": "Tradegate",
+   "stueck": 18.0,
+   "kurs": 232.7,
+   "fremdspesen": 0.85,
+   "begruendung": "Energie-Beimischung: KGV 2026e 7,1, EK-Rendite 15,5 %, über 200-T-Linie, Brent 88 $ (>80 hmBcBedingung); Watchlist-Einstieg erfüllt (Kurs ≤ 235 €). Tradegate Brief 232,70 / Geld 232,20, ORDER-TAUGLICH 20:21:19 Wien (marktdaten.py depot langfrist)"
   }
  ],
  "positionen": [
@@ -230,8 +242,8 @@
    "name": "Alphabet Inc. Class A",
    "ticker": "GOOGL",
    "handelsplatz": "Tradegate",
-   "kurs": 264.75,
-   "kursdatum": "2026-12-18",
+   "kurs": 270.75,
+   "kursdatum": "2026-12-21",
    "kategorie": "Kommunikation/Tech",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -243,8 +255,8 @@
    "name": "Eli Lilly & Co.",
    "ticker": "LLY",
    "handelsplatz": "Tradegate",
-   "kurs": 1229.8,
-   "kursdatum": "2026-12-18",
+   "kurs": 1222.6,
+   "kursdatum": "2026-12-21",
    "kategorie": "Gesundheit",
    "region": "USA",
    "kaufdatum": "2026-12-09",
@@ -256,8 +268,8 @@
    "name": "Erste Group Bank AG",
    "ticker": "EBS",
    "handelsplatz": "Tradegate",
-   "kurs": 103.3,
-   "kursdatum": "2026-12-18",
+   "kurs": 104.1,
+   "kursdatum": "2026-12-21",
    "kategorie": "Finanzen",
    "region": "Europa (AT/CEE)",
    "kaufdatum": "2026-12-09",
@@ -269,8 +281,8 @@
    "name": "iShares Core MSCI World UCITS ETF (Acc)",
    "ticker": "EUNL",
    "handelsplatz": "Tradegate",
-   "kurs": 129.965,
-   "kursdatum": "2026-12-18",
+   "kurs": 130.645,
+   "kursdatum": "2026-12-21",
    "kategorie": "Kern",
    "region": "MSCI World",
    "kaufdatum": "2026-12-09",
@@ -283,8 +295,8 @@
    "name": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
    "ticker": "IS3N",
    "handelsplatz": "Tradegate",
-   "kurs": 44.802,
-   "kursdatum": "2026-12-18",
+   "kurs": 44.91,
+   "kursdatum": "2026-12-21",
    "kategorie": "Kern",
    "region": "MSCI EM IMI",
    "kaufdatum": "2026-12-09",
@@ -297,8 +309,8 @@
    "name": "Sanofi",
    "ticker": "SAN",
    "handelsplatz": "Tradegate",
-   "kurs": 97.35,
-   "kursdatum": "2026-12-18",
+   "kurs": 97.81,
+   "kursdatum": "2026-12-21",
    "kategorie": "Gesundheit",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -310,8 +322,8 @@
    "name": "Talanx",
    "ticker": "TLX",
    "handelsplatz": "Tradegate",
-   "kurs": 136.3,
-   "kursdatum": "2026-12-18",
+   "kurs": 138.0,
+   "kursdatum": "2026-12-21",
    "kategorie": "Finanzen",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -323,8 +335,8 @@
    "name": "Verbund",
    "ticker": "VER",
    "handelsplatz": "Tradegate",
-   "kurs": 66.45,
-   "kursdatum": "2026-12-18",
+   "kurs": 67.9,
+   "kursdatum": "2026-12-21",
    "kategorie": "Versorger",
    "region": "Europa",
    "kaufdatum": "2026-12-11",
@@ -336,8 +348,8 @@
    "name": "Xtrackers MSCI World Health Care UCITS ETF 1C",
    "ticker": "XDWH",
    "handelsplatz": "Tradegate",
-   "kurs": 61.3,
-   "kursdatum": "2026-12-18",
+   "kurs": 61.28,
+   "kursdatum": "2026-12-21",
    "kategorie": "Satellit",
    "region": "MSCI World Health Care",
    "kaufdatum": "2026-12-11",
@@ -350,8 +362,8 @@
    "name": "iShares Core MSCI Japan IMI UCITS ETF",
    "ticker": "SJPA",
    "handelsplatz": "Tradegate",
-   "kurs": 72.3515,
-   "kursdatum": "2026-12-18",
+   "kurs": 72.5692,
+   "kursdatum": "2026-12-21",
    "kategorie": "Satellit",
    "region": "MSCI Japan IMI",
    "kaufdatum": "2026-12-11",
@@ -364,8 +376,8 @@
    "name": "Arista Networks",
    "ticker": "ANET",
    "handelsplatz": "Tradegate",
-   "kurs": 210.55,
-   "kursdatum": "2026-12-18",
+   "kurs": 215.65,
+   "kursdatum": "2026-12-21",
    "kategorie": "Technologie",
    "region": "Nordamerika",
    "kaufdatum": "2026-12-14",
@@ -377,8 +389,8 @@
    "name": "Siemens",
    "ticker": "SIE",
    "handelsplatz": "Tradegate",
-   "kurs": 255.45,
-   "kursdatum": "2026-12-18",
+   "kurs": 258.25,
+   "kursdatum": "2026-12-21",
    "kategorie": "Industrie",
    "region": "Europa",
    "kaufdatum": "2026-12-14",
@@ -390,8 +402,8 @@
    "name": "Canadian Natural Resources",
    "ticker": "CNQ",
    "handelsplatz": "Tradegate",
-   "kurs": 41.34,
-   "kursdatum": "2026-12-18",
+   "kurs": 41.79,
+   "kursdatum": "2026-12-21",
    "kategorie": "Energie",
    "region": "Nordamerika",
    "kaufdatum": "2026-12-14",
@@ -403,8 +415,8 @@
    "name": "iShares MSCI India UCITS ETF",
    "ticker": "NDIA",
    "handelsplatz": "Tradegate",
-   "kurs": 8.883,
-   "kursdatum": "2026-12-18",
+   "kurs": 8.813,
+   "kursdatum": "2026-12-21",
    "kategorie": "Satellit",
    "region": "Indien",
    "kaufdatum": "2026-12-14",
@@ -417,8 +429,8 @@
    "name": "Henkel Vz.",
    "ticker": "HEN3",
    "handelsplatz": "Tradegate",
-   "kurs": 85.94,
-   "kursdatum": "2026-12-18",
+   "kurs": 85.84,
+   "kursdatum": "2026-12-21",
    "kategorie": "Konsum zyklisch",
    "region": "Europa",
    "kaufdatum": "2026-12-15",
@@ -430,8 +442,8 @@
    "name": "Nestlé",
    "ticker": "NESN",
    "handelsplatz": "Tradegate",
-   "kurs": 91.55,
-   "kursdatum": "2026-12-18",
+   "kurs": 91.69,
+   "kursdatum": "2026-12-21",
    "kategorie": "Konsum Basis",
    "region": "Europa",
    "kaufdatum": "2026-12-15",
@@ -443,13 +455,26 @@
    "name": "VanEck Defense UCITS ETF",
    "ticker": "DFNS",
    "handelsplatz": "Tradegate",
-   "kurs": 55.33,
-   "kursdatum": "2026-12-18",
+   "kurs": 56.99,
+   "kursdatum": "2026-12-21",
    "kategorie": "Satellit",
    "region": "Verteidigung",
    "kaufdatum": "2026-12-18",
    "zielgewicht": 0.05,
    "these": "Satellit Verteidigung: mehrjähriger Anstieg der Rüstungsbudgets in Europa/NATO; Bruch, wenn Rotation 3M deutlich unter MSCI World (< −10 Pkt.) oder Budgets gekürzt werden."
+  },
+  {
+   "isin": "US7185461040",
+   "depot": "Aktien",
+   "name": "Phillips 66",
+   "ticker": "PSX",
+   "handelsplatz": "Tradegate",
+   "kurs": 231.4,
+   "kursdatum": "2026-12-21",
+   "kategorie": "Energie",
+   "region": "Nordamerika",
+   "kaufdatum": "2026-12-21",
+   "these": "Energie-Beimischung: KGV 2026e 7,1, EK-Rendite 15,5 %, Raffineriemargen bei Brent 88 $; Bruch-Kriterium: Brent unter 75 $ über ein Quartal oder Raffineriemarge kollabiert (EPS 2027e 28,6 $ fällt weiter)"
   }
  ],
  "verlauf": [
@@ -516,6 +541,14 @@
    "gesamt": 200837.85,
    "notiz": "ETF: Kauf VanEck Defense (4. Satellit); Aktien halten; großer Verfall, VIX 17,8, S&P 500 +1,3 %",
    "benchmark": 129.965
+  },
+  {
+   "datum": "2026-12-21",
+   "aktien": 100487.65,
+   "etf": 101696.43,
+   "gesamt": 202184.08,
+   "notiz": "Aktien: Kauf Phillips 66 (18 Stk, Cash 3,8 %); ETF: halten; MSCI World 130,645; Scan geprüft, Scout24 + Texas Instruments aufgenommen",
+   "benchmark": 130.645
   }
  ],
  "journal": [
@@ -632,6 +665,24 @@
    "depot": "ETF",
    "entscheidung": "Kauf",
    "text": "Kein Termin-Tag. Satelliten lagen mit 23,7 % unter der Untergrenze 25 % → 4. Satellit gekauft: VanEck Defense 90 Stk à 55,76 Brief (Tradegate 20:23:15, Geld 55,32, order-tauglich), ~5 % Zielgewicht. Steckbrief: Meldefonds (OeKB-Link geprüft), TER 0,55 %, 5,8 Mrd €, physisch, thes.; Rotation 1M +9,8 %, 3M +5,1 Pkt. vor MSCI World; These: mehrjährig steigende NATO-/EU-Verteidigungsbudgets. Watchlist-Einstieg (Rücksetzer ≥ 5 %) nicht abgewartet, weil die Satelliten-Untergrenze laut Regel Vorrang hat. Danach Kern ~66 %, Satelliten ~29 %, Cash 4,1 %. Übrige Gewichte im Ziel (MSCI World 55,2/55 %, EM IMI 12,0/12 %, Gesundheit 7,8/8 %, Japan 8,1/8 %, Indien 7,8/8 %). MSCI World 129,955 Geld (+1,7 %). Watchlist-Breite: neu VanEck Semiconductor (Kandidat, Meldefonds, TER 0,35 %, 7,3 Mrd €) als Ersatz für den gekauften Defense-ETF. Keine Ausschüttungen (alle thesaurierend). Quellen: marktdaten.py depot/kurse/etf/scan (Tradegate, justETF, onvista, my.oekb.at …?isin=IE000YYE6WK5), federalreserve.gov, bls.gov. Offen für nächsten Lauf: Quartalsprüfung 4.1.2027; Orders Dezember: 1 (nächster Satelliten-Wechsel frühestens Jänner)."
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "entscheidung": "Kauf",
+   "text": "Kein Termin-Tag (Fed 9.12. und US-CPI 10.12. vorbei, EZB 17.12. vorbei; federalreserve.gov/monetarypolicy/fomccalendars.htm, bls.gov/schedule/news_release/cpi.htm, ecb.europa.eu). Markt fest: DAX +1,3 %, ATX +1,0 %, S&P 500 +0,5 %, VIX 17,2, US-10J 5,02 %, Brent 88,4, Gold −1,1 %, EUR/USD 1,07. KAUF Phillips 66 (Energie-Beimischung) 18 Stk à 232,70 Brief (Tradegate 20:21:19, Geld 232,20, ORDER-TAUGLICH), Kurswert 4.188,60 €, ca. 4,2 % Depotwert. Steckbrief: KGV 2026e 7,1, KGV 2027e 8,1, EK-Rendite 15,5 %, Div 2,1 %, 23 % über 200-T-Linie; Watchlist-Bedingung erfüllt (Brent > 80 USD, Kurs ≤ 235 €). Energie 7,9 → ca. 12 %, Nordamerika 36 → ca. 40 %. Cash 3,8 %, investiert 96 %. Risiko: EPS 2027e fällt (28,6 USD nach 32,5), Raffineriemarge zyklisch. Microsoft (Bedingung ≤ 450 € erfüllt, Brief 429,60) bewusst NICHT gekauft: Steckbrief liefert kein KGV, onvista-Daten widersprüchlich (1 J −32 %, 3 M −42 %, Kurs in USD) und Cash reicht nur für einen Kauf. Amphenol (Rücksetzer < 75 € erfüllt) nicht gekauft: Bedingung Cash > 6 % nicht erfüllt. Heidelberg Materials (4 % unter 200-T-Linie), Toyota (KGV fehlt, Kurs 20,18 > 18 €), CTS Eventim (74,50 > 68 €), IONOS (38 > 33 €), Münchener Rück (579 > 570 €): Einstiegsbedingungen nicht erfüllt. These-Check: Alphabet und Arista nur Form 4/144 (sec.gov via marktdaten.py sec), Lilly 8-K 7.12. bereits bekannt, CNR keine neuen Zahlen → alle Thesen halten. Dividenden: keine Zahltage im Zeitraum. Scan (Wochen-Scan, Europa im Aufwärtstrend und Ausverkauf, USA, ETF-Rotation): geprüft Scout24, Porsche Holding, Siemens Healthineers, Texas Instruments, NetApp, Valero, Cloudflare, Palantir, Dollar General (9 neue, davon 3 außerhalb NA); aufgenommen Scout24 (Kandidat), Texas Instruments (Kandidat); verworfen Porsche Holding (EPS −62 %), Healthineers, NetApp, Dollar General (kein KGV), Valero (EPS-Schätzung unplausibel), Cloudflare (KGV ~2.300), Palantir (KGV 87). Quellen: onvista-Steckbriefe, Tradegate (marktdaten.py depot/kurse), SEC EDGAR (marktdaten.py sec), federalreserve.gov, ecb.europa.eu, bls.gov. Offen für nächsten Lauf: Microsoft Forward-KGV aus IR-Quelle klären (Kandidat, Bedingung erfüllt); Amphenol bei Cash > 6 %; Heidelberg/Toyota/CTS/IONOS/Münchener Rück bei Erfüllung; Q4-Zahlen ab Ende Januar (Alphabet, Lilly, Arista); Orders nach Aufbau im Dezember: 1."
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "ETF",
+   "entscheidung": "Halten",
+   "text": "Kein Termin-Tag (Fed, CPI und EZB vorbei; federalreserve.gov, bls.gov, ecb.europa.eu). Aufbauphase beendet (95,9 % investiert). Gewichte im Ziel (keine Abweichung > 5 Pkt.): MSCI World 55,3/55 %, EM IMI 12,1/12 %, Gesundheit 7,7/8 %, Japan 8,1/8 %, Indien 7,7/8 %, Defense 5,1/5 %; Kern 67,3 %, Satelliten 28,6 % (über 25 %). MSCI World 130,65 Geld (+1,5 % ggü. 18.12.), Depot 1,7 % im Plus. Rotation: Nasdaq Biotech +11,1 Pkt. führt (Kandidat auf Watchlist; Einstieg laut Regel erst bei Quartalsprüfung 4.1.2027), Halbleiter −0,7 (Kandidat nicht ersetzt); keine Satelliten-Wechsel, da im Dezember bereits 1 Satelliten-Kauf. Alle Positionen Meldefonds-Status OK (Steckbriefe 9.–18.12.), keine Ausschüttungen (thesaurierend). Watchlist-Breite erfüllt (10+ Aktien-Kandidaten, ETF-Kandidaten 4). Quellen: marktdaten.py depot/markt/scan (Tradegate, onvista, Yahoo), federalreserve.gov, bls.gov. Offen für nächsten Lauf: Quartalsprüfung 4.1.2027 (Biotech-Entscheidung), Satelliten 28,6 % im Ziel, ggf. Rebalancing bei Abweichung > 5 Pkt."
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "ETF",
+   "entscheidung": "Halten",
+   "text": "Korrektur zur ETF-Zeile von heute: MSCI World lag bei 130,65 Geld um +0,5 % über dem 18.12. (nicht +1,5 %). Entscheidung unverändert: keine Order."
   }
  ],
  "watchlist": [
@@ -714,7 +765,7 @@
    "isin": "US7185461040",
    "these": "Energie/USA: KGV 2026e 7,0, EPS 2026e 32 $ (Raffineriemargen bei Brent ~90 $), EK-Rendite 15,5 %, über 200-T-Linie.",
    "einstieg": "Nur als Energie-Beimischung, wenn Brent > 80 $ bleibt; Kurs ≤ 235 €.",
-   "status": "Kandidat"
+   "status": "Gekauft"
   },
   {
    "datum": "2026-12-10",
@@ -940,6 +991,87 @@
    "these": "Österr. Versicherer: KGV 2027e 12,3, PEG 1,6, Div 4,1 %, EK-Rendite 13,8 %, 24 % über 200-T-Linie.",
    "einstieg": "Nur wenn Finanzen < 15 % (derzeit 17,4 %) oder als Ersatz für Talanx/Erste Group.",
    "status": "Beobachten"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "name": "Scout24",
+   "isin": "DE000A12DM80",
+   "these": "Kommunikation/Deutschland: Online-Immobilienportal; KGV 2027e 19,8, PEG 1,24, Marge 37 %, EK-Rendite 16,2 %, EK-Quote 70 %; 19 % über 200-T-Linie; Kommunikation 10 %",
+   "einstieg": "Kauf bei Rücksetzer auf ≤ 85 € (Tradegate) bei intaktem Trend; Europa-Gewicht < 60 % (aktuell 56 %)",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "name": "Texas Instruments",
+   "isin": "US8825081040",
+   "these": "Halbleiter/USA: KGV 2027e 25,8, PEG 1,44, EK-Rendite 30,6 %, Umsatz +13 %, Nettomarge 28 %; 16 % über 200-T-Linie; Konkurrenz zu Arista im Technologie-Gewicht",
+   "einstieg": "Rücksetzer um ≥ 8 % (Ziel ≤ 255 € Tradegate); nur bei Technologie < 15 %",
+   "status": "Kandidat"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "name": "Porsche Automobil Holding",
+   "isin": "DE000PAH0038",
+   "these": "Verworfen: KGV 2027e 3,6 und Div 5,4 % locken, aber EPS 2026e 3,28 nach 8,65 (2025), Umsatz −13 %, 16 % unter 200-T-Linie – Ertragsbruch",
+   "einstieg": "",
+   "status": "Verworfen"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "name": "NetApp",
+   "isin": "US64110D1046",
+   "these": "Verworfen: kein KGV/EPS-Schätzung im Steckbrief; EK-Quote 12,6 %, Umsatz +5 %",
+   "einstieg": "",
+   "status": "Verworfen"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "name": "Valero Energy",
+   "isin": "US91913Y1001",
+   "these": "Verworfen: EPS-Schätzung 2026e 55 (2025: 7,1) unplausibel; Energie-Gewicht durch Phillips 66 und CNR bereits gedeckt",
+   "einstieg": "",
+   "status": "Verworfen"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "name": "Cloudflare",
+   "isin": "US18915M1071",
+   "these": "Verworfen: EPS 2027e 0,15 → KGV 2027e ~2.300, PEG 6,1; Bewertung nicht vertretbar",
+   "einstieg": "",
+   "status": "Verworfen"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "name": "Palantir",
+   "isin": "US69608A1088",
+   "these": "Verworfen: KGV 2027e 87, PEG 1,8; Wachstum stark, aber Bewertung für Langfrist-Depot zu hoch",
+   "einstieg": "",
+   "status": "Verworfen"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "name": "Dollar General",
+   "isin": "US2566771059",
+   "these": "Verworfen: kein KGV/EPS im Steckbrief; Nettomarge 3,5 %, Umsatz +5 %",
+   "einstieg": "",
+   "status": "Verworfen"
+  },
+  {
+   "datum": "2026-12-21",
+   "depot": "Aktien",
+   "name": "Siemens Healthineers",
+   "isin": "DE000SHL1006",
+   "these": "Verworfen: kein KGV/EPS im Steckbrief; Gesundheit mit Sanofi, Henkel-Umfeld bereits 16 %; Umsatz +1 %",
+   "einstieg": "",
+   "status": "Verworfen"
   }
  ]
 }
