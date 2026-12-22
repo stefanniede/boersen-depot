@@ -152,6 +152,17 @@
    "stueck": 135.0,
    "kurs": 110.04,
    "begruendung": "Watchlist-Trigger 'Schluss > 120 $' erfuellt (Mo 21.12. Schluss 120,98 $, Yahoo 22:00 Wien); Einsatz 15 % Aktie; Kauf zum Brief. Quelle: marktdaten.py kurse trading, Tradegate 2026-12-22 09:51:37, Geld 109,82 / Brief 110,04 EUR, ORDER-TAUGLICH. Stop 115,5 $ (= 107,94 EUR), Ziel 135 $ (= 126,17 EUR)"
+  },
+  {
+   "datum": "2026-12-22",
+   "zeit": "21:48",
+   "typ": "Verkauf",
+   "name": "Oracle",
+   "isin": "US68389X1054",
+   "produkt": "Aktie",
+   "stueck": 135.0,
+   "kurs": 109.86,
+   "begruendung": "Ausbruch nicht gehalten: Oracle-Einstieg nach Schluss > 120 $, Schlusskurs-Halten bei 120 $ gefährdet, Kurs 117,5 $ (ORCL Yahoo 21:47, Hoch heute 118,88 $), Tief 116,13 $; Verkauf zum Geld 109,86 € (Tradegate 21:44:32, ORDER-TAUGLICH, Brief 110,00). Stop 107,94 € nicht berührt."
   }
  ],
  "positionen": [
@@ -161,10 +172,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 1.9,
-   "kurs": 1.17,
-   "kurszeit": "2026-12-22 15:30",
+   "kurs": 1.18,
+   "kurszeit": "2026-12-22 20:00",
    "basiswert": "Puma",
-   "basiswert_kurs": 18.32,
+   "basiswert_kurs": 18.265,
    "ko_schwelle": 30.03309,
    "stop": 1.05,
    "ziel": 1.35,
@@ -178,10 +189,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 4.41,
-   "kurs": 5.35,
-   "kurszeit": "2026-12-22 15:43",
+   "kurs": 5.39,
+   "kurszeit": "2026-12-22 21:44",
    "basiswert": "Pfizer",
-   "basiswert_kurs": 26.11,
+   "basiswert_kurs": 26.275,
    "ko_schwelle": 31.09,
    "stop": 5.05,
    "ziel": 8.1,
@@ -195,10 +206,10 @@
    "typ": "Knock-out",
    "richtung": "Long",
    "hebel": 2.62,
-   "kurs": 1.5,
-   "kurszeit": "2026-12-22 15:44",
+   "kurs": 1.49,
+   "kurszeit": "2026-12-22 21:43",
    "basiswert": "Cloudflare",
-   "basiswert_kurs": 398.0,
+   "basiswert_kurs": 386.715,
    "ko_schwelle": 228.984,
    "stop": 1.31,
    "ziel": 1.63,
@@ -212,10 +223,10 @@
    "typ": "Knock-out",
    "richtung": "Call",
    "hebel": 2.64,
-   "kurs": 7.83,
-   "kurszeit": "2026-12-22 15:44",
+   "kurs": 8.04,
+   "kurszeit": "2026-12-22 21:44",
    "basiswert": "Arista",
-   "basiswert_kurs": 230.67,
+   "basiswert_kurs": 224.5,
    "ko_schwelle": 140.59,
    "stop": 6.85,
    "ziel": 10.2,
@@ -229,32 +240,16 @@
    "typ": "Knock-out",
    "richtung": "Call",
    "hebel": 2.46,
-   "kurs": 1.15,
-   "kurszeit": "2026-12-22 15:44",
+   "kurs": 1.11,
+   "kurszeit": "2026-12-22 21:42",
    "basiswert": "Carnival",
-   "basiswert_kurs": 31.09,
+   "basiswert_kurs": 30.67,
    "ko_schwelle": 18.9368,
    "stop": 1.05,
    "ziel": 1.5,
    "emittent": "HSBC",
    "kaufdatum": "2026-12-18",
    "these": "Q4-Ausbruch: Zahlen 18.12. stark (adj. EPS 0,24 $, Guidance +20 %, Dividende +33 %), Aktie über 31,3 $ Schlusskurs-Trigger; Exit: Stop 1,05 (≈ Carnival 30,2 $) → sofort verkaufen; Ziel 1,50 (≈ 35 $) → Hälfte verkaufen, Stop auf Einstand; Haltedauer Tage bis Wochen"
-  },
-  {
-   "isin": "US68389X1054",
-   "name": "Oracle",
-   "typ": "Aktie",
-   "richtung": "Long",
-   "hebel": 1.0,
-   "kurs": 109.0,
-   "kurszeit": "2026-12-22 15:44",
-   "basiswert": "Oracle",
-   "basiswert_kurs": 109.82,
-   "emittent": "Tradegate (Aktie)",
-   "stop": 107.94,
-   "ziel": 126.17,
-   "kaufdatum": "2026-12-22",
-   "these": "Ausbruch nach Schluss > 120 $ (Mo 120,98 $), Oracle nach Q2-Zahlen 14.12. (Aktie -60 % vom Hoch). Stop 115,5 $ (107,94 EUR), Ziel 135 $ (126,17 EUR). Exit: Stop bei Geld <= Stop, halbe Menge bei Ziel, Stop nachziehen."
   }
  ],
  "verlauf": [
@@ -518,6 +513,15 @@
    "exposure_quote": 1.5515490543009116,
    "notiz": "15:43 Di: Kein Trade; Oracle/Stops/KO-Schwellen unberührt; Chip-Abverkauf in USA (Ursache nicht belegt); AMAT als Short-Kandidat auf Watchlist",
    "benchmark": 130.34
+  },
+  {
+   "datum": "2026-12-22",
+   "zeit": "21:49",
+   "trading": 99430.23,
+   "cash": 48871.89,
+   "exposure_quote": 1.4030244815887485,
+   "notiz": "21:43 Di: Oracle verkauft (Trend gebrochen); Exposure 140 %; keine Stops/KO berührt; Chip-Abverkauf USA, Ursache unbelegt; AMAT verworfen, Micron neu geplant",
+   "benchmark": 130.485
   }
  ],
  "journal": [
@@ -694,6 +698,12 @@
    "zeit": "15:49",
    "entscheidung": "Kein Trade",
    "text": "Lauf 15:43 Wien (Di 22.12., kurz nach US-Eröffnung; US-Indizes seit 15:30 offen). RISIKO ZUERST: keine Warnungen, keine Stops ausgelöst, keine KO-Schwelle berührt. Geld vs. Stop: Oracle 109,0 vs 107,94 € (Ziel 126,17 €, nicht erreicht); Puma-Short 1,17 vs 1,05 (KO 30,03; Puma seit 21.12. 21:43 Hoch 18,70/Tief 18,23 €, Basiswert 18,32 €); Pfizer-Put 5,35 vs 5,05 (KO 31,09; PFE seit 21.12. 21:43 Hoch 26,50/Tief 26,05 $); Cloudflare 1,50 vs 1,31 (KO 228,98; NET Hoch 399,0/Tief 386,19 $); Arista 7,83 vs 6,85 (KO 140,59; ANET Hoch 232,75/Tief 221,51 $); Carnival 1,15 vs 1,05 (KO 18,94; CCL Hoch 31,36/Tief 30,51 $). Kursziele nicht erreicht. MARKTLAGE: DAX 25.950 (+1,9 %), ATX +1,6 %, Euro Stoxx 50 +0,2 %, S&P 500 −0,5 %, Nasdaq 100 −1,5 %, Nasdaq-Future −1,4 %, Dow +0,1 %, VIX 17,5, US-10J 5,02 %, Brent 90,8 $ (+2,5 %), Gold 3.612 $, EUR/USD 1,07, Bitcoin 42.350 €. Chip-Abverkauf in den USA: Applied Materials −7 %, Marvell −7,5 %, Lam −7 %, Lumentum −7,8 %, Nvidia −4 %, ASML −5 % (Europa), Infineon −3,6 %. Ursache NICHT belegt: Suche und SEC (AMAT, MRVL, MU: keine Meldung zum Auslöser am 22.12.) liefern keine datierte Nachricht. Cisco 122,5 $ (Trigger Schluss > 131,5 $ nicht erfüllt), AppLovin 461 $ (Trigger Schluss > 500 $ nicht erfüllt), Micron 712 $ (Short-Trigger Schluss < 770 $ intraday erfüllt, aber Plan ist Schlusskurs → Prüfung 21:43), Accenture 207 $ (Trigger < 210 $ Schluss, Katalysator fehlt, Beobachten), PANW 454 $ und Darden 228 $ unter Trigger-Niveau nicht erfüllt. Quartalszahlen 22.12. (Nasdaq-Kalender) per Abruf nicht verfügbar (Timeout); Websuche findet kein datiertes Ergebnis – 21:43 manuell prüfen. SCAN: ca. 100 Treffer gesichtet (DAX, MDAX, SDAX, TecDAX, ATX, Euro Stoxx 50, Dow, Nasdaq 100, S&P 500, US-Gewinner/-Verlierer, meistgehandelt, Trend-Aktien, Krypto); 10+ bewertet. Aufgenommen: Applied Materials als Short-Kandidat (Watchlist, Trigger Schluss < 290 $, Stop 310 $, Ziel 265 $; Katalysator nur Sektor-Momentum, daher Kandidat statt Order). Verworfen: Xerox +13,6 % und SIFCO +47 % (Pump-Gefahr, kein Katalysator), WidePoint +23 %, Surf Air +31 %, MP Materials +10 % (keine Ursache belegt), Nvidia −4 % (Abwärtstrend, aber Sektor-Schwäche ohne belegten Auslöser; kein Setup mit CRV 2:1), Gilead +4 %, Paychex +5 %, Amrize +5 % (keine Nachricht), Cars.com (Übernahme durch Capital One gedeckelt, schon verworfen), Iridium +0 % (Trend, kein Katalysator), Coherent −11 % und Astera Labs −8 % (Chip-Sektor, Ursache nicht belegt), Infineon/ASML/Siemens Energy/Hochtief/Beiersdorf (keine Ursache gefunden), Porsche/Salzgitter/TAG (+2–3 %, keine Nachricht). ENTSCHEIDUNG: kein Trade. Kein Trigger mit Schlusskurs erfüllt und ohne Produkt, keine belegte Nachricht mit CRV 2:1. Exposure 155 %, Cash 34.042 €, Drawdown −2,41 %. QUELLEN: marktdaten.py depot/markt/scan/spanne (PFE, NET, ANET, CCL, PUM.DE), sec AMAT/MRVL/MU (sec.gov Meldungsliste, keine Ad-hoc zum Chip-Abverkauf), Websuche ohne datierte Bestätigung (Reuters/Bloomberg-Treffer nur für andere Tage). OFFEN FUER NAECHSTEN LAUF (21:43 Wien, vor US-Schluss): (1) Oracle: Stop 107,94 € (115,5 $) und Ziel 126,17 € (135 $) prüfen; Schlusskurs Oracle 120 $ halten. (2) Micron Short: Schluss < 770 $ → Put/Short-Turbo mit echter ISIN suchen (Brief Ø 721,6 € ≈ 772 $ laut letztem Lauf), Stop 830 $, Ziel 720 $. (3) Cisco Schluss > 131,5 $ → Kauf DE000HT9ABP6 prüfen (Geld/Brief zuletzt 5,16/5,19 €). (4) AppLovin Schluss > 500 $ → Produkt suchen. (5) Applied Materials Schluss < 290 $ → Short-Produkt suchen (ISIN, Hebel <= 10, KO >= 5 %). (6) Quartalszahlen 22.12. manuell prüfen (Primärquelle der Unternehmen/IR). (7) Accenture bis 23.12. verwerfen, wenn kein Trigger. (8) Dezember-Zinsen (2,50 % bis 22.12., danach 2,75 %) im Januar buchen."
+  },
+  {
+   "datum": "2026-12-22",
+   "zeit": "21:49",
+   "entscheidung": "Verkauf",
+   "text": "Lauf 21:43 Wien (Di 22.12., vor US-Schluss; Nasdaq 100 -1,45 %, S&P 500 -0,5 %, Chip-Abverkauf). RISIKO ZUERST: keine Warnungen aus depot. KO-Schwellen seit 15:43 nicht berührt (spanne Yahoo: PUM.DE 18,09-18,48 EUR vs KO 30,03; PFE 26,17-26,39 USD vs KO 31,09; NET 383,66-390,25 USD vs KO 228,98; ANET 221,10-226,28 USD vs KO 140,59; CCL 30,55-31,14 USD vs KO 18,94). Keine Stops ausgelöst: Puma-Short Geld 1,18 vs Stop 1,05 (Stuttgart-Kurs 20:00 nur Bewertung), Pfizer-Put 5,39 vs 5,05, Cloudflare 1,49 vs 1,31, Arista 8,04 vs 6,85, Carnival 1,11 vs 1,05. ENTSCHEIDUNG ORACLE: VERKAUF 135 Stk zu Geld 109,86 EUR (Tradegate 21:44:32, ORDER-TAUGLICH, Brief 110,00). Grund: Einstieg war Ausbruch mit Schlusskurs über 120 USD; Kurs jetzt 117,5 USD (ORCL 21:47, Tageshoch 118,88, Tief 116,13), Halten über 120 USD zum Schluss praktisch gescheitert, These gebrochen (Regel d). Stop 107,94 EUR nicht berührt. Ø Kauf 110,04 EUR, minimaler Verlust. WATCHLIST: Micron (Brief 722,2 EUR, ca. 772 USD): Short-Trigger Schluss unter 770 USD nicht erfüllt; alter Plan 770/830/720 nur CRV 0,8:1, neu Trigger unter 760, Stop 790, Ziel 690 (CRV ca. 2,3:1), kein Produkt. Applied Materials (279 USD): Trigger unter 290 intraday erfüllt, aber CRV bei Kurs nur ca. 0,5:1 (Stop 310, Ziel 265) und kein Katalysator, verworfen. Accenture (208 USD): kein Katalysator, verworfen. Cisco 121,5 USD (Trigger Schluss > 131,5 nicht), AppLovin 463,8 USD (Trigger > 500 nicht), PANW 460 USD (> 500 nicht), Darden 227,6 USD (> 248 nicht). SCAN: ca. 100 Treffer gesichtet (DAX, MDAX, SDAX, TecDAX, ATX, Euro Stoxx 50, Dow, Nasdaq 100, S&P 500, US-Gewinner/-Verlierer, meistgehandelt, Trend-Aktien, Krypto); 10+ bewertet. Aufgenommen: keine (kein belegter Katalysator mit CRV 2:1). Verworfen: Xerox +22 %, UAMY +34 %, China Pharma +62 %, SIFCO/Champions-artige Pumps (Pump-Gefahr, kein Katalysator), Cars.com (Capital-One-Übernahme gedeckelt), Cadence -13 % und Synopsys -11 % (Ursache nicht belegt), Coherent -13 %, Lumentum/Teradyne/Marvell -8 bis -9 % (AI-Optik-Abverkauf, Ursache für 22.12. nicht belegt; Berichte nur aus Juli/Oktober), Gilead +4 % (keine Meldung 22.12. gefunden), MP Materials +14 % (keine Dez-2026-Meldung), Energie Expand/EQT/Chevron +2 bis 5 % bei Brent +3 % (keine datierte Ursache), Mercedes/BMW/Porsche +2 bis 3 % (keine Ursache), Trex +6 % und KBR +6 % (keine Ursache gefunden), TXN/Palantir (Aufwärtstrend, kein Katalysator). QUARTALSZAHLEN: Nasdaq-Kalender 22./23.12. per Abruf nicht verfügbar (Timeout); Earnings Whispers nennt nachbörslich am 22.12. nur KBH (Homebuilder, kein Setup). QUELLEN: marktdaten.py depot/markt/scan/spanne (PUM.DE, PFE, NET, ANET, CCL, ORCL), kurse Tradegate/LS, sec CDNS, SNPS, COHR, MRVL (sec.gov Meldungslisten, keine Ad-hoc zum Chip-Abverkauf); Websuchen zu Chip-Abverkauf, Gilead, MP, Energie, TXN/Trex/KBR, Quartalskalender ohne datierte Bestätigung für 22.12.; Fed-Seite erreichbar, EZB-Seite erreichbar (keine Termine heute, EZB 17.12. bereits gelaufen); BLS-Termine per curl nicht abrufbar (403). BESTAND nach Verkauf: Cash 48.872 EUR, Exposure 140 %, 5 Positionen, Drawdown -2,3 %. OFFEN FUER NAECHSTEN LAUF (Mi 23.12. 9:43): (1) Puma-Short: Stuttgart-Kurs aktualisieren, Stop 1,05, Ziel 1,35 (Hälfte). (2) Pfizer-Put: Stop 5,05, Ziel 8,10, ab 24,80 USD Stop auf Einstand 5,87. (3) Cloudflare: Stop 1,31, Ziel 1,63 bei 400 USD. (4) Carnival nur ca. 1,3 % über Stop (30,2 USD), Arista Stop 6,85. (5) Micron: Short-Trigger Schluss unter 760 USD nur mit Produkt (ISIN, Hebel <= 10, KO >= 5 %) und CRV >= 2:1. (6) Cisco Schluss > 131,5 USD: DE000HT9ABP6 prüfen (Stop 127, Ziel 142). (7) AppLovin Schluss > 500 USD. (8) Quartalszahlen 23.12. per IR-Seiten prüfen. (9) Dezember-Zinsen (2,50 % bis 22.12., danach 2,75 %) im Januar buchen."
   }
  ],
  "watchlist": [
@@ -798,8 +808,8 @@
    "name": "Oracle",
    "isin": "US68389X1054",
    "these": "Q2-FY27-Zahlen Mo 14.12. nachbörslich (≈22:05 Wien): Konsens EPS ~1,88 $, Umsatz ~21,3 Mrd $; Fokus Capex > operativer Cashflow, Finanzierung; Aktie −60 % vom Hoch, 97,18 $ (LS 92,42/92,56 €)",
-   "einstieg": "Eröffnet 22.12. 09:52: Trigger Schluss > 120 $ erfüllt (Mo-Schluss 120,98 $, Yahoo 22:00 Wien); Vorbörse unter Trigger (Brief 110,04 € ≈ 117,7 $), Stop 115,5 $ (107,94 €), Ziel 135 $ (126,17 €); Aktie 135 Stk, kein Hebelprodukt mit Kurs gefunden",
-   "status": "Eröffnet"
+   "einstieg": "Verkauf 22.12. 21:44 zu 109,86 € (Tradegate, Geld): Ausbruch über 120 $ nicht gehalten, Kurs 117,5 $; Position geschlossen",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-15",
@@ -838,7 +848,7 @@
    "name": "Micron",
    "isin": "US5951121038",
    "these": "Q1-FY27-Zahlen Do 17.12. nachbörslich (Konsens EPS ~38,3 $, Umsatz ~62 Mrd $, Bruttomarge-Guidance 86,25 % als 'Boden', Backlog ~150 Mrd $, erste Guidance mit 2027-Preisen); Aktie ~743 $ rund ein Drittel unter Hoch, Leitwert für Chips (Infineon/ASML/Siltronic heute +2–4 %)",
-   "einstieg": "Short Trigger Schluss < 770 $ (Mo-Schluss 800 $); Di-Vorbörse Tradegate 721,6 € ≈ 772 $, noch nicht erfüllt; Stop 830 $; Ziel 720 $; Produkt noch offen; verwerfen bis 23.12.",
+   "einstieg": "Short-Trigger Schluss < 760 $; Stop 790 $; Ziel 690 $ (CRV ca. 2,3:1; alter Plan 770/830/720 nur ca. 0,8:1). Produkt noch nicht gewählt; Katalysator fehlt noch – nur mit belegter Nachricht handeln",
    "status": "Beobachten"
   },
   {
@@ -854,8 +864,8 @@
    "name": "Accenture",
    "isin": "IE00B4BNMY34",
    "these": "Q1-FY27-Zahlen Do 17.12. vorbörslich (EPS-Erwartung 3,90 $ vs. 3,94 Vorjahr); Aktie 16.12. −3,6 % auf 219,5 $ vor Zahlen, IT-Dienstleister unter KI-Disruptionsdruck, Abwärtstrend",
-   "einstieg": "Short Trigger Schluss < 210 $ (Mo-Schluss 218,71 $; Di-Vorbörse 207,9 € ≈ 222 $, nicht erfüllt); Katalysator fehlt (kein Unternehmensnews gefunden); verwerfen bis 23.12.",
-   "status": "Beobachten"
+   "einstieg": "Verworfen 22.12.: kein Katalysator (Trigger < 210 $ ohne Setup)",
+   "status": "Verworfen"
   },
   {
    "datum": "2026-12-17",
@@ -910,8 +920,8 @@
    "name": "Applied Materials",
    "isin": "US0382221051",
    "these": "Chip-Sektor-Abverkauf (Nasdaq 100/S&P: -7 % am 22.12., Lam/ASML/Marvell mit, Ursache nicht primär belegt), Abwärtstrend (unter 50- und 200-Tage-Linie, -59 % vom 52W-Hoch); Short-Momentum-Setup, kein belegter Katalysator",
-   "einstieg": "Trigger Schluss < 290 USD (Kurs 15:44 ca. 295 USD, Tradegate Brief/Geld ORDER-TAUGLICH); Stop Schluss > 310 USD; Ziel 265 USD; Produkt noch nicht gewählt – Put/Short-Turbo mit echter ISIN, Hebel <= 10, KO-Abstand >= 5 %, suchen (kurse trading ISIN); bei Trigger ohne Produkt verwerfen, wenn bis 29.12. kein Trigger",
-   "status": "Kandidat"
+   "einstieg": "Verworfen 22.12.: bei Kurs 279 $ CRV nur ca. 0,5:1 (Stop 310 $, Ziel 265 $); Katalysator nur Sektor-Momentum, Ursache nicht belegt",
+   "status": "Verworfen"
   }
  ]
 }
