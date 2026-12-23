@@ -1,6 +1,6 @@
 {
  "beschreibung": "Trading-Agent: simuliertes Trading-Depot (Trade Republic AT). Nur Eingabewerte; alles Berechnete macht scripts/ledger.py. Regeln: state/regeln-trading.md",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "transaktionen": [
   {
    "datum": "2026-12-09",
@@ -172,10 +172,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 1.9,
-   "kurs": 1.18,
-   "kurszeit": "2026-12-22 20:00",
+   "kurs": 1.15,
+   "kurszeit": "2026-12-23 09:29",
    "basiswert": "Puma",
-   "basiswert_kurs": 18.265,
+   "basiswert_kurs": 18.545,
    "ko_schwelle": 30.03309,
    "stop": 1.05,
    "ziel": 1.35,
@@ -189,10 +189,10 @@
    "typ": "Knock-out",
    "richtung": "Short",
    "hebel": 4.41,
-   "kurs": 5.39,
-   "kurszeit": "2026-12-22 21:44",
+   "kurs": 5.38,
+   "kurszeit": "2026-12-23 09:39",
    "basiswert": "Pfizer",
-   "basiswert_kurs": 26.275,
+   "basiswert_kurs": 26.27,
    "ko_schwelle": 31.09,
    "stop": 5.05,
    "ziel": 8.1,
@@ -206,10 +206,10 @@
    "typ": "Knock-out",
    "richtung": "Long",
    "hebel": 2.62,
-   "kurs": 1.49,
-   "kurszeit": "2026-12-22 21:43",
+   "kurs": 1.5,
+   "kurszeit": "2026-12-23 09:42",
    "basiswert": "Cloudflare",
-   "basiswert_kurs": 386.715,
+   "basiswert_kurs": 388.59,
    "ko_schwelle": 228.984,
    "stop": 1.31,
    "ziel": 1.63,
@@ -223,10 +223,10 @@
    "typ": "Knock-out",
    "richtung": "Call",
    "hebel": 2.64,
-   "kurs": 8.04,
-   "kurszeit": "2026-12-22 21:44",
+   "kurs": 7.92,
+   "kurszeit": "2026-12-23 09:42",
    "basiswert": "Arista",
-   "basiswert_kurs": 224.5,
+   "basiswert_kurs": 226.3,
    "ko_schwelle": 140.59,
    "stop": 6.85,
    "ziel": 10.2,
@@ -240,10 +240,10 @@
    "typ": "Knock-out",
    "richtung": "Call",
    "hebel": 2.46,
-   "kurs": 1.11,
-   "kurszeit": "2026-12-22 21:42",
+   "kurs": 1.1,
+   "kurszeit": "2026-12-23 09:42",
    "basiswert": "Carnival",
-   "basiswert_kurs": 30.67,
+   "basiswert_kurs": 30.54,
    "ko_schwelle": 18.9368,
    "stop": 1.05,
    "ziel": 1.5,
@@ -522,6 +522,15 @@
    "exposure_quote": 1.4030244815887485,
    "notiz": "21:43 Di: Oracle verkauft (Trend gebrochen); Exposure 140 %; keine Stops/KO berührt; Chip-Abverkauf USA, Ursache unbelegt; AMAT verworfen, Micron neu geplant",
    "benchmark": 130.485
+  },
+  {
+   "datum": "2026-12-23",
+   "zeit": "09:49",
+   "trading": 98977.47,
+   "cash": 48871.89,
+   "exposure_quote": 1.3992871084702407,
+   "notiz": "Lauf 9:43 Mi 23.12.: kein Trade, Kurse per Tradegate/Yahoo, Watchlist-Kurskorrektur im Journal",
+   "benchmark": 130.945
   }
  ],
  "journal": [
@@ -704,6 +713,12 @@
    "zeit": "21:49",
    "entscheidung": "Verkauf",
    "text": "Lauf 21:43 Wien (Di 22.12., vor US-Schluss; Nasdaq 100 -1,45 %, S&P 500 -0,5 %, Chip-Abverkauf). RISIKO ZUERST: keine Warnungen aus depot. KO-Schwellen seit 15:43 nicht berührt (spanne Yahoo: PUM.DE 18,09-18,48 EUR vs KO 30,03; PFE 26,17-26,39 USD vs KO 31,09; NET 383,66-390,25 USD vs KO 228,98; ANET 221,10-226,28 USD vs KO 140,59; CCL 30,55-31,14 USD vs KO 18,94). Keine Stops ausgelöst: Puma-Short Geld 1,18 vs Stop 1,05 (Stuttgart-Kurs 20:00 nur Bewertung), Pfizer-Put 5,39 vs 5,05, Cloudflare 1,49 vs 1,31, Arista 8,04 vs 6,85, Carnival 1,11 vs 1,05. ENTSCHEIDUNG ORACLE: VERKAUF 135 Stk zu Geld 109,86 EUR (Tradegate 21:44:32, ORDER-TAUGLICH, Brief 110,00). Grund: Einstieg war Ausbruch mit Schlusskurs über 120 USD; Kurs jetzt 117,5 USD (ORCL 21:47, Tageshoch 118,88, Tief 116,13), Halten über 120 USD zum Schluss praktisch gescheitert, These gebrochen (Regel d). Stop 107,94 EUR nicht berührt. Ø Kauf 110,04 EUR, minimaler Verlust. WATCHLIST: Micron (Brief 722,2 EUR, ca. 772 USD): Short-Trigger Schluss unter 770 USD nicht erfüllt; alter Plan 770/830/720 nur CRV 0,8:1, neu Trigger unter 760, Stop 790, Ziel 690 (CRV ca. 2,3:1), kein Produkt. Applied Materials (279 USD): Trigger unter 290 intraday erfüllt, aber CRV bei Kurs nur ca. 0,5:1 (Stop 310, Ziel 265) und kein Katalysator, verworfen. Accenture (208 USD): kein Katalysator, verworfen. Cisco 121,5 USD (Trigger Schluss > 131,5 nicht), AppLovin 463,8 USD (Trigger > 500 nicht), PANW 460 USD (> 500 nicht), Darden 227,6 USD (> 248 nicht). SCAN: ca. 100 Treffer gesichtet (DAX, MDAX, SDAX, TecDAX, ATX, Euro Stoxx 50, Dow, Nasdaq 100, S&P 500, US-Gewinner/-Verlierer, meistgehandelt, Trend-Aktien, Krypto); 10+ bewertet. Aufgenommen: keine (kein belegter Katalysator mit CRV 2:1). Verworfen: Xerox +22 %, UAMY +34 %, China Pharma +62 %, SIFCO/Champions-artige Pumps (Pump-Gefahr, kein Katalysator), Cars.com (Capital-One-Übernahme gedeckelt), Cadence -13 % und Synopsys -11 % (Ursache nicht belegt), Coherent -13 %, Lumentum/Teradyne/Marvell -8 bis -9 % (AI-Optik-Abverkauf, Ursache für 22.12. nicht belegt; Berichte nur aus Juli/Oktober), Gilead +4 % (keine Meldung 22.12. gefunden), MP Materials +14 % (keine Dez-2026-Meldung), Energie Expand/EQT/Chevron +2 bis 5 % bei Brent +3 % (keine datierte Ursache), Mercedes/BMW/Porsche +2 bis 3 % (keine Ursache), Trex +6 % und KBR +6 % (keine Ursache gefunden), TXN/Palantir (Aufwärtstrend, kein Katalysator). QUARTALSZAHLEN: Nasdaq-Kalender 22./23.12. per Abruf nicht verfügbar (Timeout); Earnings Whispers nennt nachbörslich am 22.12. nur KBH (Homebuilder, kein Setup). QUELLEN: marktdaten.py depot/markt/scan/spanne (PUM.DE, PFE, NET, ANET, CCL, ORCL), kurse Tradegate/LS, sec CDNS, SNPS, COHR, MRVL (sec.gov Meldungslisten, keine Ad-hoc zum Chip-Abverkauf); Websuchen zu Chip-Abverkauf, Gilead, MP, Energie, TXN/Trex/KBR, Quartalskalender ohne datierte Bestätigung für 22.12.; Fed-Seite erreichbar, EZB-Seite erreichbar (keine Termine heute, EZB 17.12. bereits gelaufen); BLS-Termine per curl nicht abrufbar (403). BESTAND nach Verkauf: Cash 48.872 EUR, Exposure 140 %, 5 Positionen, Drawdown -2,3 %. OFFEN FUER NAECHSTEN LAUF (Mi 23.12. 9:43): (1) Puma-Short: Stuttgart-Kurs aktualisieren, Stop 1,05, Ziel 1,35 (Hälfte). (2) Pfizer-Put: Stop 5,05, Ziel 8,10, ab 24,80 USD Stop auf Einstand 5,87. (3) Cloudflare: Stop 1,31, Ziel 1,63 bei 400 USD. (4) Carnival nur ca. 1,3 % über Stop (30,2 USD), Arista Stop 6,85. (5) Micron: Short-Trigger Schluss unter 760 USD nur mit Produkt (ISIN, Hebel <= 10, KO >= 5 %) und CRV >= 2:1. (6) Cisco Schluss > 131,5 USD: DE000HT9ABP6 prüfen (Stop 127, Ziel 142). (7) AppLovin Schluss > 500 USD. (8) Quartalszahlen 23.12. per IR-Seiten prüfen. (9) Dezember-Zinsen (2,50 % bis 22.12., danach 2,75 %) im Januar buchen."
+  },
+  {
+   "datum": "2026-12-23",
+   "zeit": "09:49",
+   "entscheidung": "Kein Trade",
+   "text": "Lauf 9:43 Wien (Mi 23.12., Europa-Eröffnung). RISIKO ZUERST: marktdaten depot ohne Warnungen, keine Stops, keine KO-Schwelle berührt (spanne seit 22.12. 21:49: PUM.DE 18,35–18,63 EUR, KO 30,03; PFE 26,22–26,33 USD, KO 31,09; NET 387,0–390,9 USD, KO 228,98; ANET 225,1–228,0 USD, KO 140,59; CCL 30,52–30,77 USD, KO 18,94). Geld vs Stop: Puma-Short 1,15 vs 1,05; Pfizer-Put 5,38 vs 5,05; Cloudflare 1,50 vs 1,31; Arista 7,92 vs 6,85; Carnival 1,10 vs 1,05. Kursziele nicht erreicht. Oracle-Verkauf vom 22.12. bestätigt, Position geschlossen. KORREKTUR zu den Läufen 22.12.: Die Watchlist-Kurse aus Tradegate/LS sind EUR (Umrechnung ca. x 1,07), die Journal-Angaben Cisco 121,5 USD, Micron 712 USD, AppLovin 463,8 USD und PANW 460 USD waren EUR-Werte. Richtig nach Yahoo (Schluss 22.12. 22:00): Cisco 130,62 USD (Trigger > 131,5 nur 0,7 % entfernt), AppLovin 497,6 USD (Trigger > 500 0,5 %), Micron 773,9 USD (Short-Trigger < 760 noch 1,8 % entfernt), PANW 492,9 USD (Trigger > 500 1,4 %), Darden 243,5 USD (Trigger > 248 1,9 %). Alle Trigger sind Schlusskurs-Trigger, daher keine Order um 9:43. MARKTLAGE: DAX 26.126 (+0,7 %), ATX +0,9 %, Euro Stoxx 50 +0,6 %, S&P-500-Future +0,1 %, Nasdaq-Future flach nach Nasdaq 100 −1,3 % am 22.12., VIX 17,3, US-10J 5,01 %, Brent 89,7 USD (−1,8 %), Gold 3.619 USD, EUR/USD 1,07, Bitcoin 44.198 EUR (−1,4 %). Notenbanken: EZB-Entscheid 17.12. bereits gelaufen (Einlagesatz 2,75 % ab 23.12.), keine neue Termin-Meldung; Fed ohne neue Zinsmeldung. SCAN: ca. 100 Treffer gesichtet (DAX, MDAX, SDAX, TecDAX, ATX, Euro Stoxx 50, Dow, Nasdaq 100, S&P 500, US-Gewinner/-Verlierer, Trend-Aktien, Krypto), davon 10 bewertet und recherchiert. Aufgenommen: Synopsys (SNPS, Watchlist Kandidat, Short-Trigger Schluss < 410 USD, Katalysator fehlt noch). Verworfen: MP Materials +14 % (keine datierte Ursache, Pump-Gefahr), Xerox +67 % (Pump-Gefahr, Mikro-Kurs), Gilead +3,8 % (keine Nachricht gefunden), KBR +5,9 % und Trex +6,2 % (keine Ursache belegt), Applied Materials (Trigger < 290 intraday, aber kein Katalysator und CRV nur ca. 0,5:1 laut 22.12.). Unbelegt: Synopsys −10,7 %, Cadence −13,9 %, Coherent −12,6 %, Lumentum/Teradyne −8 % am 22.12. (Chip-/EDA-Abverkauf, keine Ursache per Suche oder SEC-Meldungsliste gefunden). QUELLEN: marktdaten.py depot/markt/scan/spanne (PUM.DE, PFE, NET, ANET, CCL, CSCO, PANW, MU, APP, DRI), sec CDNS/SNPS/MU (MU 8-K 17.12. 22:02 Wien mit Q1-FY27-Zahlen), WebSearch (Chip-Abverkauf, MP, Gilead, Quartalskalender – keine datierte Bestätigung), SEC-Dokument per curl blockiert (Automatik-Kennung), Nasdaq-Kalender 23./24.12. Timeout. BESTAND: Cash 48.872 EUR, Exposure 140 %, 5 Positionen, Drawdown -2,7 %, Drawdown-Bremse nicht aktiv. OFFEN FUER NAECHSTEN LAUF (Mi 23.12. 15:43): (1) Cisco Schluss > 131,5 USD: 0,7 % entfernt, Produkt DE000HT9ABP6 (HSBC Turbo Call, Hebel 2,35, KO 75,597 USD, Bezugsverhältnis 10:1) prüfen, Stop 127, Ziel 142, CRV ≥ 2:1; Entscheidung nur zum Schlusskurs, Prüfung 21:43. (2) AppLovin Schluss > 500 USD (497,6). (3) PANW Schluss > 500 USD (Tradegate ca. 499,6 USD), Produkt fehlt. (4) Darden Schluss > 248 USD. (5) Micron Short Schluss < 760 USD mit Produkt (ISIN, Hebel ≤ 10, KO ≥ 5 %) und CRV ≥ 2:1. (6) Synopsys: Ursache der Abwärtsbewegung per IR/EDGAR klären, Short-Trigger < 410 USD. (7) Quartalszahlen 23.12. per IR-Seiten prüfen (Nasdaq-Kalender Timeout). (8) Pfizer: Stop auf Einstand 5,87 nachziehen, sobald Pfizer unter 24,80 USD. (9) Puma-Stuttgart-Kurs, Stops Puma 1,05 / Pfizer 5,05 / Cloudflare 1,31 / Arista 6,85 / Carnival 1,05 unverändert. (10) Dezember-Zinsen (2,50 % bis 22.12., danach 2,75 %) im Januar buchen. (11) Do 24.12. 9:43 ist Börsenfeiertag: nur Stops und Knock-outs prüfen, Journal, Snapshot, Veröffentlichung."
   }
  ],
  "watchlist": [
@@ -922,6 +937,14 @@
    "these": "Chip-Sektor-Abverkauf (Nasdaq 100/S&P: -7 % am 22.12., Lam/ASML/Marvell mit, Ursache nicht primär belegt), Abwärtstrend (unter 50- und 200-Tage-Linie, -59 % vom 52W-Hoch); Short-Momentum-Setup, kein belegter Katalysator",
    "einstieg": "Verworfen 22.12.: bei Kurs 279 $ CRV nur ca. 0,5:1 (Stop 310 $, Ziel 265 $); Katalysator nur Sektor-Momentum, Ursache nicht belegt",
    "status": "Verworfen"
+  },
+  {
+   "datum": "2026-12-23",
+   "name": "Synopsys",
+   "isin": "US8716071076",
+   "these": "Scan 22.12.: SNPS −10,7 % auf 422 USD, zusammen mit Cadence −13,9 % und Coherent/Lumentum/Teradyne −8 bis −12 % (EDA/Chip-Abverkauf); Abwärtstrend, −22 % vom 52W-Hoch; 8-K 16.12. (Ex. 99 nicht abrufbar, SEC blockiert Skript-Abruf); Ursache am 22.12. NICHT belegt",
+   "einstieg": "Katalysator fehlt noch – nur mit belegter Nachricht handeln. Short-Trigger Schluss < 410 USD; Stop 440 USD; Ziel 360 USD (CRV ca. 2,3:1); Produkt noch nicht gewählt (Put/Turbo Short HSBC/SG/UBS/Citi/Vontobel mit KO >= 5 % und Hebel <= 10 suchen)",
+   "status": "Kandidat"
   }
  ]
 }
